@@ -4,4 +4,4 @@
 
 | # | Video | Status | Language | Transcript |
 |---:|---|---|---|---|
-| 1 | Jain Videos : समवशरण देशना (Samosharan Deshna)  : Complete (जिन समवशरण ) Samavsharan Description | completed | Hindi | [Open](videos/001_jain-videos-samosharan-deshna-complete-samavsharan-desc_ucxvsyh1t8o/transcript.hi.md) |
+| 1 | Jain Videos : समवशरण देशना (Samosharan Deshna)  : Complete (जिन समवशरण ) Samavsharan Description | review_required | Hindi | [Open](videos/001_jain-videos-samosharan-deshna-complete-samavsharan-desc_ucxvsyh1t8o/transcript.hi.md) |

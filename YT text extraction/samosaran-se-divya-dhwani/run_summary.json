@@ -1,0 +1,29 @@
+{
+  "pipeline_version": "2.0.0",
+  "playlist_title": "Samosaran Se Divya Dhwani",
+  "playlist_id": "jDzcOghVQ6Q",
+  "source_url": "https://youtu.be/jDzcOghVQ6Q",
+  "requested_language": "auto",
+  "requested_whisper_model": "medium",
+  "effective_whisper_model": "medium",
+  "processed": 1,
+  "completed": 0,
+  "review_required": 1,
+  "skipped": 0,
+  "failed": 0,
+  "records": [
+    {
+      "playlist_index": 1,
+      "title": "Samosaran Se Divya Dhwani",
+      "status": "review_required",
+      "quality_score": 70,
+      "quality_flags": [
+        "low_vocabulary_diversity"
+      ],
+      "language_name": "Hindi",
+      "transcription_source": "youtube_auto_caption",
+      "transcript_link": "videos/001_samosaran-se-divya-dhwani_jdzcoghvq6q/transcript.hi.md"
+    }
+  ],
+  "updated_at_utc": "2026-11-06T18:37:14.383202+00:00"
+}

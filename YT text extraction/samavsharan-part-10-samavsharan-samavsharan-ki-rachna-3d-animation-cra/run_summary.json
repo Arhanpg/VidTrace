@@ -1,0 +1,29 @@
+{
+  "pipeline_version": "2.0.0",
+  "playlist_title": "Samavsharan (Part-10) | Samavsharan | Samavsharan Ki Rachna | 3d Animation | Crazy Mediaworks",
+  "playlist_id": "g8BvEaY9LoY",
+  "source_url": "https://youtu.be/g8BvEaY9LoY",
+  "requested_language": "auto",
+  "requested_whisper_model": "medium",
+  "effective_whisper_model": "medium",
+  "processed": 1,
+  "completed": 0,
+  "review_required": 1,
+  "skipped": 0,
+  "failed": 0,
+  "records": [
+    {
+      "playlist_index": 1,
+      "title": "Samavsharan (Part-10) | Samavsharan | Samavsharan Ki Rachna | 3d Animation | Crazy Mediaworks",
+      "status": "review_required",
+      "quality_score": 100,
+      "quality_flags": [
+        "automatic_captions_not_human_verified"
+      ],
+      "language_name": "Hindi",
+      "transcription_source": "youtube_auto_caption",
+      "transcript_link": "videos/001_samavsharan-part-10-samavsharan-samavsharan-ki-rachna-3_g8bveay9loy/transcript.hi.md"
+    }
+  ],
+  "updated_at_utc": "2026-11-06T18:02:01.566514+00:00"
+}

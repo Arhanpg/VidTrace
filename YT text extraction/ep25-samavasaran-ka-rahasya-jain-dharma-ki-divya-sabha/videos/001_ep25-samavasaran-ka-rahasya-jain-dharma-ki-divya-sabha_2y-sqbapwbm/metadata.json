@@ -1,0 +1,49 @@
+{
+  "url": "https://www.youtube.com/watch?v=2Y_sQBapWBM",
+  "video_id": "2Y_sQBapWBM",
+  "title": "Ep25: Samavasaran ka Rahasya | जहाँ शेर और हिरण साथ बैठते हैं | Jain Dharma ki Divya Sabha",
+  "playlist_title": "Ep25: Samavasaran ka Rahasya | जहाँ शेर और हिरण साथ बैठते हैं | Jain Dharma ki Divya Sabha",
+  "playlist_id": "2Y_sQBapWBM",
+  "playlist_index": 1,
+  "generated_at_utc": "2026-11-06T18:01:27.141620+00:00",
+  "pipeline_version": "2.0.0",
+  "requested_language": "auto",
+  "detected_language": "hi",
+  "detected_language_name": "Hindi",
+  "language_probability": 0.99560546875,
+  "requested_whisper_model": "medium",
+  "model": "medium",
+  "transcription_source": "faster_whisper",
+  "quality": {
+    "status": "review_required",
+    "score": 70,
+    "flags": [
+      "low_vocabulary_diversity"
+    ],
+    "source": "faster_whisper",
+    "segment_count": 359,
+    "text_character_count": 17475,
+    "token_count": 5977,
+    "unique_token_ratio": 0.0689,
+    "max_token_share": 0.089,
+    "punctuation_symbol_ratio": 0.0339,
+    "mean_avg_logprob": -0.1965,
+    "mean_no_speech_prob": 0.0334,
+    "mean_compression_ratio": 2.2999,
+    "language_probability": 0.9956,
+    "duration_seconds": 1423.76,
+    "words_per_minute": 251.88
+  },
+  "caption_metadata": {
+    "track_language": "hi-orig",
+    "track_kind": "automatic",
+    "caption_file": "source.hi-orig.vtt"
+  },
+  "transcript_file": "transcript.hi.md",
+  "audio_duration": 1423.76,
+  "elapsed_seconds": 758.6256504999983,
+  "device": "cuda",
+  "compute_type": "int8_float16",
+  "captions": "prefer",
+  "language_warning": null
+}

@@ -1,20 +1,29 @@
 {
-  "playlist_title": "समवसरण के विविध रहस्य",
-  "playlist_id": "gKDuNYi5j3c",
-  "source_url": "https://youtu.be/gKDuNYi5j3c",
+  "pipeline_version": "2.0.0",
+  "playlist_title": "●समवशरण सम्पूर्ण जानकारी | ●देवो ओर केवलज्ञान के समय अतिशय ●समवशरण की भूमिया ●गंधकुटी ●मानस्तम्भ आदि",
+  "playlist_id": "6fTqRoPGdzk",
+  "source_url": "https://youtu.be/6fTqRoPGdzk",
   "requested_language": "auto",
-  "whisper_model": "small",
-  "completed": 1,
+  "requested_whisper_model": "medium",
+  "effective_whisper_model": "medium",
+  "processed": 1,
+  "completed": 0,
+  "review_required": 1,
   "skipped": 0,
   "failed": 0,
   "records": [
     {
       "playlist_index": 1,
-      "title": "समवसरण के विविध रहस्य",
-      "status": "completed",
+      "title": "●समवशरण सम्पूर्ण जानकारी | ●देवो ओर केवलज्ञान के समय अतिशय ●समवशरण की भूमिया ●गंधकुटी ●मानस्तम्भ आदि",
+      "status": "review_required",
+      "quality_score": 70,
+      "quality_flags": [
+        "low_vocabulary_diversity"
+      ],
       "language_name": "Hindi",
-      "transcript_link": "videos/001_video_gkdunyi5j3c/transcript.hi.md"
+      "transcription_source": "faster_whisper",
+      "transcript_link": "videos/001_video_6ftqropgdzk/transcript.hi.md"
     }
   ],
-  "updated_at_utc": "2026-11-05T12:49:28.255497+00:00"
+  "updated_at_utc": "2026-11-06T17:48:12.554102+00:00"
 }

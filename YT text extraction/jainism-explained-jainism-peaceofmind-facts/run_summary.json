@@ -1,10 +1,14 @@
 {
+  "pipeline_version": "2.0.0",
   "playlist_title": "समवसरण के चौंकाने वाले रहस्य | Jainism Explained#समवसरण #Jainism#peaceofmind #facts",
   "playlist_id": "R_Dd4slDghA",
   "source_url": "https://youtu.be/R_Dd4slDghA",
   "requested_language": "auto",
-  "whisper_model": "small",
+  "requested_whisper_model": "medium",
+  "effective_whisper_model": "medium",
+  "processed": 1,
   "completed": 1,
+  "review_required": 0,
   "skipped": 0,
   "failed": 0,
   "records": [
@@ -12,9 +16,12 @@
       "playlist_index": 1,
       "title": "समवसरण के चौंकाने वाले रहस्य | Jainism Explained#समवसरण #Jainism#peaceofmind #facts",
       "status": "completed",
+      "quality_score": 100,
+      "quality_flags": [],
       "language_name": "Hindi",
+      "transcription_source": "faster_whisper",
       "transcript_link": "videos/001_jainism-explained-jainism-peaceofmind-facts_r-dd4sldgha/transcript.hi.md"
     }
   ],
-  "updated_at_utc": "2026-11-05T12:26:32.181041+00:00"
+  "updated_at_utc": "2026-11-06T13:42:56.299190+00:00"
 }

@@ -1,0 +1,29 @@
+{
+  "pipeline_version": "2.0.0",
+  "playlist_title": "समवसरण का थोकडा (ग्यारहवीं) PART 2",
+  "playlist_id": "o1pKnYuV2KY",
+  "source_url": "https://youtu.be/o1pKnYuV2KY",
+  "requested_language": "auto",
+  "requested_whisper_model": "medium",
+  "effective_whisper_model": "medium",
+  "processed": 1,
+  "completed": 0,
+  "review_required": 1,
+  "skipped": 0,
+  "failed": 0,
+  "records": [
+    {
+      "playlist_index": 1,
+      "title": "समवसरण का थोकडा (ग्यारहवीं) PART 2",
+      "status": "review_required",
+      "quality_score": 70,
+      "quality_flags": [
+        "low_vocabulary_diversity"
+      ],
+      "language_name": "Hindi",
+      "transcription_source": "youtube_auto_caption",
+      "transcript_link": "videos/001_part-2_o1pknyuv2ky/transcript.hi.md"
+    }
+  ],
+  "updated_at_utc": "2026-11-06T20:08:45.126534+00:00"
+}

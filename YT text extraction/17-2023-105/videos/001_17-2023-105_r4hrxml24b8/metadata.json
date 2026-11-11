@@ -1,0 +1,49 @@
+{
+  "url": "https://www.youtube.com/watch?v=r4hrxMl24B8",
+  "video_id": "r4hrxMl24B8",
+  "title": "17 जून 2023 || श्री समवशरण विधान || आर्यिका रत्न 105 श्री पूर्णमति माताजी साबरमती अहमदाबाद गुजरात",
+  "playlist_title": "17 जून 2023 || श्री समवशरण विधान || आर्यिका रत्न 105 श्री पूर्णमति माताजी साबरमती अहमदाबाद गुजरात",
+  "playlist_id": "r4hrxMl24B8",
+  "playlist_index": 1,
+  "generated_at_utc": "2026-11-11T06:42:40.592328+00:00",
+  "pipeline_version": "2.0.0",
+  "requested_language": "auto",
+  "detected_language": "hi",
+  "detected_language_name": "Hindi",
+  "language_probability": null,
+  "requested_whisper_model": "medium",
+  "model": null,
+  "transcription_source": "youtube_auto_caption",
+  "quality": {
+    "status": "review_required",
+    "score": 70,
+    "flags": [
+      "low_vocabulary_diversity"
+    ],
+    "source": "youtube_auto_caption",
+    "segment_count": 4132,
+    "text_character_count": 169937,
+    "token_count": 60682,
+    "unique_token_ratio": 0.013,
+    "max_token_share": 0.0664,
+    "punctuation_symbol_ratio": 0.0118,
+    "mean_avg_logprob": null,
+    "mean_no_speech_prob": null,
+    "mean_compression_ratio": null,
+    "language_probability": null,
+    "duration_seconds": 19006.0,
+    "words_per_minute": 191.57
+  },
+  "caption_metadata": {
+    "track_language": "hi-orig",
+    "track_kind": "automatic",
+    "caption_file": "source.hi-orig.vtt"
+  },
+  "transcript_file": "transcript.hi.md",
+  "audio_duration": 19006,
+  "elapsed_seconds": null,
+  "device": null,
+  "compute_type": null,
+  "captions": "prefer",
+  "language_warning": null
+}

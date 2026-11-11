@@ -1,0 +1,29 @@
+{
+  "pipeline_version": "2.0.0",
+  "playlist_title": "17 जून 2023 || श्री समवशरण विधान || आर्यिका रत्न 105 श्री पूर्णमति माताजी साबरमती अहमदाबाद गुजरात",
+  "playlist_id": "r4hrxMl24B8",
+  "source_url": "https://youtu.be/r4hrxMl24B8",
+  "requested_language": "auto",
+  "requested_whisper_model": "medium",
+  "effective_whisper_model": "medium",
+  "processed": 1,
+  "completed": 0,
+  "review_required": 1,
+  "skipped": 0,
+  "failed": 0,
+  "records": [
+    {
+      "playlist_index": 1,
+      "title": "17 जून 2023 || श्री समवशरण विधान || आर्यिका रत्न 105 श्री पूर्णमति माताजी साबरमती अहमदाबाद गुजरात",
+      "status": "review_required",
+      "quality_score": 70,
+      "quality_flags": [
+        "low_vocabulary_diversity"
+      ],
+      "language_name": "Hindi",
+      "transcription_source": "youtube_auto_caption",
+      "transcript_link": "videos/001_17-2023-105_r4hrxml24b8/transcript.hi.md"
+    }
+  ],
+  "updated_at_utc": "2026-11-11T06:42:40.599841+00:00"
+}

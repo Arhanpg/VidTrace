@@ -1,0 +1,49 @@
+{
+  "url": "https://www.youtube.com/watch?v=6fTqRoPGdzk",
+  "video_id": "6fTqRoPGdzk",
+  "title": "●समवशरण सम्पूर्ण जानकारी | ●देवो ओर केवलज्ञान के समय अतिशय ●समवशरण की भूमिया ●गंधकुटी ●मानस्तम्भ आदि",
+  "playlist_title": "●समवशरण सम्पूर्ण जानकारी | ●देवो ओर केवलज्ञान के समय अतिशय ●समवशरण की भूमिया ●गंधकुटी ●मानस्तम्भ आदि",
+  "playlist_id": "6fTqRoPGdzk",
+  "playlist_index": 1,
+  "generated_at_utc": "2026-11-06T17:48:12.546050+00:00",
+  "pipeline_version": "2.0.0",
+  "requested_language": "auto",
+  "detected_language": "hi",
+  "detected_language_name": "Hindi",
+  "language_probability": 0.978515625,
+  "requested_whisper_model": "medium",
+  "model": "medium",
+  "transcription_source": "faster_whisper",
+  "quality": {
+    "status": "review_required",
+    "score": 70,
+    "flags": [
+      "low_vocabulary_diversity"
+    ],
+    "source": "faster_whisper",
+    "segment_count": 112,
+    "text_character_count": 7220,
+    "token_count": 2589,
+    "unique_token_ratio": 0.1112,
+    "max_token_share": 0.0873,
+    "punctuation_symbol_ratio": 0.0253,
+    "mean_avg_logprob": -0.2087,
+    "mean_no_speech_prob": 0.1698,
+    "mean_compression_ratio": 2.3009,
+    "language_probability": 0.9785,
+    "duration_seconds": 502.979,
+    "words_per_minute": 308.84
+  },
+  "caption_metadata": {
+    "track_language": "hi-orig",
+    "track_kind": "automatic",
+    "caption_file": "source.hi-orig.vtt"
+  },
+  "transcript_file": "transcript.hi.md",
+  "audio_duration": 502.9790625,
+  "elapsed_seconds": 352.8442217999982,
+  "device": "cuda",
+  "compute_type": "int8_float16",
+  "captions": "prefer",
+  "language_warning": null
+}

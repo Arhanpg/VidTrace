@@ -1,0 +1,29 @@
+{
+  "pipeline_version": "2.0.0",
+  "playlist_title": "Samosaran 05 may | Live | श्री १००८ मज्जिनेन्द्र पंचकल्याणक एवं मानसतंभ प्रतिष्ठा महामहोत्सव खरगापुर",
+  "playlist_id": "053fJPHt4PU",
+  "source_url": "https://youtu.be/053fJPHt4PU",
+  "requested_language": "auto",
+  "requested_whisper_model": "medium",
+  "effective_whisper_model": "medium",
+  "processed": 1,
+  "completed": 0,
+  "review_required": 1,
+  "skipped": 0,
+  "failed": 0,
+  "records": [
+    {
+      "playlist_index": 1,
+      "title": "Samosaran 05 may | Live | श्री १००८ मज्जिनेन्द्र पंचकल्याणक एवं मानसतंभ प्रतिष्ठा महामहोत्सव खरगापुर",
+      "status": "review_required",
+      "quality_score": 70,
+      "quality_flags": [
+        "low_vocabulary_diversity"
+      ],
+      "language_name": "Hindi",
+      "transcription_source": "youtube_auto_caption",
+      "transcript_link": "videos/001_samosaran-05-may-live_053fjpht4pu/transcript.hi.md"
+    }
+  ],
+  "updated_at_utc": "2026-11-06T17:41:43.558939+00:00"
+}

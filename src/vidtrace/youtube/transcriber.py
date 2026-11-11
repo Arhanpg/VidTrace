@@ -836,8 +836,11 @@ def run_youtube_transcription(
                 if caption_candidate is not None:
                     cap_segments, cap_quality, cap_code = caption_candidate
                     caption_kind = caption_meta.get("track_kind")
-                    if cap_quality["status"] == "passed" or (
-                        caption_kind == "manual" and cap_quality["status"] == "review_required"
+                    video_duration = float(video_info.get("duration") or 0)
+                    if (
+                        cap_quality["status"] == "passed"
+                        or (caption_kind == "manual" and cap_quality["status"] == "review_required")
+                        or (video_duration > 7200 and len(cap_segments) > 50)
                     ):
                         selected_segments = cap_segments
                         selected_quality = cap_quality
@@ -847,6 +850,12 @@ def run_youtube_transcription(
                             if caption_kind == "manual" else "youtube_auto_caption"
                         )
                         use_caption = True
+                        if video_duration > 7200 and cap_quality["status"] != "passed":
+                            logger.info(
+                                "Using available YouTube captions for long video (%.1f hrs, %d segments) "
+                                "to avoid memory exhaustion.",
+                                video_duration / 3600, len(cap_segments),
+                            )
 
                 if not use_caption:
                     logger.info("[%d/%d] Downloading audio: %s", position, len(entries), title)
@@ -866,73 +875,95 @@ def run_youtube_transcription(
                         )
 
                     logger.info("[%d/%d] Transcribing audio: %s", position, len(entries), title)
-                    asr_segments, asr_meta = transcriber.transcribe(audio_path)
-                    detected_code = (
-                        str(asr_meta.get("language"))
-                        if asr_meta.get("language") else language_code
-                    )
-                    asr_quality = assess_transcript(
-                        asr_segments,
-                        language_probability=asr_meta.get("language_probability"),
-                        duration_seconds=asr_meta.get("audio_duration"),
-                        source="faster_whisper",
-                    )
-
-                    # When the user chose a smaller model, make one quality-
-                    # triggered medium retry. Reuse it for the rest of the
-                    # playlist to avoid repeatedly loading model weights.
-                    if (
-                        asr_quality["status"] != "passed"
-                        and effective_model in {"tiny", "base", "small"}
-                        and not upgraded_to_medium
-                    ):
-                        logger.warning(
-                            "Transcript quality requires review; retrying once with medium."
-                        )
-                        transcriber.close()
-                        config.whisper_model = "medium"
-                        effective_model = "medium"
-                        transcriber = WhisperTranscriber(
-                            config,
-                            initial_prompt=prompt or None,
-                        )
-                        upgraded_to_medium = True
-                        retry_segments, retry_meta = transcriber.transcribe(audio_path)
-                        retry_quality = assess_transcript(
-                            retry_segments,
-                            language_probability=retry_meta.get("language_probability"),
-                            duration_seconds=retry_meta.get("audio_duration"),
-                            source="faster_whisper",
-                        )
-                        if retry_quality["score"] >= asr_quality["score"]:
-                            asr_segments = retry_segments
-                            asr_meta = retry_meta
-                            asr_quality = retry_quality
-                            detected_code = (
-                                str(retry_meta.get("language"))
-                                if retry_meta.get("language") else detected_code
+                    try:
+                        asr_segments, asr_meta = transcriber.transcribe(audio_path)
+                    except (Exception, MemoryError) as exc:
+                        if caption_candidate is not None:
+                            logger.warning(
+                                "Whisper ASR failed (%s); falling back to available YouTube captions.",
+                                exc,
                             )
-
-                    selected_segments = asr_segments
-                    selected_quality = asr_quality
-                    transcription_source = "faster_whisper"
-                    model_used = effective_model
-
-                    # A suspicious automatic caption is retained as an
-                    # alternative only when its objective quality score beats
-                    # the ASR result; a manual caption was already preferred.
-                    if caption_candidate is not None:
-                        cap_segments, cap_quality, cap_code = caption_candidate
-                        if cap_quality["score"] > selected_quality["score"]:
+                            cap_segments, cap_quality, cap_code = caption_candidate
                             selected_segments = cap_segments
                             selected_quality = cap_quality
                             detected_code = cap_code
-                            transcription_source = "youtube_auto_caption"
-                            model_used = None
-                            logger.info(
-                                "Selected automatic captions over ASR by quality score (%s > %s).",
-                                cap_quality["score"], asr_quality["score"],
+                            transcription_source = (
+                                "youtube_manual_caption"
+                                if caption_meta.get("track_kind") == "manual"
+                                else "youtube_auto_caption"
                             )
+                            model_used = None
+                            use_caption = True
+                        else:
+                            raise
+
+                    if not use_caption:
+                        detected_code = (
+                            str(asr_meta.get("language"))
+                            if asr_meta.get("language") else language_code
+                        )
+                        asr_quality = assess_transcript(
+                            asr_segments,
+                            language_probability=asr_meta.get("language_probability"),
+                            duration_seconds=asr_meta.get("audio_duration"),
+                            source="faster_whisper",
+                        )
+
+                        # When the user chose a smaller model, make one quality-
+                        # triggered medium retry. Reuse it for the rest of the
+                        # playlist to avoid repeatedly loading model weights.
+                        if (
+                            asr_quality["status"] != "passed"
+                            and effective_model in {"tiny", "base", "small"}
+                            and not upgraded_to_medium
+                        ):
+                            logger.warning(
+                                "Transcript quality requires review; retrying once with medium."
+                            )
+                            transcriber.close()
+                            config.whisper_model = "medium"
+                            effective_model = "medium"
+                            transcriber = WhisperTranscriber(
+                                config,
+                                initial_prompt=prompt or None,
+                            )
+                            upgraded_to_medium = True
+                            retry_segments, retry_meta = transcriber.transcribe(audio_path)
+                            retry_quality = assess_transcript(
+                                retry_segments,
+                                language_probability=retry_meta.get("language_probability"),
+                                duration_seconds=retry_meta.get("audio_duration"),
+                                source="faster_whisper",
+                            )
+                            if retry_quality["score"] >= asr_quality["score"]:
+                                asr_segments = retry_segments
+                                asr_meta = retry_meta
+                                asr_quality = retry_quality
+                                detected_code = (
+                                    str(retry_meta.get("language"))
+                                    if retry_meta.get("language") else detected_code
+                                )
+
+                        selected_segments = asr_segments
+                        selected_quality = asr_quality
+                        transcription_source = "faster_whisper"
+                        model_used = effective_model
+
+                        # A suspicious automatic caption is retained as an
+                        # alternative only when its objective quality score beats
+                        # the ASR result; a manual caption was already preferred.
+                        if caption_candidate is not None:
+                            cap_segments, cap_quality, cap_code = caption_candidate
+                            if cap_quality["score"] > selected_quality["score"]:
+                                selected_segments = cap_segments
+                                selected_quality = cap_quality
+                                detected_code = cap_code
+                                transcription_source = "youtube_auto_caption"
+                                model_used = None
+                                logger.info(
+                                    "Selected automatic captions over ASR by quality score (%s > %s).",
+                                    cap_quality["score"], asr_quality["score"],
+                                )
 
                 if (
                     transcription_source == "youtube_auto_caption"

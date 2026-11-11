@@ -1,0 +1,49 @@
+{
+  "url": "https://www.youtube.com/watch?v=053fJPHt4PU",
+  "video_id": "053fJPHt4PU",
+  "title": "Samosaran 05 may | Live | श्री १००८ मज्जिनेन्द्र पंचकल्याणक एवं मानसतंभ प्रतिष्ठा महामहोत्सव खरगापुर",
+  "playlist_title": "Samosaran 05 may | Live | श्री १००८ मज्जिनेन्द्र पंचकल्याणक एवं मानसतंभ प्रतिष्ठा महामहोत्सव खरगापुर",
+  "playlist_id": "053fJPHt4PU",
+  "playlist_index": 1,
+  "generated_at_utc": "2026-11-06T17:41:43.549864+00:00",
+  "pipeline_version": "2.0.0",
+  "requested_language": "auto",
+  "detected_language": "hi",
+  "detected_language_name": "Hindi",
+  "language_probability": null,
+  "requested_whisper_model": "medium",
+  "model": null,
+  "transcription_source": "youtube_auto_caption",
+  "quality": {
+    "status": "review_required",
+    "score": 70,
+    "flags": [
+      "low_vocabulary_diversity"
+    ],
+    "source": "youtube_auto_caption",
+    "segment_count": 3964,
+    "text_character_count": 160192,
+    "token_count": 57345,
+    "unique_token_ratio": 0.0124,
+    "max_token_share": 0.0724,
+    "punctuation_symbol_ratio": 0.0035,
+    "mean_avg_logprob": null,
+    "mean_no_speech_prob": null,
+    "mean_compression_ratio": null,
+    "language_probability": null,
+    "duration_seconds": 11192.0,
+    "words_per_minute": 307.42
+  },
+  "caption_metadata": {
+    "track_language": "hi-orig",
+    "track_kind": "automatic",
+    "caption_file": "source.hi-orig.vtt"
+  },
+  "transcript_file": "transcript.hi.md",
+  "audio_duration": 11191.9485,
+  "elapsed_seconds": 5112.9731684000035,
+  "device": "cuda",
+  "compute_type": "int8_float16",
+  "captions": "prefer",
+  "language_warning": null
+}

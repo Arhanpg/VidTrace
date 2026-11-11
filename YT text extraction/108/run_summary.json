@@ -1,0 +1,29 @@
+{
+  "pipeline_version": "2.0.0",
+  "playlist_title": "जानें, भगवान महावीर का प्रथम समवशरण कहां लगा था?मुनि श्री 108 प्रणम्य सागर जी महाराज",
+  "playlist_id": "PHyJ0uol4m0",
+  "source_url": "https://youtu.be/PHyJ0uol4m0",
+  "requested_language": "auto",
+  "requested_whisper_model": "medium",
+  "effective_whisper_model": "medium",
+  "processed": 1,
+  "completed": 0,
+  "review_required": 1,
+  "skipped": 0,
+  "failed": 0,
+  "records": [
+    {
+      "playlist_index": 1,
+      "title": "जानें, भगवान महावीर का प्रथम समवशरण कहां लगा था?मुनि श्री 108 प्रणम्य सागर जी महाराज",
+      "status": "review_required",
+      "quality_score": 70,
+      "quality_flags": [
+        "low_vocabulary_diversity"
+      ],
+      "language_name": "Hindi",
+      "transcription_source": "faster_whisper",
+      "transcript_link": "videos/001_108_phyj0uol4m0/transcript.hi.md"
+    }
+  ],
+  "updated_at_utc": "2026-11-06T14:59:36.529853+00:00"
+}

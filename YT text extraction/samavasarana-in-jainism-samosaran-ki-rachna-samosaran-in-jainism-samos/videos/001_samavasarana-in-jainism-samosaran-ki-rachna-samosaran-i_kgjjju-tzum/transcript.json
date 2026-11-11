@@ -1,0 +1,3621 @@
+{
+  "source": {
+    "url": "https://www.youtube.com/watch?v=KgJJJU_TzUM",
+    "video_id": "KgJJJU_TzUM",
+    "title": "samavasarana in Jainism/samosaran ki rachna/samosaran in Jainism/samosaran kya hota hai",
+    "playlist_title": "samavasarana in Jainism/samosaran ki rachna/samosaran in Jainism/samosaran kya hota hai",
+    "playlist_id": "KgJJJU_TzUM",
+    "playlist_index": 1
+  },
+  "pipeline_version": "2.0.0",
+  "requested_language": "auto",
+  "detected_language": "hi",
+  "language_probability": 0.99755859375,
+  "model": "medium",
+  "transcription_source": "faster_whisper",
+  "quality": {
+    "status": "review_required",
+    "score": 80,
+    "flags": [
+      "high_compression_ratio"
+    ],
+    "source": "faster_whisper",
+    "segment_count": 32,
+    "text_character_count": 2522,
+    "token_count": 905,
+    "unique_token_ratio": 0.1657,
+    "max_token_share": 0.1083,
+    "punctuation_symbol_ratio": 0.0159,
+    "mean_avg_logprob": -0.1598,
+    "mean_no_speech_prob": 0.0841,
+    "mean_compression_ratio": 2.6255,
+    "language_probability": 0.9976,
+    "duration_seconds": 256.116,
+    "words_per_minute": 212.01
+  },
+  "caption_metadata": {
+    "track_language": "hi-orig",
+    "track_kind": "automatic",
+    "caption_file": "source.hi-orig.vtt"
+  },
+  "whisper_metadata": {
+    "language": "hi",
+    "language_probability": 0.99755859375,
+    "audio_duration": 256.116125,
+    "duration_after_vad": 249.890125,
+    "elapsed_seconds": 179.62750740000047,
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "model": "medium",
+    "decoder": {
+      "beam_size": 5,
+      "temperature_fallback": [
+        0.0,
+        0.2,
+        0.4,
+        0.6
+      ],
+      "compression_ratio_threshold": 2.4,
+      "log_prob_threshold": -1.0,
+      "no_speech_threshold": 0.6,
+      "condition_on_previous_text": false,
+      "vad_filter": true
+    },
+    "cuda_retry_error": null,
+    "segment_count": 32
+  },
+  "segments": [
+    {
+      "index": 0,
+      "start": 0.26,
+      "end": 4.02,
+      "text": "आज हम जानेंगे सम्वस्रन या समोसरन के बारेमे",
+      "words": [
+        {
+          "start": 0.26,
+          "end": 0.68,
+          "word": " आज",
+          "probability": 0.748779296875
+        },
+        {
+          "start": 0.68,
+          "end": 0.9,
+          "word": " हम",
+          "probability": 0.88037109375
+        },
+        {
+          "start": 0.9,
+          "end": 1.4,
+          "word": " जानेंगे",
+          "probability": 0.8778754340277778
+        },
+        {
+          "start": 1.4,
+          "end": 2.24,
+          "word": " सम्वस्रन",
+          "probability": 0.8212619357638888
+        },
+        {
+          "start": 2.24,
+          "end": 2.4,
+          "word": " या",
+          "probability": 0.8119303385416666
+        },
+        {
+          "start": 2.4,
+          "end": 3.22,
+          "word": " समोसरन",
+          "probability": 0.8573404947916666
+        },
+        {
+          "start": 3.22,
+          "end": 3.4,
+          "word": " के",
+          "probability": 0.967041015625
+        },
+        {
+          "start": 3.4,
+          "end": 4.02,
+          "word": " बारेमे",
+          "probability": 0.9105050223214286
+        }
+      ],
+      "quality": {
+        "avg_logprob": -0.11987854109870064,
+        "no_speech_prob": 0.0296783447265625,
+        "compression_ratio": 3.1767955801104972,
+        "temperature": 0.6,
+        "seek": 0
+      }
+    },
+    {
+      "index": 1,
+      "start": 4.02,
+      "end": 7.92,
+      "text": "क्या होता है सम्वस्रन कोन रचता है सम्वस्रन",
+      "words": [
+        {
+          "start": 4.02,
+          "end": 4.62,
+          "word": " क्या",
+          "probability": 0.788543701171875
+        },
+        {
+          "start": 4.62,
+          "end": 5.0,
+          "word": " होता",
+          "probability": 0.9580078125
+        },
+        {
+          "start": 5.0,
+          "end": 5.06,
+          "word": " है",
+          "probability": 0.9921875
+        },
+        {
+          "start": 5.06,
+          "end": 5.92,
+          "word": " सम्वस्रन",
+          "probability": 0.9485134548611112
+        },
+        {
+          "start": 5.92,
+          "end": 6.2,
+          "word": " कोन",
+          "probability": 0.5575358072916666
+        },
+        {
+          "start": 6.2,
+          "end": 6.76,
+          "word": " रचता",
+          "probability": 0.9298502604166666
+        },
+        {
+          "start": 6.76,
+          "end": 6.86,
+          "word": " है",
+          "probability": 0.989013671875
+        },
+        {
+          "start": 6.86,
+          "end": 7.92,
+          "word": " सम्वस्रन",
+          "probability": 0.9716796875
+        }
+      ],
+      "quality": {
+        "avg_logprob": -0.11987854109870064,
+        "no_speech_prob": 0.0296783447265625,
+        "compression_ratio": 3.1767955801104972,
+        "temperature": 0.6,
+        "seek": 0
+      }
+    },
+    {
+      "index": 2,
+      "start": 7.92,
+      "end": 12.44,
+      "text": "क्या सम्वस्रन अन्य सर्वग्य केवली बग्वान के लिये भी होता है",
+      "words": [
+        {
+          "start": 7.92,
+          "end": 8.24,
+          "word": " क्या",
+          "probability": 0.912109375
+        },
+        {
+          "start": 8.24,
+          "end": 9.08,
+          "word": " सम्वस्रन",
+          "probability": 0.9854600694444444
+        },
+        {
+          "start": 9.08,
+          "end": 9.42,
+          "word": " अन्य",
+          "probability": 0.94931640625
+        },
+        {
+          "start": 9.42,
+          "end": 10.12,
+          "word": " सर्वग्य",
+          "probability": 0.9041883680555556
+        },
+        {
+          "start": 10.12,
+          "end": 10.52,
+          "word": " केवली",
+          "probability": 0.8616536458333334
+        },
+        {
+          "start": 10.52,
+          "end": 11.06,
+          "word": " बग्वान",
+          "probability": 0.8840603298611112
+        },
+        {
+          "start": 11.06,
+          "end": 11.26,
+          "word": " के",
+          "probability": 0.981201171875
+        },
+        {
+          "start": 11.26,
+          "end": 11.62,
+          "word": " लिये",
+          "probability": 0.75703125
+        },
+        {
+          "start": 11.62,
+          "end": 11.62,
+          "word": " भी",
+          "probability": 0.728759765625
+        },
+        {
+          "start": 11.62,
+          "end": 12.04,
+          "word": " होता",
+          "probability": 0.9708251953125
+        },
+        {
+          "start": 12.04,
+          "end": 12.44,
+          "word": " है",
+          "probability": 0.99072265625
+        }
+      ],
+      "quality": {
+        "avg_logprob": -0.11987854109870064,
+        "no_speech_prob": 0.0296783447265625,
+        "compression_ratio": 3.1767955801104972,
+        "temperature": 0.6,
+        "seek": 0
+      }
+    },
+    {
+      "index": 3,
+      "start": 12.44,
+      "end": 14.74,
+      "text": "इन सब के बारेमे जानेंगे",
+      "words": [
+        {
+          "start": 12.44,
+          "end": 12.72,
+          "word": " इन",
+          "probability": 0.755615234375
+        },
+        {
+          "start": 12.72,
+          "end": 12.92,
+          "word": " सब",
+          "probability": 0.9248046875
+        },
+        {
+          "start": 12.92,
+          "end": 13.12,
+          "word": " के",
+          "probability": 0.84716796875
+        },
+        {
+          "start": 13.12,
+          "end": 13.84,
+          "word": " बारेमे",
+          "probability": 0.94482421875
+        },
+        {
+          "start": 13.84,
+          "end": 14.74,
+          "word": " जानेंगे",
+          "probability": 0.9855143229166666
+        }
+      ],
+      "quality": {
+        "avg_logprob": -0.11987854109870064,
+        "no_speech_prob": 0.0296783447265625,
+        "compression_ratio": 3.1767955801104972,
+        "temperature": 0.6,
+        "seek": 0
+      }
+    },
+    {
+      "index": 4,
+      "start": 14.74,
+      "end": 30.29,
+      "text": "तो सम्वस्रन केवल तिर्थंकर बग्वान के लिये होता है",
+      "words": [
+        {
+          "start": 14.74,
+          "end": 14.9,
+          "word": " तो",
+          "probability": 0.82177734375
+        },
+        {
+          "start": 14.9,
+          "end": 15.56,
+          "word": " सम्वस्रन",
+          "probability": 0.9841037326388888
+        },
+        {
+          "start": 15.56,
+          "end": 15.92,
+          "word": " केवल",
+          "probability": 0.846240234375
+        },
+        {
+          "start": 15.92,
+          "end": 16.52,
+          "word": " तिर्थंकर",
+          "probability": 0.8072021484375
+        },
+        {
+          "start": 16.52,
+          "end": 17.04,
+          "word": " बग्वान",
+          "probability": 0.9503038194444444
+        },
+        {
+          "start": 17.04,
+          "end": 17.24,
+          "word": " के",
+          "probability": 0.985107421875
+        },
+        {
+          "start": 17.24,
+          "end": 17.48,
+          "word": " लिये",
+          "probability": 0.9609375
+        },
+        {
+          "start": 17.48,
+          "end": 21.2,
+          "word": " होता",
+          "probability": 0.9786376953125
+        },
+        {
+          "start": 21.25,
+          "end": 30.29,
+          "word": " है",
+          "probability": 0.99072265625
+        }
+      ],
+      "quality": {
+        "avg_logprob": -0.11987854109870064,
+        "no_speech_prob": 0.0296783447265625,
+        "compression_ratio": 3.1767955801104972,
+        "temperature": 0.6,
+        "seek": 0
+      }
+    },
+    {
+      "index": 5,
+      "start": 30.29,
+      "end": 41.99,
+      "text": "बग्वान के दर्षन, वन्दन, परियू पाश्ना करने के लिए मनुष्य देव आदि के परीशत के रूप में एकत्रित होने को भी सम्वस्रन कहा जाता है।",
+      "words": [
+        {
+          "start": 30.29,
+          "end": 31.07,
+          "word": " बग्वान",
+          "probability": 0.7450086805555556
+        },
+        {
+          "start": 31.07,
+          "end": 31.19,
+          "word": " के",
+          "probability": 0.93359375
+        },
+        {
+          "start": 31.19,
+          "end": 31.81,
+          "word": " दर्षन,",
+          "probability": 0.7946428571428571
+        },
+        {
+          "start": 31.81,
+          "end": 32.39,
+          "word": " वन्दन,",
+          "probability": 0.8115583147321429
+        },
+        {
+          "start": 32.45,
+          "end": 32.91,
+          "word": " परियू",
+          "probability": 0.8003976004464286
+        },
+        {
+          "start": 32.91,
+          "end": 33.41,
+          "word": " पाश्ना",
+          "probability": 0.80615234375
+        },
+        {
+          "start": 33.41,
+          "end": 33.73,
+          "word": " करने",
+          "probability": 0.96728515625
+        },
+        {
+          "start": 33.73,
+          "end": 33.99,
+          "word": " के",
+          "probability": 0.941162109375
+        },
+        {
+          "start": 33.99,
+          "end": 34.49,
+          "word": " लिए",
+          "probability": 0.88291015625
+        },
+        {
+          "start": 34.49,
+          "end": 35.23,
+          "word": " मनुष्य",
+          "probability": 0.8299560546875
+        },
+        {
+          "start": 35.23,
+          "end": 35.63,
+          "word": " देव",
+          "probability": 0.858251953125
+        },
+        {
+          "start": 35.63,
+          "end": 35.99,
+          "word": " आदि",
+          "probability": 0.83056640625
+        },
+        {
+          "start": 35.99,
+          "end": 36.41,
+          "word": " के",
+          "probability": 0.76953125
+        },
+        {
+          "start": 36.41,
+          "end": 37.01,
+          "word": " परीशत",
+          "probability": 0.8313337053571429
+        },
+        {
+          "start": 37.01,
+          "end": 37.17,
+          "word": " के",
+          "probability": 0.942626953125
+        },
+        {
+          "start": 37.17,
+          "end": 37.51,
+          "word": " रूप",
+          "probability": 0.9686686197916666
+        },
+        {
+          "start": 37.51,
+          "end": 37.79,
+          "word": " में",
+          "probability": 0.9606119791666666
+        },
+        {
+          "start": 37.79,
+          "end": 38.53,
+          "word": " एकत्रित",
+          "probability": 0.902587890625
+        },
+        {
+          "start": 38.53,
+          "end": 38.91,
+          "word": " होने",
+          "probability": 0.939453125
+        },
+        {
+          "start": 38.91,
+          "end": 39.15,
+          "word": " को",
+          "probability": 0.974853515625
+        },
+        {
+          "start": 39.15,
+          "end": 39.57,
+          "word": " भी",
+          "probability": 0.9552408854166666
+        },
+        {
+          "start": 39.57,
+          "end": 40.41,
+          "word": " सम्वस्रन",
+          "probability": 0.8384060329861112
+        },
+        {
+          "start": 40.41,
+          "end": 40.89,
+          "word": " कहा",
+          "probability": 0.93212890625
+        },
+        {
+          "start": 40.89,
+          "end": 41.37,
+          "word": " जाता",
+          "probability": 0.95908203125
+        },
+        {
+          "start": 41.37,
+          "end": 41.99,
+          "word": " है।",
+          "probability": 0.81121826171875
+        }
+      ],
+      "quality": {
+        "avg_logprob": -0.16472222434149847,
+        "no_speech_prob": 0.0279541015625,
+        "compression_ratio": 2.279835390946502,
+        "temperature": 0.0,
+        "seek": 2998
+      }
+    },
+    {
+      "index": 6,
+      "start": 42.89,
+      "end": 55.69,
+      "text": "जिस चेत्र यानी गाम या नगर में अन्या मतावलंबी अधिक होते हैं या स्रोतागन बहुत अदिक आते जाते हैं वहां पर देवता सम्वस्रन की रच्ना करते हैं।",
+      "words": [
+        {
+          "start": 42.89,
+          "end": 43.33,
+          "word": " जिस",
+          "probability": 0.71514892578125
+        },
+        {
+          "start": 43.33,
+          "end": 44.01,
+          "word": " चेत्र",
+          "probability": 0.8917643229166666
+        },
+        {
+          "start": 44.01,
+          "end": 44.47,
+          "word": " यानी",
+          "probability": 0.7533203125
+        },
+        {
+          "start": 44.47,
+          "end": 44.99,
+          "word": " गाम",
+          "probability": 0.83380126953125
+        },
+        {
+          "start": 44.99,
+          "end": 45.25,
+          "word": " या",
+          "probability": 0.8017578125
+        },
+        {
+          "start": 45.25,
+          "end": 45.69,
+          "word": " नगर",
+          "probability": 0.9779296875
+        },
+        {
+          "start": 45.69,
+          "end": 46.21,
+          "word": " में",
+          "probability": 0.9342447916666666
+        },
+        {
+          "start": 46.21,
+          "end": 46.77,
+          "word": " अन्या",
+          "probability": 0.8020833333333334
+        },
+        {
+          "start": 46.77,
+          "end": 47.53,
+          "word": " मतावलंबी",
+          "probability": 0.836865234375
+        },
+        {
+          "start": 47.53,
+          "end": 47.93,
+          "word": " अधिक",
+          "probability": 0.89453125
+        },
+        {
+          "start": 47.93,
+          "end": 48.37,
+          "word": " होते",
+          "probability": 0.94482421875
+        },
+        {
+          "start": 48.37,
+          "end": 48.59,
+          "word": " हैं",
+          "probability": 0.8893229166666666
+        },
+        {
+          "start": 48.59,
+          "end": 48.71,
+          "word": " या",
+          "probability": 0.9168294270833334
+        },
+        {
+          "start": 48.71,
+          "end": 49.65,
+          "word": " स्रोतागन",
+          "probability": 0.8497721354166666
+        },
+        {
+          "start": 49.65,
+          "end": 50.29,
+          "word": " बहुत",
+          "probability": 0.9440104166666666
+        },
+        {
+          "start": 50.29,
+          "end": 50.61,
+          "word": " अदिक",
+          "probability": 0.8901774088541666
+        },
+        {
+          "start": 50.61,
+          "end": 50.97,
+          "word": " आते",
+          "probability": 0.9345703125
+        },
+        {
+          "start": 50.97,
+          "end": 51.47,
+          "word": " जाते",
+          "probability": 0.9828125
+        },
+        {
+          "start": 51.47,
+          "end": 51.63,
+          "word": " हैं",
+          "probability": 0.9733072916666666
+        },
+        {
+          "start": 51.63,
+          "end": 52.05,
+          "word": " वहां",
+          "probability": 0.87861328125
+        },
+        {
+          "start": 52.05,
+          "end": 52.19,
+          "word": " पर",
+          "probability": 0.91552734375
+        },
+        {
+          "start": 52.19,
+          "end": 53.19,
+          "word": " देवता",
+          "probability": 0.9494280133928571
+        },
+        {
+          "start": 53.19,
+          "end": 53.99,
+          "word": " सम्वस्रन",
+          "probability": 0.8087022569444444
+        },
+        {
+          "start": 53.99,
+          "end": 54.15,
+          "word": " की",
+          "probability": 0.96142578125
+        },
+        {
+          "start": 54.15,
+          "end": 54.61,
+          "word": " रच्ना",
+          "probability": 0.8821149553571429
+        },
+        {
+          "start": 54.61,
+          "end": 55.05,
+          "word": " करते",
+          "probability": 0.95654296875
+        },
+        {
+          "start": 55.05,
+          "end": 55.69,
+          "word": " हैं।",
+          "probability": 0.815283203125
+        }
+      ],
+      "quality": {
+        "avg_logprob": -0.14402777353922527,
+        "no_speech_prob": 0.0179443359375,
+        "compression_ratio": 2.6199095022624435,
+        "temperature": 0.6,
+        "seek": 4168
+      }
+    },
+    {
+      "index": 7,
+      "start": 55.69,
+      "end": 62.99,
+      "text": "सम्वस्रन की रच्ना इस प्रकार से की जाती हैं कि सम्वस्रन के चारो और तीन कोट होते हैं।",
+      "words": [
+        {
+          "start": 55.69,
+          "end": 56.43,
+          "word": " सम्वस्रन",
+          "probability": 0.9529079861111112
+        },
+        {
+          "start": 56.43,
+          "end": 56.55,
+          "word": " की",
+          "probability": 0.9833984375
+        },
+        {
+          "start": 56.55,
+          "end": 56.97,
+          "word": " रच्ना",
+          "probability": 0.9609375
+        },
+        {
+          "start": 56.97,
+          "end": 57.25,
+          "word": " इस",
+          "probability": 0.9791666666666666
+        },
+        {
+          "start": 57.25,
+          "end": 57.67,
+          "word": " प्रकार",
+          "probability": 0.89013671875
+        },
+        {
+          "start": 57.67,
+          "end": 57.77,
+          "word": " से",
+          "probability": 0.95556640625
+        },
+        {
+          "start": 57.77,
+          "end": 57.99,
+          "word": " की",
+          "probability": 0.89892578125
+        },
+        {
+          "start": 57.99,
+          "end": 58.45,
+          "word": " जाती",
+          "probability": 0.93994140625
+        },
+        {
+          "start": 58.45,
+          "end": 58.71,
+          "word": " हैं",
+          "probability": 0.9466145833333334
+        },
+        {
+          "start": 58.71,
+          "end": 58.75,
+          "word": " कि",
+          "probability": 0.845947265625
+        },
+        {
+          "start": 58.75,
+          "end": 59.55,
+          "word": " सम्वस्रन",
+          "probability": 0.9672309027777778
+        },
+        {
+          "start": 59.55,
+          "end": 60.17,
+          "word": " के",
+          "probability": 0.97314453125
+        },
+        {
+          "start": 60.17,
+          "end": 60.79,
+          "word": " चारो",
+          "probability": 0.97021484375
+        },
+        {
+          "start": 60.79,
+          "end": 61.11,
+          "word": " और",
+          "probability": 0.9513346354166666
+        },
+        {
+          "start": 61.11,
+          "end": 61.61,
+          "word": " तीन",
+          "probability": 0.847900390625
+        },
+        {
+          "start": 61.61,
+          "end": 61.91,
+          "word": " कोट",
+          "probability": 0.86474609375
+        },
+        {
+          "start": 61.91,
+          "end": 62.45,
+          "word": " होते",
+          "probability": 0.9420166015625
+        },
+        {
+          "start": 62.45,
+          "end": 62.99,
+          "word": " हैं।",
+          "probability": 0.9224609375
+        }
+      ],
+      "quality": {
+        "avg_logprob": -0.14402777353922527,
+        "no_speech_prob": 0.0179443359375,
+        "compression_ratio": 2.6199095022624435,
+        "temperature": 0.6,
+        "seek": 4168
+      }
+    },
+    {
+      "index": 8,
+      "start": 62.99,
+      "end": 68.19,
+      "text": "पहला कोट चान्दि का होता है और उस पर सोने के कंगुरे होते हैं.",
+      "words": [
+        {
+          "start": 62.99,
+          "end": 63.39,
+          "word": " पहला",
+          "probability": 0.5616943359375
+        },
+        {
+          "start": 63.39,
+          "end": 63.67,
+          "word": " कोट",
+          "probability": 0.823486328125
+        },
+        {
+          "start": 63.67,
+          "end": 64.13,
+          "word": " चान्दि",
+          "probability": 0.706573486328125
+        },
+        {
+          "start": 64.13,
+          "end": 64.25,
+          "word": " का",
+          "probability": 0.888427734375
+        },
+        {
+          "start": 64.25,
+          "end": 64.63,
+          "word": " होता",
+          "probability": 0.9345703125
+        },
+        {
+          "start": 64.63,
+          "end": 64.77,
+          "word": " है",
+          "probability": 0.987060546875
+        },
+        {
+          "start": 64.77,
+          "end": 65.05,
+          "word": " और",
+          "probability": 0.8942057291666666
+        },
+        {
+          "start": 65.05,
+          "end": 65.35,
+          "word": " उस",
+          "probability": 0.9816080729166666
+        },
+        {
+          "start": 65.35,
+          "end": 65.51,
+          "word": " पर",
+          "probability": 0.8567708333333334
+        },
+        {
+          "start": 65.51,
+          "end": 65.97,
+          "word": " सोने",
+          "probability": 0.9307861328125
+        },
+        {
+          "start": 65.97,
+          "end": 66.55,
+          "word": " के",
+          "probability": 0.974609375
+        },
+        {
+          "start": 66.55,
+          "end": 67.07,
+          "word": " कंगुरे",
+          "probability": 0.8876953125
+        },
+        {
+          "start": 67.07,
+          "end": 67.57,
+          "word": " होते",
+          "probability": 0.9686279296875
+        },
+        {
+          "start": 67.57,
+          "end": 68.19,
+          "word": " हैं.",
+          "probability": 0.9671223958333334
+        }
+      ],
+      "quality": {
+        "avg_logprob": -0.13826388253106012,
+        "no_speech_prob": 0.10498046875,
+        "compression_ratio": 2.923469387755102,
+        "temperature": 0.6,
+        "seek": 6178
+      }
+    },
+    {
+      "index": 9,
+      "start": 68.19,
+      "end": 79.89,
+      "text": "इस चान्दि के कोट के भीतर एक हजार तीन सो धनुश का अंतर छोडकर दूसरा कोट सोने का होता है उस पर रत्नो के कंगुरे होते हैं.",
+      "words": [
+        {
+          "start": 68.19,
+          "end": 68.77,
+          "word": " इस",
+          "probability": 0.9339192708333334
+        },
+        {
+          "start": 68.77,
+          "end": 69.41,
+          "word": " चान्दि",
+          "probability": 0.91021728515625
+        },
+        {
+          "start": 69.41,
+          "end": 69.61,
+          "word": " के",
+          "probability": 0.977783203125
+        },
+        {
+          "start": 69.61,
+          "end": 69.95,
+          "word": " कोट",
+          "probability": 0.927001953125
+        },
+        {
+          "start": 69.95,
+          "end": 70.21,
+          "word": " के",
+          "probability": 0.9619140625
+        },
+        {
+          "start": 70.21,
+          "end": 70.79,
+          "word": " भीतर",
+          "probability": 0.9412109375
+        },
+        {
+          "start": 70.79,
+          "end": 71.15,
+          "word": " एक",
+          "probability": 0.76220703125
+        },
+        {
+          "start": 71.15,
+          "end": 71.59,
+          "word": " हजार",
+          "probability": 0.824658203125
+        },
+        {
+          "start": 71.59,
+          "end": 71.95,
+          "word": " तीन",
+          "probability": 0.85693359375
+        },
+        {
+          "start": 71.95,
+          "end": 72.03,
+          "word": " सो",
+          "probability": 0.72314453125
+        },
+        {
+          "start": 72.03,
+          "end": 72.49,
+          "word": " धनुश",
+          "probability": 0.8241489955357143
+        },
+        {
+          "start": 72.49,
+          "end": 72.89,
+          "word": " का",
+          "probability": 0.91796875
+        },
+        {
+          "start": 72.89,
+          "end": 73.37,
+          "word": " अंतर",
+          "probability": 0.92451171875
+        },
+        {
+          "start": 73.37,
+          "end": 74.45,
+          "word": " छोडकर",
+          "probability": 0.8414132254464286
+        },
+        {
+          "start": 74.45,
+          "end": 75.13,
+          "word": " दूसरा",
+          "probability": 0.837890625
+        },
+        {
+          "start": 75.13,
+          "end": 75.51,
+          "word": " कोट",
+          "probability": 0.9405517578125
+        },
+        {
+          "start": 75.51,
+          "end": 76.11,
+          "word": " सोने",
+          "probability": 0.95263671875
+        },
+        {
+          "start": 76.11,
+          "end": 76.29,
+          "word": " का",
+          "probability": 0.9794921875
+        },
+        {
+          "start": 76.29,
+          "end": 76.63,
+          "word": " होता",
+          "probability": 0.97900390625
+        },
+        {
+          "start": 76.63,
+          "end": 76.77,
+          "word": " है",
+          "probability": 0.9892578125
+        },
+        {
+          "start": 76.77,
+          "end": 77.17,
+          "word": " उस",
+          "probability": 0.92626953125
+        },
+        {
+          "start": 77.17,
+          "end": 77.69,
+          "word": " पर",
+          "probability": 0.9586588541666666
+        },
+        {
+          "start": 77.69,
+          "end": 78.21,
+          "word": " रत्नो",
+          "probability": 0.8633626302083334
+        },
+        {
+          "start": 78.21,
+          "end": 78.39,
+          "word": " के",
+          "probability": 0.960205078125
+        },
+        {
+          "start": 78.39,
+          "end": 78.93,
+          "word": " कंगुरे",
+          "probability": 0.975830078125
+        },
+        {
+          "start": 78.93,
+          "end": 79.41,
+          "word": " होते",
+          "probability": 0.984130859375
+        },
+        {
+          "start": 79.41,
+          "end": 79.89,
+          "word": " हैं.",
+          "probability": 0.9596354166666666
+        }
+      ],
+      "quality": {
+        "avg_logprob": -0.13826388253106012,
+        "no_speech_prob": 0.10498046875,
+        "compression_ratio": 2.923469387755102,
+        "temperature": 0.6,
+        "seek": 6178
+      }
+    },
+    {
+      "index": 10,
+      "start": 79.89,
+      "end": 89.43,
+      "text": "फिर उसके भीतर एक हजार तीन्सो धनुस का अंतर या दूरी छोडकर चारो थरफ घिरा उवा तीस्रा कोट होता है",
+      "words": [
+        {
+          "start": 79.89,
+          "end": 80.23,
+          "word": " फिर",
+          "probability": 0.6982421875
+        },
+        {
+          "start": 80.23,
+          "end": 80.73,
+          "word": " उसके",
+          "probability": 0.9611328125
+        },
+        {
+          "start": 80.73,
+          "end": 81.37,
+          "word": " भीतर",
+          "probability": 0.92041015625
+        },
+        {
+          "start": 81.37,
+          "end": 81.71,
+          "word": " एक",
+          "probability": 0.7355143229166666
+        },
+        {
+          "start": 81.71,
+          "end": 82.25,
+          "word": " हजार",
+          "probability": 0.81240234375
+        },
+        {
+          "start": 82.25,
+          "end": 82.67,
+          "word": " तीन्सो",
+          "probability": 0.7864815848214286
+        },
+        {
+          "start": 82.67,
+          "end": 83.15,
+          "word": " धनुस",
+          "probability": 0.8453776041666666
+        },
+        {
+          "start": 83.15,
+          "end": 83.97,
+          "word": " का",
+          "probability": 0.881591796875
+        },
+        {
+          "start": 83.97,
+          "end": 84.47,
+          "word": " अंतर",
+          "probability": 0.91767578125
+        },
+        {
+          "start": 84.47,
+          "end": 84.65,
+          "word": " या",
+          "probability": 0.9560546875
+        },
+        {
+          "start": 84.65,
+          "end": 85.03,
+          "word": " दूरी",
+          "probability": 0.9085286458333334
+        },
+        {
+          "start": 85.03,
+          "end": 85.83,
+          "word": " छोडकर",
+          "probability": 0.8415178571428571
+        },
+        {
+          "start": 85.83,
+          "end": 86.31,
+          "word": " चारो",
+          "probability": 0.9515625
+        },
+        {
+          "start": 86.31,
+          "end": 86.67,
+          "word": " थरफ",
+          "probability": 0.7162109375
+        },
+        {
+          "start": 86.67,
+          "end": 87.13,
+          "word": " घिरा",
+          "probability": 0.8552734375
+        },
+        {
+          "start": 87.13,
+          "end": 87.83,
+          "word": " उवा",
+          "probability": 0.69873046875
+        },
+        {
+          "start": 87.83,
+          "end": 88.53,
+          "word": " तीस्रा",
+          "probability": 0.8201032366071429
+        },
+        {
+          "start": 88.53,
+          "end": 88.75,
+          "word": " कोट",
+          "probability": 0.85302734375
+        },
+        {
+          "start": 88.75,
+          "end": 89.21,
+          "word": " होता",
+          "probability": 0.9503173828125
+        },
+        {
+          "start": 89.21,
+          "end": 89.43,
+          "word": " है",
+          "probability": 0.98828125
+        }
+      ],
+      "quality": {
+        "avg_logprob": -0.17305555555555555,
+        "no_speech_prob": 0.0021800994873046875,
+        "compression_ratio": 2.397489539748954,
+        "temperature": 0.0,
+        "seek": 7868
+      }
+    },
+    {
+      "index": 11,
+      "start": 89.43,
+      "end": 96.45,
+      "text": "और ये तीस्रा कोट रत्नो का होता है और उस पर मनी रत्नो के ही कंगुरे होते हैं.",
+      "words": [
+        {
+          "start": 89.43,
+          "end": 89.73,
+          "word": " और",
+          "probability": 0.84765625
+        },
+        {
+          "start": 89.73,
+          "end": 89.97,
+          "word": " ये",
+          "probability": 0.9361979166666666
+        },
+        {
+          "start": 89.97,
+          "end": 90.61,
+          "word": " तीस्रा",
+          "probability": 0.9767020089285714
+        },
+        {
+          "start": 90.61,
+          "end": 91.01,
+          "word": " कोट",
+          "probability": 0.94873046875
+        },
+        {
+          "start": 91.01,
+          "end": 91.67,
+          "word": " रत्नो",
+          "probability": 0.917724609375
+        },
+        {
+          "start": 91.67,
+          "end": 91.81,
+          "word": " का",
+          "probability": 0.923828125
+        },
+        {
+          "start": 91.81,
+          "end": 92.25,
+          "word": " होता",
+          "probability": 0.9796142578125
+        },
+        {
+          "start": 92.25,
+          "end": 92.43,
+          "word": " है",
+          "probability": 0.989990234375
+        },
+        {
+          "start": 92.43,
+          "end": 92.67,
+          "word": " और",
+          "probability": 0.9578450520833334
+        },
+        {
+          "start": 92.67,
+          "end": 93.01,
+          "word": " उस",
+          "probability": 0.9920247395833334
+        },
+        {
+          "start": 93.01,
+          "end": 93.51,
+          "word": " पर",
+          "probability": 0.8683268229166666
+        },
+        {
+          "start": 93.51,
+          "end": 93.93,
+          "word": " मनी",
+          "probability": 0.857421875
+        },
+        {
+          "start": 93.93,
+          "end": 94.45,
+          "word": " रत्नो",
+          "probability": 0.97900390625
+        },
+        {
+          "start": 94.45,
+          "end": 94.73,
+          "word": " के",
+          "probability": 0.9765625
+        },
+        {
+          "start": 94.73,
+          "end": 94.79,
+          "word": " ही",
+          "probability": 0.939453125
+        },
+        {
+          "start": 94.79,
+          "end": 95.33,
+          "word": " कंगुरे",
+          "probability": 0.91680908203125
+        },
+        {
+          "start": 95.33,
+          "end": 95.83,
+          "word": " होते",
+          "probability": 0.9813232421875
+        },
+        {
+          "start": 95.83,
+          "end": 96.45,
+          "word": " हैं.",
+          "probability": 0.9503580729166666
+        }
+      ],
+      "quality": {
+        "avg_logprob": -0.17305555555555555,
+        "no_speech_prob": 0.0021800994873046875,
+        "compression_ratio": 2.397489539748954,
+        "temperature": 0.0,
+        "seek": 7868
+      }
+    },
+    {
+      "index": 12,
+      "start": 96.45,
+      "end": 106.31,
+      "text": "इस कोट के मद्य में अस्ट महा प्रातिहार्य से यॉक्त तिर्थंकर भग्वान विराज्मान होकर दरम का उब्देश देते हैं।",
+      "words": [
+        {
+          "start": 96.45,
+          "end": 96.67,
+          "word": " इस",
+          "probability": 0.6414388020833334
+        },
+        {
+          "start": 96.67,
+          "end": 97.15,
+          "word": " कोट",
+          "probability": 0.815185546875
+        },
+        {
+          "start": 97.15,
+          "end": 97.33,
+          "word": " के",
+          "probability": 0.941162109375
+        },
+        {
+          "start": 97.33,
+          "end": 97.69,
+          "word": " मद्य",
+          "probability": 0.92158203125
+        },
+        {
+          "start": 97.69,
+          "end": 98.15,
+          "word": " में",
+          "probability": 0.692626953125
+        },
+        {
+          "start": 98.15,
+          "end": 98.69,
+          "word": " अस्ट",
+          "probability": 0.818115234375
+        },
+        {
+          "start": 98.69,
+          "end": 99.23,
+          "word": " महा",
+          "probability": 0.8248697916666666
+        },
+        {
+          "start": 99.23,
+          "end": 99.95,
+          "word": " प्रातिहार्य",
+          "probability": 0.8201904296875
+        },
+        {
+          "start": 99.95,
+          "end": 100.27,
+          "word": " से",
+          "probability": 0.876708984375
+        },
+        {
+          "start": 100.27,
+          "end": 100.97,
+          "word": " यॉक्त",
+          "probability": 0.8385707310267857
+        },
+        {
+          "start": 100.97,
+          "end": 101.85,
+          "word": " तिर्थंकर",
+          "probability": 0.84423828125
+        },
+        {
+          "start": 101.85,
+          "end": 102.37,
+          "word": " भग्वान",
+          "probability": 0.8665364583333334
+        },
+        {
+          "start": 102.37,
+          "end": 103.11,
+          "word": " विराज्मान",
+          "probability": 0.9322620738636364
+        },
+        {
+          "start": 103.11,
+          "end": 103.93,
+          "word": " होकर",
+          "probability": 0.876708984375
+        },
+        {
+          "start": 103.93,
+          "end": 104.31,
+          "word": " दरम",
+          "probability": 0.721923828125
+        },
+        {
+          "start": 104.31,
+          "end": 104.63,
+          "word": " का",
+          "probability": 0.951904296875
+        },
+        {
+          "start": 104.63,
+          "end": 105.07,
+          "word": " उब्देश",
+          "probability": 0.734228515625
+        },
+        {
+          "start": 105.07,
+          "end": 105.57,
+          "word": " देते",
+          "probability": 0.94111328125
+        },
+        {
+          "start": 105.57,
+          "end": 106.31,
+          "word": " हैं।",
+          "probability": 0.848828125
+        }
+      ],
+      "quality": {
+        "avg_logprob": -0.19749999576144747,
+        "no_speech_prob": 0.0140380859375,
+        "compression_ratio": 2.543778801843318,
+        "temperature": 0.6,
+        "seek": 9524
+      }
+    },
+    {
+      "index": 13,
+      "start": 107.38,
+      "end": 114.42,
+      "text": "तिर्थंकर भग्वान के इशान कोन में स्रावक, स्राविकाएं और वैमानिक देव बैटते हैं।",
+      "words": [
+        {
+          "start": 107.38,
+          "end": 108.04,
+          "word": " तिर्थंकर",
+          "probability": 0.925537109375
+        },
+        {
+          "start": 108.04,
+          "end": 108.54,
+          "word": " भग्वान",
+          "probability": 0.9817708333333334
+        },
+        {
+          "start": 108.54,
+          "end": 108.72,
+          "word": " के",
+          "probability": 0.97265625
+        },
+        {
+          "start": 108.72,
+          "end": 109.36,
+          "word": " इशान",
+          "probability": 0.918701171875
+        },
+        {
+          "start": 109.36,
+          "end": 109.52,
+          "word": " कोन",
+          "probability": 0.7447916666666666
+        },
+        {
+          "start": 109.52,
+          "end": 109.74,
+          "word": " में",
+          "probability": 0.9617513020833334
+        },
+        {
+          "start": 109.74,
+          "end": 110.52,
+          "word": " स्रावक,",
+          "probability": 0.8978097098214286
+        },
+        {
+          "start": 110.54,
+          "end": 111.78,
+          "word": " स्राविकाएं",
+          "probability": 0.8902384440104166
+        },
+        {
+          "start": 111.78,
+          "end": 112.02,
+          "word": " और",
+          "probability": 0.9659830729166666
+        },
+        {
+          "start": 112.02,
+          "end": 112.76,
+          "word": " वैमानिक",
+          "probability": 0.871185302734375
+        },
+        {
+          "start": 112.76,
+          "end": 113.16,
+          "word": " देव",
+          "probability": 0.943359375
+        },
+        {
+          "start": 113.16,
+          "end": 113.78,
+          "word": " बैटते",
+          "probability": 0.7779017857142857
+        },
+        {
+          "start": 113.78,
+          "end": 114.42,
+          "word": " हैं।",
+          "probability": 0.842041015625
+        }
+      ],
+      "quality": {
+        "avg_logprob": -0.19749999576144747,
+        "no_speech_prob": 0.0140380859375,
+        "compression_ratio": 2.543778801843318,
+        "temperature": 0.6,
+        "seek": 9524
+      }
+    },
+    {
+      "index": 14,
+      "start": 114.42,
+      "end": 122.64,
+      "text": "जबकि आगने कोन में सादू साद्वी और वेमानिक देवों की देवियां बैटती हैं",
+      "words": [
+        {
+          "start": 114.42,
+          "end": 114.86,
+          "word": " जबकि",
+          "probability": 0.5401204427083334
+        },
+        {
+          "start": 114.86,
+          "end": 115.5,
+          "word": " आगने",
+          "probability": 0.8145345052083334
+        },
+        {
+          "start": 115.5,
+          "end": 115.82,
+          "word": " कोन",
+          "probability": 0.4960123697916667
+        },
+        {
+          "start": 115.82,
+          "end": 116.24,
+          "word": " में",
+          "probability": 0.9430338541666666
+        },
+        {
+          "start": 116.24,
+          "end": 116.88,
+          "word": " सादू",
+          "probability": 0.8487955729166666
+        },
+        {
+          "start": 116.88,
+          "end": 117.48,
+          "word": " साद्वी",
+          "probability": 0.799072265625
+        },
+        {
+          "start": 117.48,
+          "end": 117.68,
+          "word": " और",
+          "probability": 0.95068359375
+        },
+        {
+          "start": 117.68,
+          "end": 119.44,
+          "word": " वेमानिक",
+          "probability": 0.865203857421875
+        },
+        {
+          "start": 119.44,
+          "end": 120.1,
+          "word": " देवों",
+          "probability": 0.9005301339285714
+        },
+        {
+          "start": 120.1,
+          "end": 120.48,
+          "word": " की",
+          "probability": 0.903564453125
+        },
+        {
+          "start": 120.48,
+          "end": 121.38,
+          "word": " देवियां",
+          "probability": 0.8921440972222222
+        },
+        {
+          "start": 121.38,
+          "end": 121.86,
+          "word": " बैटती",
+          "probability": 0.7057756696428571
+        },
+        {
+          "start": 121.86,
+          "end": 122.64,
+          "word": " हैं",
+          "probability": 0.9207356770833334
+        }
+      ],
+      "quality": {
+        "avg_logprob": -0.14682607226901584,
+        "no_speech_prob": 0.2445068359375,
+        "compression_ratio": 2.939890710382514,
+        "temperature": 0.6,
+        "seek": 11214
+      }
+    },
+    {
+      "index": 15,
+      "start": 122.64,
+      "end": 130.42,
+      "text": "वायव्य कोन में भवन्पती आदी देव और वान्वन्तर आदी देव और जोतिश देव बैटते हैं",
+      "words": [
+        {
+          "start": 122.64,
+          "end": 123.34,
+          "word": " वायव्य",
+          "probability": 0.8560791015625
+        },
+        {
+          "start": 123.34,
+          "end": 123.72,
+          "word": " कोन",
+          "probability": 0.9178059895833334
+        },
+        {
+          "start": 123.72,
+          "end": 123.96,
+          "word": " में",
+          "probability": 0.9816080729166666
+        },
+        {
+          "start": 123.96,
+          "end": 124.82,
+          "word": " भवन्पती",
+          "probability": 0.836474609375
+        },
+        {
+          "start": 124.82,
+          "end": 125.3,
+          "word": " आदी",
+          "probability": 0.839453125
+        },
+        {
+          "start": 125.3,
+          "end": 125.8,
+          "word": " देव",
+          "probability": 0.944140625
+        },
+        {
+          "start": 125.8,
+          "end": 126.14,
+          "word": " और",
+          "probability": 0.9357096354166666
+        },
+        {
+          "start": 126.14,
+          "end": 127.48,
+          "word": " वान्वन्तर",
+          "probability": 0.8272816051136364
+        },
+        {
+          "start": 127.48,
+          "end": 127.98,
+          "word": " आदी",
+          "probability": 0.94443359375
+        },
+        {
+          "start": 127.98,
+          "end": 128.24,
+          "word": " देव",
+          "probability": 0.98623046875
+        },
+        {
+          "start": 128.24,
+          "end": 128.46,
+          "word": " और",
+          "probability": 0.986328125
+        },
+        {
+          "start": 128.46,
+          "end": 129.0,
+          "word": " जोतिश",
+          "probability": 0.89306640625
+        },
+        {
+          "start": 129.0,
+          "end": 129.34,
+          "word": " देव",
+          "probability": 0.91669921875
+        },
+        {
+          "start": 129.34,
+          "end": 129.9,
+          "word": " बैटते",
+          "probability": 0.8841378348214286
+        },
+        {
+          "start": 129.9,
+          "end": 130.42,
+          "word": " हैं",
+          "probability": 0.9637044270833334
+        }
+      ],
+      "quality": {
+        "avg_logprob": -0.14682607226901584,
+        "no_speech_prob": 0.2445068359375,
+        "compression_ratio": 2.939890710382514,
+        "temperature": 0.6,
+        "seek": 11214
+      }
+    },
+    {
+      "index": 16,
+      "start": 130.42,
+      "end": 141.18,
+      "text": "तो नेइ रित्य कोन में भवन्पती देवों की देवियां वान वंतर देवियों की देवियां और जोतिश देवों की देवियां बैटती हैं",
+      "words": [
+        {
+          "start": 130.42,
+          "end": 130.6,
+          "word": " तो",
+          "probability": 0.5948893229166666
+        },
+        {
+          "start": 130.6,
+          "end": 131.02,
+          "word": " नेइ",
+          "probability": 0.612060546875
+        },
+        {
+          "start": 131.02,
+          "end": 131.38,
+          "word": " रित्य",
+          "probability": 0.9091796875
+        },
+        {
+          "start": 131.38,
+          "end": 131.8,
+          "word": " कोन",
+          "probability": 0.5406087239583334
+        },
+        {
+          "start": 131.8,
+          "end": 132.02,
+          "word": " में",
+          "probability": 0.9602864583333334
+        },
+        {
+          "start": 132.02,
+          "end": 132.9,
+          "word": " भवन्पती",
+          "probability": 0.83056640625
+        },
+        {
+          "start": 132.9,
+          "end": 133.44,
+          "word": " देवों",
+          "probability": 0.9439871651785714
+        },
+        {
+          "start": 133.44,
+          "end": 133.86,
+          "word": " की",
+          "probability": 0.9013671875
+        },
+        {
+          "start": 133.86,
+          "end": 134.94,
+          "word": " देवियां",
+          "probability": 0.8739691840277778
+        },
+        {
+          "start": 134.94,
+          "end": 135.44,
+          "word": " वान",
+          "probability": 0.8843994140625
+        },
+        {
+          "start": 135.44,
+          "end": 135.98,
+          "word": " वंतर",
+          "probability": 0.739892578125
+        },
+        {
+          "start": 135.98,
+          "end": 136.72,
+          "word": " देवियों",
+          "probability": 0.9698350694444444
+        },
+        {
+          "start": 136.72,
+          "end": 136.94,
+          "word": " की",
+          "probability": 0.9716796875
+        },
+        {
+          "start": 136.94,
+          "end": 137.78,
+          "word": " देवियां",
+          "probability": 0.9819878472222222
+        },
+        {
+          "start": 137.78,
+          "end": 137.98,
+          "word": " और",
+          "probability": 0.9822591145833334
+        },
+        {
+          "start": 137.98,
+          "end": 138.62,
+          "word": " जोतिश",
+          "probability": 0.8690708705357143
+        },
+        {
+          "start": 138.62,
+          "end": 139.58,
+          "word": " देवों",
+          "probability": 0.9695870535714286
+        },
+        {
+          "start": 139.58,
+          "end": 139.58,
+          "word": " की",
+          "probability": 0.979248046875
+        },
+        {
+          "start": 139.58,
+          "end": 140.22,
+          "word": " देवियां",
+          "probability": 0.9906141493055556
+        },
+        {
+          "start": 140.22,
+          "end": 140.68,
+          "word": " बैटती",
+          "probability": 0.7159946986607143
+        },
+        {
+          "start": 140.68,
+          "end": 141.18,
+          "word": " हैं",
+          "probability": 0.85693359375
+        }
+      ],
+      "quality": {
+        "avg_logprob": -0.17749999788072374,
+        "no_speech_prob": 0.0179595947265625,
+        "compression_ratio": 2.716417910447761,
+        "temperature": 0.6,
+        "seek": 12814
+      }
+    },
+    {
+      "index": 17,
+      "start": 141.18,
+      "end": 146.4,
+      "text": "इस प्रकार बारा तरक की परीषद वहां पर जुडती हैं",
+      "words": [
+        {
+          "start": 141.18,
+          "end": 141.44,
+          "word": " इस",
+          "probability": 0.7686360677083334
+        },
+        {
+          "start": 141.44,
+          "end": 142.22,
+          "word": " प्रकार",
+          "probability": 0.87158203125
+        },
+        {
+          "start": 142.22,
+          "end": 142.92,
+          "word": " बारा",
+          "probability": 0.863720703125
+        },
+        {
+          "start": 142.92,
+          "end": 143.32,
+          "word": " तरक",
+          "probability": 0.733917236328125
+        },
+        {
+          "start": 143.32,
+          "end": 143.44,
+          "word": " की",
+          "probability": 0.7958984375
+        },
+        {
+          "start": 143.44,
+          "end": 144.1,
+          "word": " परीषद",
+          "probability": 0.7928466796875
+        },
+        {
+          "start": 144.1,
+          "end": 144.58,
+          "word": " वहां",
+          "probability": 0.8994140625
+        },
+        {
+          "start": 144.58,
+          "end": 145.04,
+          "word": " पर",
+          "probability": 0.9005533854166666
+        },
+        {
+          "start": 145.04,
+          "end": 145.58,
+          "word": " जुडती",
+          "probability": 0.810791015625
+        },
+        {
+          "start": 145.58,
+          "end": 146.4,
+          "word": " हैं",
+          "probability": 0.8966471354166666
+        }
+      ],
+      "quality": {
+        "avg_logprob": -0.17749999788072374,
+        "no_speech_prob": 0.0179595947265625,
+        "compression_ratio": 2.716417910447761,
+        "temperature": 0.6,
+        "seek": 12814
+      }
+    },
+    {
+      "index": 18,
+      "start": 146.77,
+      "end": 161.57,
+      "text": "एक अन्य कथन के अनुसार चार प्रकार के देव, चार प्रकार की देव्यां और मनुष्य, मनुष्यनी, तिर्यंच और तिर्यंचनी इस तरह बारा प्रकार की परीशद बैटती हैं।",
+      "words": [
+        {
+          "start": 146.77,
+          "end": 146.99,
+          "word": " एक",
+          "probability": 0.644287109375
+        },
+        {
+          "start": 146.99,
+          "end": 147.45,
+          "word": " अन्य",
+          "probability": 0.909765625
+        },
+        {
+          "start": 147.45,
+          "end": 147.87,
+          "word": " कथन",
+          "probability": 0.72265625
+        },
+        {
+          "start": 147.87,
+          "end": 148.21,
+          "word": " के",
+          "probability": 0.968505859375
+        },
+        {
+          "start": 148.21,
+          "end": 149.29,
+          "word": " अनुसार",
+          "probability": 0.967529296875
+        },
+        {
+          "start": 149.29,
+          "end": 149.79,
+          "word": " चार",
+          "probability": 0.8758544921875
+        },
+        {
+          "start": 149.79,
+          "end": 150.33,
+          "word": " प्रकार",
+          "probability": 0.9270368303571429
+        },
+        {
+          "start": 150.33,
+          "end": 150.47,
+          "word": " के",
+          "probability": 0.818115234375
+        },
+        {
+          "start": 150.47,
+          "end": 151.01,
+          "word": " देव,",
+          "probability": 0.94609375
+        },
+        {
+          "start": 151.15,
+          "end": 151.65,
+          "word": " चार",
+          "probability": 0.97265625
+        },
+        {
+          "start": 151.65,
+          "end": 152.07,
+          "word": " प्रकार",
+          "probability": 0.9843052455357143
+        },
+        {
+          "start": 152.07,
+          "end": 152.19,
+          "word": " की",
+          "probability": 0.93603515625
+        },
+        {
+          "start": 152.19,
+          "end": 153.03,
+          "word": " देव्यां",
+          "probability": 0.8667534722222222
+        },
+        {
+          "start": 153.03,
+          "end": 153.43,
+          "word": " और",
+          "probability": 0.9215494791666666
+        },
+        {
+          "start": 153.43,
+          "end": 154.09,
+          "word": " मनुष्य,",
+          "probability": 0.8553466796875
+        },
+        {
+          "start": 154.57,
+          "end": 155.69,
+          "word": " मनुष्यनी,",
+          "probability": 0.945654296875
+        },
+        {
+          "start": 155.79,
+          "end": 156.35,
+          "word": " तिर्यंच",
+          "probability": 0.8687608506944444
+        },
+        {
+          "start": 156.35,
+          "end": 156.55,
+          "word": " और",
+          "probability": 0.8990885416666666
+        },
+        {
+          "start": 156.55,
+          "end": 157.69,
+          "word": " तिर्यंचनी",
+          "probability": 0.9352361505681818
+        },
+        {
+          "start": 157.69,
+          "end": 158.17,
+          "word": " इस",
+          "probability": 0.8997395833333334
+        },
+        {
+          "start": 158.17,
+          "end": 158.55,
+          "word": " तरह",
+          "probability": 0.616241455078125
+        },
+        {
+          "start": 158.55,
+          "end": 159.01,
+          "word": " बारा",
+          "probability": 0.97197265625
+        },
+        {
+          "start": 159.01,
+          "end": 159.49,
+          "word": " प्रकार",
+          "probability": 0.9782366071428571
+        },
+        {
+          "start": 159.49,
+          "end": 159.63,
+          "word": " की",
+          "probability": 0.971923828125
+        },
+        {
+          "start": 159.63,
+          "end": 160.21,
+          "word": " परीशद",
+          "probability": 0.782806396484375
+        },
+        {
+          "start": 160.21,
+          "end": 160.79,
+          "word": " बैटती",
+          "probability": 0.7535574776785714
+        },
+        {
+          "start": 160.79,
+          "end": 161.57,
+          "word": " हैं।",
+          "probability": 0.734521484375
+        }
+      ],
+      "quality": {
+        "avg_logprob": -0.17027777353922527,
+        "no_speech_prob": 0.015625,
+        "compression_ratio": 2.482300884955752,
+        "temperature": 0.6,
+        "seek": 14412
+      }
+    },
+    {
+      "index": 19,
+      "start": 162.47,
+      "end": 171.21,
+      "text": "समवसरन की रचना होने के बाद समवसरन के पहले कोट में चडने के लिए 10,000 स्टीडियां होती हैं",
+      "words": [
+        {
+          "start": 162.47,
+          "end": 163.19,
+          "word": " समवसरन",
+          "probability": 0.6920689174107143
+        },
+        {
+          "start": 163.19,
+          "end": 163.33,
+          "word": " की",
+          "probability": 0.8017578125
+        },
+        {
+          "start": 163.33,
+          "end": 163.85,
+          "word": " रचना",
+          "probability": 0.9076334635416666
+        },
+        {
+          "start": 163.85,
+          "end": 164.37,
+          "word": " होने",
+          "probability": 0.9471435546875
+        },
+        {
+          "start": 164.37,
+          "end": 164.37,
+          "word": " के",
+          "probability": 0.89599609375
+        },
+        {
+          "start": 164.37,
+          "end": 164.73,
+          "word": " बाद",
+          "probability": 0.92314453125
+        },
+        {
+          "start": 164.73,
+          "end": 165.65,
+          "word": " समवसरन",
+          "probability": 0.9345703125
+        },
+        {
+          "start": 165.65,
+          "end": 166.17,
+          "word": " के",
+          "probability": 0.923828125
+        },
+        {
+          "start": 166.17,
+          "end": 166.69,
+          "word": " पहले",
+          "probability": 0.875
+        },
+        {
+          "start": 166.69,
+          "end": 167.09,
+          "word": " कोट",
+          "probability": 0.82080078125
+        },
+        {
+          "start": 167.09,
+          "end": 167.33,
+          "word": " में",
+          "probability": 0.9401041666666666
+        },
+        {
+          "start": 167.33,
+          "end": 167.77,
+          "word": " चडने",
+          "probability": 0.8216552734375
+        },
+        {
+          "start": 167.77,
+          "end": 168.07,
+          "word": " के",
+          "probability": 0.96533203125
+        },
+        {
+          "start": 168.07,
+          "end": 168.59,
+          "word": " लिए",
+          "probability": 0.90234375
+        },
+        {
+          "start": 168.59,
+          "end": 169.07,
+          "word": " 10",
+          "probability": 0.58056640625
+        },
+        {
+          "start": 169.07,
+          "end": 169.49,
+          "word": ",000",
+          "probability": 0.965576171875
+        },
+        {
+          "start": 169.49,
+          "end": 170.23,
+          "word": " स्टीडियां",
+          "probability": 0.7911709872159091
+        },
+        {
+          "start": 170.23,
+          "end": 170.61,
+          "word": " होती",
+          "probability": 0.9140625
+        },
+        {
+          "start": 170.61,
+          "end": 171.21,
+          "word": " हैं",
+          "probability": 0.7960611979166666
+        }
+      ],
+      "quality": {
+        "avg_logprob": -0.1609793112013075,
+        "no_speech_prob": 0.0187835693359375,
+        "compression_ratio": 2.574074074074074,
+        "temperature": 0.6,
+        "seek": 15892
+      }
+    },
+    {
+      "index": 20,
+      "start": 171.21,
+      "end": 177.63,
+      "text": "दूसरी और तीसरे कोट में चडने के लिए 5,000-5,000 पंगतियां होती हैं",
+      "words": [
+        {
+          "start": 171.21,
+          "end": 171.85,
+          "word": " दूसरी",
+          "probability": 0.7601143973214286
+        },
+        {
+          "start": 171.85,
+          "end": 172.19,
+          "word": " और",
+          "probability": 0.98583984375
+        },
+        {
+          "start": 172.19,
+          "end": 172.79,
+          "word": " तीसरे",
+          "probability": 0.8518880208333334
+        },
+        {
+          "start": 172.79,
+          "end": 173.11,
+          "word": " कोट",
+          "probability": 0.9564208984375
+        },
+        {
+          "start": 173.11,
+          "end": 173.31,
+          "word": " में",
+          "probability": 0.98681640625
+        },
+        {
+          "start": 173.31,
+          "end": 173.81,
+          "word": " चडने",
+          "probability": 0.97412109375
+        },
+        {
+          "start": 173.81,
+          "end": 174.03,
+          "word": " के",
+          "probability": 0.97900390625
+        },
+        {
+          "start": 174.03,
+          "end": 174.61,
+          "word": " लिए",
+          "probability": 0.96767578125
+        },
+        {
+          "start": 174.61,
+          "end": 175.13,
+          "word": " 5",
+          "probability": 0.6142578125
+        },
+        {
+          "start": 175.13,
+          "end": 175.75,
+          "word": ",000",
+          "probability": 0.872314453125
+        },
+        {
+          "start": 175.75,
+          "end": 175.83,
+          "word": "-5",
+          "probability": 0.613525390625
+        },
+        {
+          "start": 175.83,
+          "end": 176.03,
+          "word": ",000",
+          "probability": 0.99755859375
+        },
+        {
+          "start": 176.03,
+          "end": 176.63,
+          "word": " पंगतियां",
+          "probability": 0.826318359375
+        },
+        {
+          "start": 176.63,
+          "end": 177.03,
+          "word": " होती",
+          "probability": 0.971435546875
+        },
+        {
+          "start": 177.03,
+          "end": 177.63,
+          "word": " हैं",
+          "probability": 0.9593098958333334
+        }
+      ],
+      "quality": {
+        "avg_logprob": -0.1609793112013075,
+        "no_speech_prob": 0.0187835693359375,
+        "compression_ratio": 2.574074074074074,
+        "temperature": 0.6,
+        "seek": 15892
+      }
+    },
+    {
+      "index": 21,
+      "start": 177.63,
+      "end": 184.11,
+      "text": "इस प्रकार कुल 20,000 पंगतियां एक-एक हात की उंचाई पर होती हैं",
+      "words": [
+        {
+          "start": 177.63,
+          "end": 177.89,
+          "word": " इस",
+          "probability": 0.91357421875
+        },
+        {
+          "start": 177.89,
+          "end": 178.31,
+          "word": " प्रकार",
+          "probability": 0.9050641741071429
+        },
+        {
+          "start": 178.31,
+          "end": 178.95,
+          "word": " कुल",
+          "probability": 0.763671875
+        },
+        {
+          "start": 178.95,
+          "end": 179.33,
+          "word": " 20",
+          "probability": 0.83642578125
+        },
+        {
+          "start": 179.33,
+          "end": 179.79,
+          "word": ",000",
+          "probability": 0.9990234375
+        },
+        {
+          "start": 179.79,
+          "end": 180.85,
+          "word": " पंगतियां",
+          "probability": 0.9857421875
+        },
+        {
+          "start": 180.85,
+          "end": 181.27,
+          "word": " एक",
+          "probability": 0.9347330729166666
+        },
+        {
+          "start": 181.27,
+          "end": 181.53,
+          "word": "-एक",
+          "probability": 0.875732421875
+        },
+        {
+          "start": 181.53,
+          "end": 181.87,
+          "word": " हात",
+          "probability": 0.7898763020833334
+        },
+        {
+          "start": 181.87,
+          "end": 182.07,
+          "word": " की",
+          "probability": 0.93994140625
+        },
+        {
+          "start": 182.07,
+          "end": 182.79,
+          "word": " उंचाई",
+          "probability": 0.8104248046875
+        },
+        {
+          "start": 182.79,
+          "end": 182.91,
+          "word": " पर",
+          "probability": 0.9161783854166666
+        },
+        {
+          "start": 182.91,
+          "end": 183.45,
+          "word": " होती",
+          "probability": 0.9674072265625
+        },
+        {
+          "start": 183.45,
+          "end": 184.11,
+          "word": " हैं",
+          "probability": 0.97412109375
+        }
+      ],
+      "quality": {
+        "avg_logprob": -0.1609793112013075,
+        "no_speech_prob": 0.0187835693359375,
+        "compression_ratio": 2.574074074074074,
+        "temperature": 0.6,
+        "seek": 15892
+      }
+    },
+    {
+      "index": 22,
+      "start": 184.25,
+      "end": 190.59,
+      "text": "चार हाथ का एक धनुष होता है और दो हाजार धनुष का एक कोश होता है।",
+      "words": [
+        {
+          "start": 184.25,
+          "end": 184.79,
+          "word": " चार",
+          "probability": 0.685577392578125
+        },
+        {
+          "start": 184.79,
+          "end": 185.13,
+          "word": " हाथ",
+          "probability": 0.6802978515625
+        },
+        {
+          "start": 185.13,
+          "end": 185.41,
+          "word": " का",
+          "probability": 0.91748046875
+        },
+        {
+          "start": 185.41,
+          "end": 185.73,
+          "word": " एक",
+          "probability": 0.9200846354166666
+        },
+        {
+          "start": 185.73,
+          "end": 186.11,
+          "word": " धनुष",
+          "probability": 0.8037109375
+        },
+        {
+          "start": 186.11,
+          "end": 186.55,
+          "word": " होता",
+          "probability": 0.8951416015625
+        },
+        {
+          "start": 186.55,
+          "end": 186.71,
+          "word": " है",
+          "probability": 0.978271484375
+        },
+        {
+          "start": 186.71,
+          "end": 186.97,
+          "word": " और",
+          "probability": 0.888671875
+        },
+        {
+          "start": 186.97,
+          "end": 187.31,
+          "word": " दो",
+          "probability": 0.82861328125
+        },
+        {
+          "start": 187.31,
+          "end": 187.79,
+          "word": " हाजार",
+          "probability": 0.7481282552083334
+        },
+        {
+          "start": 187.79,
+          "end": 188.17,
+          "word": " धनुष",
+          "probability": 0.97900390625
+        },
+        {
+          "start": 188.17,
+          "end": 188.93,
+          "word": " का",
+          "probability": 0.975830078125
+        },
+        {
+          "start": 188.93,
+          "end": 189.43,
+          "word": " एक",
+          "probability": 0.978515625
+        },
+        {
+          "start": 189.43,
+          "end": 189.71,
+          "word": " कोश",
+          "probability": 0.7236328125
+        },
+        {
+          "start": 189.71,
+          "end": 190.27,
+          "word": " होता",
+          "probability": 0.96630859375
+        },
+        {
+          "start": 190.27,
+          "end": 190.59,
+          "word": " है।",
+          "probability": 0.7719573974609375
+        }
+      ],
+      "quality": {
+        "avg_logprob": -0.18902777989705405,
+        "no_speech_prob": 0.0372314453125,
+        "compression_ratio": 2.3815789473684212,
+        "temperature": 0.0,
+        "seek": 18056
+      }
+    },
+    {
+      "index": 23,
+      "start": 190.59,
+      "end": 195.41,
+      "text": "इस हिसाप से सम्वस्रन अधाई कोश उंचा होता है।",
+      "words": [
+        {
+          "start": 190.59,
+          "end": 190.77,
+          "word": " इस",
+          "probability": 0.96240234375
+        },
+        {
+          "start": 190.77,
+          "end": 191.25,
+          "word": " हिसाप",
+          "probability": 0.7080891927083334
+        },
+        {
+          "start": 191.25,
+          "end": 191.77,
+          "word": " से",
+          "probability": 0.97021484375
+        },
+        {
+          "start": 191.77,
+          "end": 192.71,
+          "word": " सम्वस्रन",
+          "probability": 0.8290201822916666
+        },
+        {
+          "start": 192.71,
+          "end": 193.39,
+          "word": " अधाई",
+          "probability": 0.8438197544642857
+        },
+        {
+          "start": 193.39,
+          "end": 193.81,
+          "word": " कोश",
+          "probability": 0.8880615234375
+        },
+        {
+          "start": 193.81,
+          "end": 194.35,
+          "word": " उंचा",
+          "probability": 0.8693033854166666
+        },
+        {
+          "start": 194.35,
+          "end": 194.85,
+          "word": " होता",
+          "probability": 0.981201171875
+        },
+        {
+          "start": 194.85,
+          "end": 195.41,
+          "word": " है।",
+          "probability": 0.86602783203125
+        }
+      ],
+      "quality": {
+        "avg_logprob": -0.18902777989705405,
+        "no_speech_prob": 0.0372314453125,
+        "compression_ratio": 2.3815789473684212,
+        "temperature": 0.0,
+        "seek": 18056
+      }
+    },
+    {
+      "index": 24,
+      "start": 195.41,
+      "end": 205.89,
+      "text": "किन्तु तिर्थंकर भग्वान की अतिषय के कारण चडने वालों की उमंग के होते हुए कोई भी चडने वाला थकावत अनुभव नहीं करता।",
+      "words": [
+        {
+          "start": 195.41,
+          "end": 195.77,
+          "word": " किन्तु",
+          "probability": 0.70654296875
+        },
+        {
+          "start": 195.77,
+          "end": 196.47,
+          "word": " तिर्थंकर",
+          "probability": 0.85244140625
+        },
+        {
+          "start": 196.47,
+          "end": 196.99,
+          "word": " भग्वान",
+          "probability": 0.8720160590277778
+        },
+        {
+          "start": 196.99,
+          "end": 197.13,
+          "word": " की",
+          "probability": 0.6522216796875
+        },
+        {
+          "start": 197.13,
+          "end": 197.77,
+          "word": " अतिषय",
+          "probability": 0.7766462053571429
+        },
+        {
+          "start": 197.77,
+          "end": 198.03,
+          "word": " के",
+          "probability": 0.955078125
+        },
+        {
+          "start": 198.03,
+          "end": 198.83,
+          "word": " कारण",
+          "probability": 0.871142578125
+        },
+        {
+          "start": 198.83,
+          "end": 199.51,
+          "word": " चडने",
+          "probability": 0.77978515625
+        },
+        {
+          "start": 199.51,
+          "end": 199.99,
+          "word": " वालों",
+          "probability": 0.8648274739583334
+        },
+        {
+          "start": 199.99,
+          "end": 200.05,
+          "word": " की",
+          "probability": 0.8994140625
+        },
+        {
+          "start": 200.05,
+          "end": 200.59,
+          "word": " उमंग",
+          "probability": 0.8061116536458334
+        },
+        {
+          "start": 200.59,
+          "end": 200.77,
+          "word": " के",
+          "probability": 0.9208984375
+        },
+        {
+          "start": 200.77,
+          "end": 201.19,
+          "word": " होते",
+          "probability": 0.9359130859375
+        },
+        {
+          "start": 201.19,
+          "end": 201.77,
+          "word": " हुए",
+          "probability": 0.9125
+        },
+        {
+          "start": 201.77,
+          "end": 202.27,
+          "word": " कोई",
+          "probability": 0.9107666015625
+        },
+        {
+          "start": 202.27,
+          "end": 202.41,
+          "word": " भी",
+          "probability": 0.9560546875
+        },
+        {
+          "start": 202.41,
+          "end": 202.97,
+          "word": " चडने",
+          "probability": 0.974609375
+        },
+        {
+          "start": 202.97,
+          "end": 203.37,
+          "word": " वाला",
+          "probability": 0.96669921875
+        },
+        {
+          "start": 203.37,
+          "end": 204.07,
+          "word": " थकावत",
+          "probability": 0.8833705357142857
+        },
+        {
+          "start": 204.07,
+          "end": 204.61,
+          "word": " अनुभव",
+          "probability": 0.87548828125
+        },
+        {
+          "start": 204.61,
+          "end": 205.03,
+          "word": " नहीं",
+          "probability": 0.966015625
+        },
+        {
+          "start": 205.03,
+          "end": 205.89,
+          "word": " करता।",
+          "probability": 0.7981770833333334
+        }
+      ],
+      "quality": {
+        "avg_logprob": -0.181527771419949,
+        "no_speech_prob": 0.01445770263671875,
+        "compression_ratio": 2.2768595041322315,
+        "temperature": 0.0,
+        "seek": 19172
+      }
+    },
+    {
+      "index": 25,
+      "start": 205.89,
+      "end": 212.81,
+      "text": "ऐसा दिगम्बर, मान्यता के अनुसार दिगम्बर ग्रन्तों में उल्लेक किया गया है।",
+      "words": [
+        {
+          "start": 205.89,
+          "end": 206.41,
+          "word": " ऐसा",
+          "probability": 0.8131103515625
+        },
+        {
+          "start": 206.41,
+          "end": 207.33,
+          "word": " दिगम्बर,",
+          "probability": 0.8570068359375
+        },
+        {
+          "start": 207.35,
+          "end": 208.03,
+          "word": " मान्यता",
+          "probability": 0.9010881696428571
+        },
+        {
+          "start": 208.03,
+          "end": 208.27,
+          "word": " के",
+          "probability": 0.969482421875
+        },
+        {
+          "start": 208.27,
+          "end": 208.71,
+          "word": " अनुसार",
+          "probability": 0.96484375
+        },
+        {
+          "start": 208.71,
+          "end": 209.61,
+          "word": " दिगम्बर",
+          "probability": 0.978271484375
+        },
+        {
+          "start": 209.61,
+          "end": 210.59,
+          "word": " ग्रन्तों",
+          "probability": 0.8042263454861112
+        },
+        {
+          "start": 210.59,
+          "end": 210.85,
+          "word": " में",
+          "probability": 0.9189453125
+        },
+        {
+          "start": 210.85,
+          "end": 211.31,
+          "word": " उल्लेक",
+          "probability": 0.8860909598214286
+        },
+        {
+          "start": 211.31,
+          "end": 211.73,
+          "word": " किया",
+          "probability": 0.83203125
+        },
+        {
+          "start": 211.73,
+          "end": 212.37,
+          "word": " गया",
+          "probability": 0.72247314453125
+        },
+        {
+          "start": 212.37,
+          "end": 212.81,
+          "word": " है।",
+          "probability": 0.898681640625
+        }
+      ],
+      "quality": {
+        "avg_logprob": -0.181527771419949,
+        "no_speech_prob": 0.01445770263671875,
+        "compression_ratio": 2.2768595041322315,
+        "temperature": 0.0,
+        "seek": 19172
+      }
+    },
+    {
+      "index": 26,
+      "start": 213.4,
+      "end": 219.86,
+      "text": "अब जानते हैं कि देवता कैसे पता करते हैं कि यहाँ पर समवस्रन की रचना करनी चाहिए।",
+      "words": [
+        {
+          "start": 213.4,
+          "end": 213.58,
+          "word": " अब",
+          "probability": 0.57830810546875
+        },
+        {
+          "start": 213.58,
+          "end": 214.06,
+          "word": " जानते",
+          "probability": 0.91357421875
+        },
+        {
+          "start": 214.06,
+          "end": 214.36,
+          "word": " हैं",
+          "probability": 0.8994140625
+        },
+        {
+          "start": 214.36,
+          "end": 214.4,
+          "word": " कि",
+          "probability": 0.821533203125
+        },
+        {
+          "start": 214.4,
+          "end": 214.92,
+          "word": " देवता",
+          "probability": 0.9319196428571429
+        },
+        {
+          "start": 214.92,
+          "end": 215.36,
+          "word": " कैसे",
+          "probability": 0.9290771484375
+        },
+        {
+          "start": 215.36,
+          "end": 215.7,
+          "word": " पता",
+          "probability": 0.849365234375
+        },
+        {
+          "start": 215.7,
+          "end": 216.1,
+          "word": " करते",
+          "probability": 0.942626953125
+        },
+        {
+          "start": 216.1,
+          "end": 216.28,
+          "word": " हैं",
+          "probability": 0.9786783854166666
+        },
+        {
+          "start": 216.28,
+          "end": 216.4,
+          "word": " कि",
+          "probability": 0.894775390625
+        },
+        {
+          "start": 216.4,
+          "end": 216.84,
+          "word": " यहाँ",
+          "probability": 0.8621419270833334
+        },
+        {
+          "start": 216.84,
+          "end": 217.3,
+          "word": " पर",
+          "probability": 0.9425455729166666
+        },
+        {
+          "start": 217.3,
+          "end": 218.04,
+          "word": " समवस्रन",
+          "probability": 0.83441162109375
+        },
+        {
+          "start": 218.04,
+          "end": 218.18,
+          "word": " की",
+          "probability": 0.9443359375
+        },
+        {
+          "start": 218.18,
+          "end": 218.64,
+          "word": " रचना",
+          "probability": 0.8961588541666666
+        },
+        {
+          "start": 218.64,
+          "end": 219.08,
+          "word": " करनी",
+          "probability": 0.90673828125
+        },
+        {
+          "start": 219.08,
+          "end": 219.86,
+          "word": " चाहिए।",
+          "probability": 0.7896050347222222
+        }
+      ],
+      "quality": {
+        "avg_logprob": -0.1701388888888889,
+        "no_speech_prob": 0.036651611328125,
+        "compression_ratio": 2.3723849372384938,
+        "temperature": 0.0,
+        "seek": 20912
+      }
+    },
+    {
+      "index": 27,
+      "start": 219.86,
+      "end": 229.38,
+      "text": "तो सास्त्रो के अनुसार जिस समय में जिन सासन की या तिर्थंकर भग्वान की विशिष्ट प्रभावना होने की समभावना रहती हैं,",
+      "words": [
+        {
+          "start": 219.86,
+          "end": 220.0,
+          "word": " तो",
+          "probability": 0.7525227864583334
+        },
+        {
+          "start": 220.0,
+          "end": 220.56,
+          "word": " सास्त्रो",
+          "probability": 0.810943603515625
+        },
+        {
+          "start": 220.56,
+          "end": 220.66,
+          "word": " के",
+          "probability": 0.8779296875
+        },
+        {
+          "start": 220.66,
+          "end": 221.18,
+          "word": " अनुसार",
+          "probability": 0.9580078125
+        },
+        {
+          "start": 221.18,
+          "end": 221.5,
+          "word": " जिस",
+          "probability": 0.91796875
+        },
+        {
+          "start": 221.5,
+          "end": 221.86,
+          "word": " समय",
+          "probability": 0.73583984375
+        },
+        {
+          "start": 221.86,
+          "end": 222.4,
+          "word": " में",
+          "probability": 0.9490559895833334
+        },
+        {
+          "start": 222.4,
+          "end": 222.84,
+          "word": " जिन",
+          "probability": 0.9691162109375
+        },
+        {
+          "start": 222.84,
+          "end": 223.34,
+          "word": " सासन",
+          "probability": 0.75677490234375
+        },
+        {
+          "start": 223.34,
+          "end": 223.76,
+          "word": " की",
+          "probability": 0.927001953125
+        },
+        {
+          "start": 223.76,
+          "end": 223.96,
+          "word": " या",
+          "probability": 0.9611002604166666
+        },
+        {
+          "start": 223.96,
+          "end": 224.62,
+          "word": " तिर्थंकर",
+          "probability": 0.811572265625
+        },
+        {
+          "start": 224.62,
+          "end": 225.2,
+          "word": " भग्वान",
+          "probability": 0.8807508680555556
+        },
+        {
+          "start": 225.2,
+          "end": 225.7,
+          "word": " की",
+          "probability": 0.969482421875
+        },
+        {
+          "start": 225.7,
+          "end": 226.34,
+          "word": " विशिष्ट",
+          "probability": 0.8176047585227273
+        },
+        {
+          "start": 226.34,
+          "end": 227.06,
+          "word": " प्रभावना",
+          "probability": 0.9451349431818182
+        },
+        {
+          "start": 227.06,
+          "end": 227.44,
+          "word": " होने",
+          "probability": 0.953125
+        },
+        {
+          "start": 227.44,
+          "end": 227.58,
+          "word": " की",
+          "probability": 0.926025390625
+        },
+        {
+          "start": 227.58,
+          "end": 228.36,
+          "word": " समभावना",
+          "probability": 0.8579372829861112
+        },
+        {
+          "start": 228.36,
+          "end": 228.78,
+          "word": " रहती",
+          "probability": 0.86533203125
+        },
+        {
+          "start": 228.78,
+          "end": 229.38,
+          "word": " हैं,",
+          "probability": 0.8191731770833334
+        }
+      ],
+      "quality": {
+        "avg_logprob": -0.1701388888888889,
+        "no_speech_prob": 0.036651611328125,
+        "compression_ratio": 2.3723849372384938,
+        "temperature": 0.0,
+        "seek": 20912
+      }
+    },
+    {
+      "index": 28,
+      "start": 229.38,
+      "end": 237.8,
+      "text": "उस समय या उसी चन देवता अपना उप्योग लगा कर देखते हैं और सम्वस्रन की रचना कर देते हैं।",
+      "words": [
+        {
+          "start": 229.38,
+          "end": 229.56,
+          "word": " उस",
+          "probability": 0.5487263997395834
+        },
+        {
+          "start": 229.56,
+          "end": 230.2,
+          "word": " समय",
+          "probability": 0.7166341145833334
+        },
+        {
+          "start": 230.2,
+          "end": 230.66,
+          "word": " या",
+          "probability": 0.9117838541666666
+        },
+        {
+          "start": 230.66,
+          "end": 231.06,
+          "word": " उसी",
+          "probability": 0.948974609375
+        },
+        {
+          "start": 231.06,
+          "end": 231.48,
+          "word": " चन",
+          "probability": 0.7757161458333334
+        },
+        {
+          "start": 231.48,
+          "end": 232.36,
+          "word": " देवता",
+          "probability": 0.9035993303571429
+        },
+        {
+          "start": 232.36,
+          "end": 232.8,
+          "word": " अपना",
+          "probability": 0.9685872395833334
+        },
+        {
+          "start": 232.8,
+          "end": 233.26,
+          "word": " उप्योग",
+          "probability": 0.8647189670138888
+        },
+        {
+          "start": 233.26,
+          "end": 233.64,
+          "word": " लगा",
+          "probability": 0.96953125
+        },
+        {
+          "start": 233.64,
+          "end": 233.82,
+          "word": " कर",
+          "probability": 0.6927490234375
+        },
+        {
+          "start": 233.82,
+          "end": 234.34,
+          "word": " देखते",
+          "probability": 0.9305943080357143
+        },
+        {
+          "start": 234.34,
+          "end": 234.74,
+          "word": " हैं",
+          "probability": 0.9208984375
+        },
+        {
+          "start": 234.74,
+          "end": 234.88,
+          "word": " और",
+          "probability": 0.939453125
+        },
+        {
+          "start": 234.88,
+          "end": 235.58,
+          "word": " सम्वस्रन",
+          "probability": 0.8170572916666666
+        },
+        {
+          "start": 235.58,
+          "end": 235.72,
+          "word": " की",
+          "probability": 0.97509765625
+        },
+        {
+          "start": 235.72,
+          "end": 236.62,
+          "word": " रचना",
+          "probability": 0.8677571614583334
+        },
+        {
+          "start": 236.62,
+          "end": 236.86,
+          "word": " कर",
+          "probability": 0.959716796875
+        },
+        {
+          "start": 236.86,
+          "end": 237.36,
+          "word": " देते",
+          "probability": 0.95810546875
+        },
+        {
+          "start": 237.36,
+          "end": 237.8,
+          "word": " हैं।",
+          "probability": 0.85888671875
+        }
+      ],
+      "quality": {
+        "avg_logprob": -0.16444444020589194,
+        "no_speech_prob": 0.308837890625,
+        "compression_ratio": 2.466666666666667,
+        "temperature": 0.6,
+        "seek": 22510
+      }
+    },
+    {
+      "index": 29,
+      "start": 238.97,
+      "end": 242.19,
+      "text": "तो ये थी सम्वस्रन से समबंदित संचिप्त जानकरी।",
+      "words": [
+        {
+          "start": 238.97,
+          "end": 239.09,
+          "word": " तो",
+          "probability": 0.8976236979166666
+        },
+        {
+          "start": 239.09,
+          "end": 239.29,
+          "word": " ये",
+          "probability": 0.8408203125
+        },
+        {
+          "start": 239.29,
+          "end": 239.49,
+          "word": " थी",
+          "probability": 0.8585611979166666
+        },
+        {
+          "start": 239.49,
+          "end": 240.19,
+          "word": " सम्वस्रन",
+          "probability": 0.9754231770833334
+        },
+        {
+          "start": 240.19,
+          "end": 240.35,
+          "word": " से",
+          "probability": 0.98388671875
+        },
+        {
+          "start": 240.35,
+          "end": 241.03,
+          "word": " समबंदित",
+          "probability": 0.7190212673611112
+        },
+        {
+          "start": 241.03,
+          "end": 241.73,
+          "word": " संचिप्त",
+          "probability": 0.8860677083333334
+        },
+        {
+          "start": 241.73,
+          "end": 242.19,
+          "word": " जानकरी।",
+          "probability": 0.8978949652777778
+        }
+      ],
+      "quality": {
+        "avg_logprob": -0.16444444020589194,
+        "no_speech_prob": 0.308837890625,
+        "compression_ratio": 2.466666666666667,
+        "temperature": 0.6,
+        "seek": 22510
+      }
+    },
+    {
+      "index": 30,
+      "start": 242.19,
+      "end": 252.73,
+      "text": "तो आजका प्रश्न है कि कितने लोग तेर्थंकर बनना चाते हैं और कितने लोग केवल सर्वग्य या केवली बनना चाते हैं कमेंट में बताएं",
+      "words": [
+        {
+          "start": 242.19,
+          "end": 242.93,
+          "word": " तो",
+          "probability": 0.5948079427083334
+        },
+        {
+          "start": 244.07,
+          "end": 244.49,
+          "word": " आजका",
+          "probability": 0.8570963541666666
+        },
+        {
+          "start": 244.49,
+          "end": 244.81,
+          "word": " प्रश्न",
+          "probability": 0.820037841796875
+        },
+        {
+          "start": 244.81,
+          "end": 244.99,
+          "word": " है",
+          "probability": 0.899169921875
+        },
+        {
+          "start": 244.99,
+          "end": 245.37,
+          "word": " कि",
+          "probability": 0.911865234375
+        },
+        {
+          "start": 245.37,
+          "end": 245.53,
+          "word": " कितने",
+          "probability": 0.67041015625
+        },
+        {
+          "start": 245.53,
+          "end": 245.73,
+          "word": " लोग",
+          "probability": 0.85771484375
+        },
+        {
+          "start": 245.73,
+          "end": 246.35,
+          "word": " तेर्थंकर",
+          "probability": 0.827783203125
+        },
+        {
+          "start": 246.35,
+          "end": 246.75,
+          "word": " बनना",
+          "probability": 0.90849609375
+        },
+        {
+          "start": 246.75,
+          "end": 247.15,
+          "word": " चाते",
+          "probability": 0.8794921875
+        },
+        {
+          "start": 247.15,
+          "end": 247.37,
+          "word": " हैं",
+          "probability": 0.9161783854166666
+        },
+        {
+          "start": 247.37,
+          "end": 247.55,
+          "word": " और",
+          "probability": 0.9052734375
+        },
+        {
+          "start": 247.55,
+          "end": 247.97,
+          "word": " कितने",
+          "probability": 0.97373046875
+        },
+        {
+          "start": 247.97,
+          "end": 248.23,
+          "word": " लोग",
+          "probability": 0.9869140625
+        },
+        {
+          "start": 248.23,
+          "end": 248.67,
+          "word": " केवल",
+          "probability": 0.92919921875
+        },
+        {
+          "start": 248.67,
+          "end": 249.37,
+          "word": " सर्वग्य",
+          "probability": 0.9236653645833334
+        },
+        {
+          "start": 249.37,
+          "end": 249.99,
+          "word": " या",
+          "probability": 0.85498046875
+        },
+        {
+          "start": 249.99,
+          "end": 250.53,
+          "word": " केवली",
+          "probability": 0.951171875
+        },
+        {
+          "start": 250.53,
+          "end": 250.91,
+          "word": " बनना",
+          "probability": 0.9802734375
+        },
+        {
+          "start": 250.91,
+          "end": 251.25,
+          "word": " चाते",
+          "probability": 0.9841796875
+        },
+        {
+          "start": 251.25,
+          "end": 251.47,
+          "word": " हैं",
+          "probability": 0.9695638020833334
+        },
+        {
+          "start": 251.47,
+          "end": 251.79,
+          "word": " कमेंट",
+          "probability": 0.8221842447916666
+        },
+        {
+          "start": 251.79,
+          "end": 251.99,
+          "word": " में",
+          "probability": 0.9630533854166666
+        },
+        {
+          "start": 251.99,
+          "end": 252.73,
+          "word": " बताएं",
+          "probability": 0.8834402901785714
+        }
+      ],
+      "quality": {
+        "avg_logprob": -0.16549928126663999,
+        "no_speech_prob": 0.422119140625,
+        "compression_ratio": 2.1846153846153844,
+        "temperature": 0.0,
+        "seek": 23710
+      }
+    },
+    {
+      "index": 31,
+      "start": 252.73,
+      "end": 255.87,
+      "text": "विडियो पसंद आया तो लाइक, शैर, सब्सक्राइब करें",
+      "words": [
+        {
+          "start": 252.73,
+          "end": 253.07,
+          "word": " विडियो",
+          "probability": 0.804351806640625
+        },
+        {
+          "start": 253.07,
+          "end": 253.43,
+          "word": " पसंद",
+          "probability": 0.793701171875
+        },
+        {
+          "start": 253.43,
+          "end": 253.67,
+          "word": " आया",
+          "probability": 0.8848876953125
+        },
+        {
+          "start": 253.67,
+          "end": 253.81,
+          "word": " तो",
+          "probability": 0.9694010416666666
+        },
+        {
+          "start": 253.81,
+          "end": 254.33,
+          "word": " लाइक,",
+          "probability": 0.8340657552083334
+        },
+        {
+          "start": 254.33,
+          "end": 254.75,
+          "word": " शैर,",
+          "probability": 0.75921630859375
+        },
+        {
+          "start": 254.79,
+          "end": 255.47,
+          "word": " सब्सक्राइब",
+          "probability": 0.8765775240384616
+        },
+        {
+          "start": 255.47,
+          "end": 255.87,
+          "word": " करें",
+          "probability": 0.9227294921875
+        }
+      ],
+      "quality": {
+        "avg_logprob": -0.16549928126663999,
+        "no_speech_prob": 0.422119140625,
+        "compression_ratio": 2.1846153846153844,
+        "temperature": 0.0,
+        "seek": 23710
+      }
+    }
+  ]
+}

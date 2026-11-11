@@ -1,0 +1,49 @@
+{
+  "url": "https://www.youtube.com/watch?v=jDzcOghVQ6Q",
+  "video_id": "jDzcOghVQ6Q",
+  "title": "Samosaran Se Divya Dhwani",
+  "playlist_title": "Samosaran Se Divya Dhwani",
+  "playlist_id": "jDzcOghVQ6Q",
+  "playlist_index": 1,
+  "generated_at_utc": "2026-11-06T18:37:14.376175+00:00",
+  "pipeline_version": "2.0.0",
+  "requested_language": "auto",
+  "detected_language": "hi",
+  "detected_language_name": "Hindi",
+  "language_probability": null,
+  "requested_whisper_model": "medium",
+  "model": null,
+  "transcription_source": "youtube_auto_caption",
+  "quality": {
+    "status": "review_required",
+    "score": 70,
+    "flags": [
+      "low_vocabulary_diversity"
+    ],
+    "source": "youtube_auto_caption",
+    "segment_count": 2203,
+    "text_character_count": 103327,
+    "token_count": 35269,
+    "unique_token_ratio": 0.0153,
+    "max_token_share": 0.0807,
+    "punctuation_symbol_ratio": 0.0279,
+    "mean_avg_logprob": null,
+    "mean_no_speech_prob": null,
+    "mean_compression_ratio": null,
+    "language_probability": null,
+    "duration_seconds": 4374.0,
+    "words_per_minute": 483.8
+  },
+  "caption_metadata": {
+    "track_language": "hi-orig",
+    "track_kind": "automatic",
+    "caption_file": "source.hi-orig.vtt"
+  },
+  "transcript_file": "transcript.hi.md",
+  "audio_duration": 4373.76,
+  "elapsed_seconds": 2007.1700512999996,
+  "device": "cuda",
+  "compute_type": "int8_float16",
+  "captions": "prefer",
+  "language_warning": null
+}

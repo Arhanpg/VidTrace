@@ -1,7 +1,7 @@
-# Transcript index — समवसरण के विविध रहस्य
+# Transcript index — ●समवशरण सम्पूर्ण जानकारी | ●देवो ओर केवलज्ञान के समय अतिशय ●समवशरण की भूमिया ●गंधकुटी ●मानस्तम्भ आदि
 
 - **Videos listed:** 1
 
 | # | Video | Status | Language | Transcript |
 |---:|---|---|---|---|
-| 1 | समवसरण के विविध रहस्य | completed | Hindi | [Open](videos/001_video_gkdunyi5j3c/transcript.hi.md) |
+| 1 | ●समवशरण सम्पूर्ण जानकारी \| ●देवो ओर केवलज्ञान के समय अतिशय ●समवशरण की भूमिया ●गंधकुटी ●मानस्तम्भ आदि | review_required | Hindi | [Open](videos/001_video_6ftqropgdzk/transcript.hi.md) |

@@ -1,0 +1,49 @@
+{
+  "url": "https://www.youtube.com/watch?v=9jKDDkkg694",
+  "video_id": "9jKDDkkg694",
+  "title": "Lockdown Shivir Session on \"SAMOSARAN\" by Smt. Kanchan Devi Ji Kankaria.",
+  "playlist_title": "Lockdown Shivir Session on \"SAMOSARAN\" by Smt. Kanchan Devi Ji Kankaria.",
+  "playlist_id": "9jKDDkkg694",
+  "playlist_index": 1,
+  "generated_at_utc": "2026-11-06T16:14:48.942115+00:00",
+  "pipeline_version": "2.0.0",
+  "requested_language": "auto",
+  "detected_language": "hi",
+  "detected_language_name": "Hindi",
+  "language_probability": null,
+  "requested_whisper_model": "medium",
+  "model": null,
+  "transcription_source": "youtube_auto_caption",
+  "quality": {
+    "status": "review_required",
+    "score": 70,
+    "flags": [
+      "low_vocabulary_diversity"
+    ],
+    "source": "youtube_auto_caption",
+    "segment_count": 3805,
+    "text_character_count": 209817,
+    "token_count": 73908,
+    "unique_token_ratio": 0.0109,
+    "max_token_share": 0.0804,
+    "punctuation_symbol_ratio": 0.0015,
+    "mean_avg_logprob": null,
+    "mean_no_speech_prob": null,
+    "mean_compression_ratio": null,
+    "language_probability": null,
+    "duration_seconds": 6764.0,
+    "words_per_minute": 655.6
+  },
+  "caption_metadata": {
+    "track_language": "hi-orig",
+    "track_kind": "automatic",
+    "caption_file": "source.hi-orig.vtt"
+  },
+  "transcript_file": "transcript.hi.md",
+  "audio_duration": 6764.2514375,
+  "elapsed_seconds": 4451.801959299999,
+  "device": "cuda",
+  "compute_type": "int8_float16",
+  "captions": "prefer",
+  "language_warning": null
+}

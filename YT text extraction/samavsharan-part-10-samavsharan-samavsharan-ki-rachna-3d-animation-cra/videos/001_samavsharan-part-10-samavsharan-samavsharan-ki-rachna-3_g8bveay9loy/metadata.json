@@ -1,0 +1,49 @@
+{
+  "url": "https://www.youtube.com/watch?v=g8BvEaY9LoY",
+  "video_id": "g8BvEaY9LoY",
+  "title": "Samavsharan (Part-10) | Samavsharan | Samavsharan Ki Rachna | 3d Animation | Crazy Mediaworks",
+  "playlist_title": "Samavsharan (Part-10) | Samavsharan | Samavsharan Ki Rachna | 3d Animation | Crazy Mediaworks",
+  "playlist_id": "g8BvEaY9LoY",
+  "playlist_index": 1,
+  "generated_at_utc": "2026-11-06T18:02:01.561031+00:00",
+  "pipeline_version": "2.0.0",
+  "requested_language": "auto",
+  "detected_language": "hi",
+  "detected_language_name": "Hindi",
+  "language_probability": null,
+  "requested_whisper_model": "medium",
+  "model": null,
+  "transcription_source": "youtube_auto_caption",
+  "quality": {
+    "status": "review_required",
+    "score": 100,
+    "flags": [
+      "automatic_captions_not_human_verified"
+    ],
+    "source": "youtube_auto_caption",
+    "segment_count": 35,
+    "text_character_count": 1070,
+    "token_count": 393,
+    "unique_token_ratio": 0.1832,
+    "max_token_share": 0.084,
+    "punctuation_symbol_ratio": 0.023,
+    "mean_avg_logprob": null,
+    "mean_no_speech_prob": null,
+    "mean_compression_ratio": null,
+    "language_probability": null,
+    "duration_seconds": 204.0,
+    "words_per_minute": 115.59
+  },
+  "caption_metadata": {
+    "track_language": "hi-orig",
+    "track_kind": "automatic",
+    "caption_file": "source.hi-orig.vtt"
+  },
+  "transcript_file": "transcript.hi.md",
+  "audio_duration": 204,
+  "elapsed_seconds": null,
+  "device": null,
+  "compute_type": null,
+  "captions": "prefer",
+  "language_warning": null
+}

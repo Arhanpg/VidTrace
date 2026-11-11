@@ -1,0 +1,29 @@
+{
+  "pipeline_version": "2.0.0",
+  "playlist_title": "Ep25: Samavasaran ka Rahasya | जहाँ शेर और हिरण साथ बैठते हैं | Jain Dharma ki Divya Sabha",
+  "playlist_id": "2Y_sQBapWBM",
+  "source_url": "https://youtu.be/2Y_sQBapWBM",
+  "requested_language": "auto",
+  "requested_whisper_model": "medium",
+  "effective_whisper_model": "medium",
+  "processed": 1,
+  "completed": 0,
+  "review_required": 1,
+  "skipped": 0,
+  "failed": 0,
+  "records": [
+    {
+      "playlist_index": 1,
+      "title": "Ep25: Samavasaran ka Rahasya | जहाँ शेर और हिरण साथ बैठते हैं | Jain Dharma ki Divya Sabha",
+      "status": "review_required",
+      "quality_score": 70,
+      "quality_flags": [
+        "low_vocabulary_diversity"
+      ],
+      "language_name": "Hindi",
+      "transcription_source": "faster_whisper",
+      "transcript_link": "videos/001_ep25-samavasaran-ka-rahasya-jain-dharma-ki-divya-sabha_2y-sqbapwbm/transcript.hi.md"
+    }
+  ],
+  "updated_at_utc": "2026-11-06T18:01:27.150480+00:00"
+}

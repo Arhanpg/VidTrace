@@ -1,0 +1,49 @@
+{
+  "url": "https://www.youtube.com/watch?v=3wlMq29K6TE",
+  "video_id": "3wlMq29K6TE",
+  "title": "समवसरण का थोकडा (ग्यारहवीं)-PART 1",
+  "playlist_title": "समवसरण का थोकडा (ग्यारहवीं)-PART 1",
+  "playlist_id": "3wlMq29K6TE",
+  "playlist_index": 1,
+  "generated_at_utc": "2026-11-06T20:56:23.422200+00:00",
+  "pipeline_version": "2.0.0",
+  "requested_language": "auto",
+  "detected_language": "hi",
+  "detected_language_name": "Hindi",
+  "language_probability": null,
+  "requested_whisper_model": "medium",
+  "model": null,
+  "transcription_source": "youtube_auto_caption",
+  "quality": {
+    "status": "review_required",
+    "score": 70,
+    "flags": [
+      "low_vocabulary_diversity"
+    ],
+    "source": "youtube_auto_caption",
+    "segment_count": 2004,
+    "text_character_count": 97736,
+    "token_count": 34990,
+    "unique_token_ratio": 0.0173,
+    "max_token_share": 0.0815,
+    "punctuation_symbol_ratio": 0.0016,
+    "mean_avg_logprob": null,
+    "mean_no_speech_prob": null,
+    "mean_compression_ratio": null,
+    "language_probability": null,
+    "duration_seconds": 4176.0,
+    "words_per_minute": 502.73
+  },
+  "caption_metadata": {
+    "track_language": "hi-orig",
+    "track_kind": "automatic",
+    "caption_file": "source.hi-orig.vtt"
+  },
+  "transcript_file": "transcript.hi.md",
+  "audio_duration": 4175.7373125,
+  "elapsed_seconds": 2818.260572700001,
+  "device": "cuda",
+  "compute_type": "int8_float16",
+  "captions": "prefer",
+  "language_warning": null
+}

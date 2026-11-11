@@ -1,0 +1,49 @@
+{
+  "url": "https://www.youtube.com/watch?v=KgJJJU_TzUM",
+  "video_id": "KgJJJU_TzUM",
+  "title": "samavasarana in Jainism/samosaran ki rachna/samosaran in Jainism/samosaran kya hota hai",
+  "playlist_title": "samavasarana in Jainism/samosaran ki rachna/samosaran in Jainism/samosaran kya hota hai",
+  "playlist_id": "KgJJJU_TzUM",
+  "playlist_index": 1,
+  "generated_at_utc": "2026-11-06T13:59:35.153169+00:00",
+  "pipeline_version": "2.0.0",
+  "requested_language": "auto",
+  "detected_language": "hi",
+  "detected_language_name": "Hindi",
+  "language_probability": 0.99755859375,
+  "requested_whisper_model": "medium",
+  "model": "medium",
+  "transcription_source": "faster_whisper",
+  "quality": {
+    "status": "review_required",
+    "score": 80,
+    "flags": [
+      "high_compression_ratio"
+    ],
+    "source": "faster_whisper",
+    "segment_count": 32,
+    "text_character_count": 2522,
+    "token_count": 905,
+    "unique_token_ratio": 0.1657,
+    "max_token_share": 0.1083,
+    "punctuation_symbol_ratio": 0.0159,
+    "mean_avg_logprob": -0.1598,
+    "mean_no_speech_prob": 0.0841,
+    "mean_compression_ratio": 2.6255,
+    "language_probability": 0.9976,
+    "duration_seconds": 256.116,
+    "words_per_minute": 212.01
+  },
+  "caption_metadata": {
+    "track_language": "hi-orig",
+    "track_kind": "automatic",
+    "caption_file": "source.hi-orig.vtt"
+  },
+  "transcript_file": "transcript.hi.md",
+  "audio_duration": 256.116125,
+  "elapsed_seconds": 179.62750740000047,
+  "device": "cuda",
+  "compute_type": "int8_float16",
+  "captions": "prefer",
+  "language_warning": null
+}

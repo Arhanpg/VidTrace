@@ -7,3618 +7,2672 @@
     "playlist_id": "1cq_Iwbvpvg",
     "playlist_index": 1
   },
+  "pipeline_version": "2.0.0",
   "requested_language": "auto",
   "detected_language": "hi",
-  "language_probability": 0.98193359375,
-  "model": "small",
+  "language_probability": 0.98974609375,
+  "model": "medium",
+  "transcription_source": "faster_whisper",
+  "quality": {
+    "status": "review_required",
+    "score": 80,
+    "flags": [
+      "high_compression_ratio"
+    ],
+    "source": "faster_whisper",
+    "segment_count": 41,
+    "text_character_count": 1898,
+    "token_count": 689,
+    "unique_token_ratio": 0.1509,
+    "max_token_share": 0.0827,
+    "punctuation_symbol_ratio": 0.0192,
+    "mean_avg_logprob": -0.1748,
+    "mean_no_speech_prob": 0.4755,
+    "mean_compression_ratio": 3.0192,
+    "language_probability": 0.9897,
+    "duration_seconds": 236.855,
+    "words_per_minute": 174.54
+  },
+  "caption_metadata": {},
   "whisper_metadata": {
     "language": "hi",
-    "language_probability": 0.98193359375,
+    "language_probability": 0.98974609375,
     "audio_duration": 236.8551875,
-    "duration_after_vad": 234.5831875,
-    "elapsed_seconds": 30.629410599998664,
+    "duration_after_vad": 231.2571875,
+    "elapsed_seconds": 156.3452232999989,
     "device": "cuda",
     "compute_type": "int8_float16",
-    "model": "small"
+    "model": "medium",
+    "decoder": {
+      "beam_size": 5,
+      "temperature_fallback": [
+        0.0,
+        0.2,
+        0.4,
+        0.6
+      ],
+      "compression_ratio_threshold": 2.4,
+      "log_prob_threshold": -1.0,
+      "no_speech_threshold": 0.6,
+      "condition_on_previous_text": false,
+      "vad_filter": true
+    },
+    "cuda_retry_error": null,
+    "segment_count": 41
   },
   "segments": [
     {
       "index": 0,
-      "start": 5.76,
-      "end": 29.98,
-      "text": "ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ",
+      "start": 0.01,
+      "end": 6.61,
+      "text": "जै जिने इंद्र। आज हम समोषरन से संबंदित प्रश्न जानेंगे।",
       "words": [
         {
-          "start": 5.76,
-          "end": 6.88,
-          "word": " ौ",
-          "probability": 0.20420328776041666
+          "start": 0.01,
+          "end": 0.63,
+          "word": " जै",
+          "probability": 0.7129720052083334
         },
         {
-          "start": 6.88,
-          "end": 7.52,
-          "word": " ौ",
-          "probability": 0.46523284912109375
+          "start": 0.63,
+          "end": 1.09,
+          "word": " जिने",
+          "probability": 0.73525390625
         },
         {
-          "start": 7.52,
-          "end": 11.18,
-          "word": " ौ",
-          "probability": 0.8766276041666666
+          "start": 1.09,
+          "end": 1.79,
+          "word": " इंद्र।",
+          "probability": 0.8122829861111112
         },
         {
-          "start": 11.18,
-          "end": 12.46,
-          "word": " ौ",
-          "probability": 0.94287109375
+          "start": 1.79,
+          "end": 2.13,
+          "word": " आज",
+          "probability": 0.9542236328125
         },
         {
-          "start": 12.46,
-          "end": 13.28,
-          "word": " ौ",
-          "probability": 0.9752604166666666
+          "start": 2.13,
+          "end": 2.77,
+          "word": " हम",
+          "probability": 0.972900390625
         },
         {
-          "start": 13.28,
-          "end": 15.76,
-          "word": " ौ",
-          "probability": 0.98388671875
+          "start": 2.77,
+          "end": 3.67,
+          "word": " समोषरन",
+          "probability": 0.7961774553571429
         },
         {
-          "start": 15.76,
-          "end": 22.58,
-          "word": " ौ",
-          "probability": 0.9856770833333334
+          "start": 3.67,
+          "end": 3.93,
+          "word": " से",
+          "probability": 0.956298828125
         },
         {
-          "start": 22.58,
-          "end": 22.68,
-          "word": " ौ",
-          "probability": 0.98974609375
+          "start": 3.93,
+          "end": 4.69,
+          "word": " संबंदित",
+          "probability": 0.7556694878472222
         },
         {
-          "start": 22.68,
-          "end": 22.78,
-          "word": " ौ",
-          "probability": 0.99169921875
+          "start": 4.69,
+          "end": 5.15,
+          "word": " प्रश्न",
+          "probability": 0.858642578125
         },
         {
-          "start": 22.78,
-          "end": 23.06,
-          "word": " ौ",
-          "probability": 0.9912109375
-        },
-        {
-          "start": 23.06,
-          "end": 23.68,
-          "word": " ौ",
-          "probability": 0.9925130208333334
-        },
-        {
-          "start": 23.68,
-          "end": 23.68,
-          "word": " ौ",
-          "probability": 0.9915364583333334
-        },
-        {
-          "start": 23.68,
-          "end": 23.68,
-          "word": " ौ",
-          "probability": 0.9925130208333334
-        },
-        {
-          "start": 23.68,
-          "end": 23.68,
-          "word": " ौ",
-          "probability": 0.99267578125
-        },
-        {
-          "start": 23.68,
-          "end": 23.68,
-          "word": " ौ",
-          "probability": 0.994140625
-        },
-        {
-          "start": 23.68,
-          "end": 24.1,
-          "word": " ौ",
-          "probability": 0.9938151041666666
-        },
-        {
-          "start": 24.1,
-          "end": 24.1,
-          "word": " ौ",
-          "probability": 0.99365234375
-        },
-        {
-          "start": 24.1,
-          "end": 24.1,
-          "word": " ौ",
-          "probability": 0.9947916666666666
-        },
-        {
-          "start": 24.1,
-          "end": 24.1,
-          "word": " ौ",
-          "probability": 0.9933268229166666
-        },
-        {
-          "start": 24.1,
-          "end": 24.1,
-          "word": " ौ",
-          "probability": 0.9949544270833334
-        },
-        {
-          "start": 24.1,
-          "end": 24.12,
-          "word": " ौ",
-          "probability": 0.9938151041666666
-        },
-        {
-          "start": 24.12,
-          "end": 24.12,
-          "word": " ौ",
-          "probability": 0.994140625
-        },
-        {
-          "start": 24.12,
-          "end": 24.12,
-          "word": " ौ",
-          "probability": 0.9934895833333334
-        },
-        {
-          "start": 24.12,
-          "end": 24.14,
-          "word": " ौ",
-          "probability": 0.9939778645833334
-        },
-        {
-          "start": 24.14,
-          "end": 24.14,
-          "word": " ौ",
-          "probability": 0.9939778645833334
-        },
-        {
-          "start": 24.14,
-          "end": 24.14,
-          "word": " ौ",
-          "probability": 0.994140625
-        },
-        {
-          "start": 24.14,
-          "end": 24.2,
-          "word": " ौ",
-          "probability": 0.9938151041666666
-        },
-        {
-          "start": 24.2,
-          "end": 24.2,
-          "word": " ौ",
-          "probability": 0.9947916666666666
-        },
-        {
-          "start": 24.2,
-          "end": 24.22,
-          "word": " ौ",
-          "probability": 0.9938151041666666
-        },
-        {
-          "start": 24.22,
-          "end": 24.22,
-          "word": " ौ",
-          "probability": 0.9934895833333334
-        },
-        {
-          "start": 24.22,
-          "end": 24.22,
-          "word": " ौ",
-          "probability": 0.9939778645833334
-        },
-        {
-          "start": 24.22,
-          "end": 24.22,
-          "word": " ौ",
-          "probability": 0.9939778645833334
-        },
-        {
-          "start": 24.22,
-          "end": 24.22,
-          "word": " ौ",
-          "probability": 0.9930013020833334
-        },
-        {
-          "start": 24.22,
-          "end": 24.22,
-          "word": " ौ",
-          "probability": 0.9938151041666666
-        },
-        {
-          "start": 24.22,
-          "end": 24.22,
-          "word": " ौ",
-          "probability": 0.9938151041666666
-        },
-        {
-          "start": 24.22,
-          "end": 24.22,
-          "word": " ौ",
-          "probability": 0.9938151041666666
-        },
-        {
-          "start": 24.22,
-          "end": 24.22,
-          "word": " ौ",
-          "probability": 0.9939778645833334
-        },
-        {
-          "start": 24.22,
-          "end": 24.22,
-          "word": " ौ",
-          "probability": 0.9923502604166666
-        },
-        {
-          "start": 24.22,
-          "end": 24.22,
-          "word": " ौ",
-          "probability": 0.9944661458333334
-        },
-        {
-          "start": 24.22,
-          "end": 24.22,
-          "word": " ौ",
-          "probability": 0.9931640625
-        },
-        {
-          "start": 24.22,
-          "end": 24.22,
-          "word": " ौ",
-          "probability": 0.9931640625
-        },
-        {
-          "start": 24.22,
-          "end": 24.22,
-          "word": " ौ",
-          "probability": 0.9931640625
-        },
-        {
-          "start": 24.22,
-          "end": 24.22,
-          "word": " ौ",
-          "probability": 0.9930013020833334
-        },
-        {
-          "start": 24.22,
-          "end": 24.22,
-          "word": " ौ",
-          "probability": 0.9933268229166666
-        },
-        {
-          "start": 24.22,
-          "end": 24.22,
-          "word": " ौ",
-          "probability": 0.9921875
-        },
-        {
-          "start": 24.22,
-          "end": 24.24,
-          "word": " ौ",
-          "probability": 0.99267578125
-        },
-        {
-          "start": 24.24,
-          "end": 24.24,
-          "word": " ौ",
-          "probability": 0.9934895833333334
-        },
-        {
-          "start": 24.24,
-          "end": 24.24,
-          "word": " ौ",
-          "probability": 0.9933268229166666
-        },
-        {
-          "start": 24.24,
-          "end": 24.3,
-          "word": " ौ",
-          "probability": 0.9925130208333334
-        },
-        {
-          "start": 24.3,
-          "end": 24.84,
-          "word": " ौ",
-          "probability": 0.9928385416666666
-        },
-        {
-          "start": 24.84,
-          "end": 25.62,
-          "word": " ौ",
-          "probability": 0.9928385416666666
-        },
-        {
-          "start": 25.62,
-          "end": 25.62,
-          "word": " ौ",
-          "probability": 0.9920247395833334
-        },
-        {
-          "start": 25.62,
-          "end": 25.62,
-          "word": " ौ",
-          "probability": 0.9920247395833334
-        },
-        {
-          "start": 25.62,
-          "end": 25.62,
-          "word": " ौ",
-          "probability": 0.99267578125
-        },
-        {
-          "start": 25.62,
-          "end": 25.62,
-          "word": " ौ",
-          "probability": 0.9921875
-        },
-        {
-          "start": 25.62,
-          "end": 25.62,
-          "word": " ौ",
-          "probability": 0.9923502604166666
-        },
-        {
-          "start": 25.62,
-          "end": 25.62,
-          "word": " ौ",
-          "probability": 0.9930013020833334
-        },
-        {
-          "start": 25.62,
-          "end": 25.62,
-          "word": " ौ",
-          "probability": 0.99169921875
-        },
-        {
-          "start": 25.62,
-          "end": 25.62,
-          "word": " ौ",
-          "probability": 0.9930013020833334
-        },
-        {
-          "start": 25.62,
-          "end": 25.62,
-          "word": " ौ",
-          "probability": 0.9925130208333334
-        },
-        {
-          "start": 25.62,
-          "end": 26.68,
-          "word": " ौ",
-          "probability": 0.9931640625
-        },
-        {
-          "start": 26.68,
-          "end": 26.68,
-          "word": " ौ",
-          "probability": 0.9925130208333334
-        },
-        {
-          "start": 26.68,
-          "end": 26.68,
-          "word": " ौ",
-          "probability": 0.99169921875
-        },
-        {
-          "start": 26.68,
-          "end": 26.68,
-          "word": " ौ",
-          "probability": 0.9931640625
-        },
-        {
-          "start": 26.68,
-          "end": 26.68,
-          "word": " ौ",
-          "probability": 0.9921875
-        },
-        {
-          "start": 26.68,
-          "end": 26.68,
-          "word": " ौ",
-          "probability": 0.9928385416666666
-        },
-        {
-          "start": 26.68,
-          "end": 26.94,
-          "word": " ौ",
-          "probability": 0.9930013020833334
-        },
-        {
-          "start": 26.94,
-          "end": 26.94,
-          "word": " ौ",
-          "probability": 0.9923502604166666
-        },
-        {
-          "start": 26.94,
-          "end": 27.52,
-          "word": " ौ",
-          "probability": 0.9923502604166666
-        },
-        {
-          "start": 27.52,
-          "end": 27.52,
-          "word": " ौ",
-          "probability": 0.9920247395833334
-        },
-        {
-          "start": 27.52,
-          "end": 27.52,
-          "word": " ौ",
-          "probability": 0.9930013020833334
-        },
-        {
-          "start": 27.52,
-          "end": 27.52,
-          "word": " ौ",
-          "probability": 0.9928385416666666
-        },
-        {
-          "start": 27.52,
-          "end": 27.52,
-          "word": " ौ",
-          "probability": 0.9913736979166666
-        },
-        {
-          "start": 27.52,
-          "end": 27.52,
-          "word": " ौ",
-          "probability": 0.990234375
-        },
-        {
-          "start": 27.52,
-          "end": 29.98,
-          "word": " ",
-          "probability": 0.98779296875
+          "start": 5.15,
+          "end": 6.61,
+          "word": " जानेंगे।",
+          "probability": 0.8953746448863636
         }
-      ]
+      ],
+      "quality": {
+        "avg_logprob": -0.18375,
+        "no_speech_prob": 0.0718994140625,
+        "compression_ratio": 2.583732057416268,
+        "temperature": 0.6,
+        "seek": 0
+      }
     },
     {
       "index": 1,
-      "start": 33.66,
-      "end": 61.37,
-      "text": "ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ",
+      "start": 6.75,
+      "end": 10.57,
+      "text": "प्रश्न समोषरन किसे कहते हैं?",
       "words": [
         {
-          "start": 33.66,
-          "end": 35.06,
-          "word": " ौ",
-          "probability": 0.16359456380208334
+          "start": 6.75,
+          "end": 7.51,
+          "word": " प्रश्न",
+          "probability": 0.96630859375
         },
         {
-          "start": 35.06,
-          "end": 35.54,
-          "word": " ौ",
-          "probability": 0.3255685170491536
+          "start": 7.51,
+          "end": 8.53,
+          "word": " समोषरन",
+          "probability": 0.89794921875
         },
         {
-          "start": 35.54,
-          "end": 36.12,
-          "word": " ौ",
-          "probability": 0.85107421875
+          "start": 8.53,
+          "end": 9.01,
+          "word": " किसे",
+          "probability": 0.941650390625
         },
         {
-          "start": 36.12,
-          "end": 44.74,
-          "word": " ौ",
-          "probability": 0.9298502604166666
+          "start": 9.01,
+          "end": 9.69,
+          "word": " कहते",
+          "probability": 0.9691162109375
         },
         {
-          "start": 45.44,
-          "end": 48.02,
-          "word": " ौ",
-          "probability": 0.9716796875
-        },
-        {
-          "start": 48.02,
-          "end": 53.22,
-          "word": " ौ",
-          "probability": 0.9775390625
-        },
-        {
-          "start": 53.93,
-          "end": 57.95,
-          "word": " ौ",
-          "probability": 0.9840494791666666
-        },
-        {
-          "start": 57.95,
-          "end": 60.63,
-          "word": " ौ",
-          "probability": 0.9895833333333334
-        },
-        {
-          "start": 60.63,
-          "end": 60.63,
-          "word": " ौ",
-          "probability": 0.99072265625
-        },
-        {
-          "start": 60.63,
-          "end": 60.63,
-          "word": " ौ",
-          "probability": 0.9912109375
-        },
-        {
-          "start": 60.63,
-          "end": 60.93,
-          "word": " ौ",
-          "probability": 0.9912109375
-        },
-        {
-          "start": 60.93,
-          "end": 60.93,
-          "word": " ौ",
-          "probability": 0.9915364583333334
-        },
-        {
-          "start": 60.93,
-          "end": 61.33,
-          "word": " ौ",
-          "probability": 0.9921875
-        },
-        {
-          "start": 61.33,
-          "end": 61.33,
-          "word": " ौ",
-          "probability": 0.99267578125
-        },
-        {
-          "start": 61.33,
-          "end": 61.33,
-          "word": " ौ",
-          "probability": 0.99365234375
-        },
-        {
-          "start": 61.33,
-          "end": 61.33,
-          "word": " ौ",
-          "probability": 0.9931640625
-        },
-        {
-          "start": 61.33,
-          "end": 61.33,
-          "word": " ौ",
-          "probability": 0.99267578125
-        },
-        {
-          "start": 61.33,
-          "end": 61.33,
-          "word": " ौ",
-          "probability": 0.99365234375
-        },
-        {
-          "start": 61.33,
-          "end": 61.33,
-          "word": " ौ",
-          "probability": 0.9947916666666666
-        },
-        {
-          "start": 61.33,
-          "end": 61.33,
-          "word": " ौ",
-          "probability": 0.99365234375
-        },
-        {
-          "start": 61.33,
-          "end": 61.33,
-          "word": " ौ",
-          "probability": 0.9939778645833334
-        },
-        {
-          "start": 61.33,
-          "end": 61.33,
-          "word": " ौ",
-          "probability": 0.9943033854166666
-        },
-        {
-          "start": 61.33,
-          "end": 61.33,
-          "word": " ौ",
-          "probability": 0.9944661458333334
-        },
-        {
-          "start": 61.33,
-          "end": 61.33,
-          "word": " ौ",
-          "probability": 0.9943033854166666
-        },
-        {
-          "start": 61.33,
-          "end": 61.33,
-          "word": " ौ",
-          "probability": 0.9944661458333334
-        },
-        {
-          "start": 61.33,
-          "end": 61.33,
-          "word": " ौ",
-          "probability": 0.9952799479166666
-        },
-        {
-          "start": 61.33,
-          "end": 61.33,
-          "word": " ौ",
-          "probability": 0.9947916666666666
-        },
-        {
-          "start": 61.33,
-          "end": 61.33,
-          "word": " ौ",
-          "probability": 0.9952799479166666
-        },
-        {
-          "start": 61.33,
-          "end": 61.33,
-          "word": " ौ",
-          "probability": 0.9949544270833334
-        },
-        {
-          "start": 61.33,
-          "end": 61.33,
-          "word": " ौ",
-          "probability": 0.9949544270833334
-        },
-        {
-          "start": 61.33,
-          "end": 61.33,
-          "word": " ौ",
-          "probability": 0.9952799479166666
-        },
-        {
-          "start": 61.33,
-          "end": 61.33,
-          "word": " ौ",
-          "probability": 0.994140625
-        },
-        {
-          "start": 61.33,
-          "end": 61.33,
-          "word": " ौ",
-          "probability": 0.9949544270833334
-        },
-        {
-          "start": 61.33,
-          "end": 61.33,
-          "word": " ौ",
-          "probability": 0.9949544270833334
-        },
-        {
-          "start": 61.33,
-          "end": 61.33,
-          "word": " ौ",
-          "probability": 0.99462890625
-        },
-        {
-          "start": 61.33,
-          "end": 61.33,
-          "word": " ौ",
-          "probability": 0.99462890625
-        },
-        {
-          "start": 61.33,
-          "end": 61.33,
-          "word": " ौ",
-          "probability": 0.99462890625
-        },
-        {
-          "start": 61.33,
-          "end": 61.33,
-          "word": " ौ",
-          "probability": 0.9938151041666666
-        },
-        {
-          "start": 61.33,
-          "end": 61.33,
-          "word": " ौ",
-          "probability": 0.9933268229166666
-        },
-        {
-          "start": 61.33,
-          "end": 61.33,
-          "word": " ौ",
-          "probability": 0.9939778645833334
-        },
-        {
-          "start": 61.33,
-          "end": 61.33,
-          "word": " ौ",
-          "probability": 0.994140625
-        },
-        {
-          "start": 61.33,
-          "end": 61.33,
-          "word": " ौ",
-          "probability": 0.994140625
-        },
-        {
-          "start": 61.33,
-          "end": 61.33,
-          "word": " ौ",
-          "probability": 0.99365234375
-        },
-        {
-          "start": 61.33,
-          "end": 61.33,
-          "word": " ौ",
-          "probability": 0.9938151041666666
-        },
-        {
-          "start": 61.33,
-          "end": 61.33,
-          "word": " ौ",
-          "probability": 0.9933268229166666
-        },
-        {
-          "start": 61.33,
-          "end": 61.33,
-          "word": " ौ",
-          "probability": 0.9939778645833334
-        },
-        {
-          "start": 61.33,
-          "end": 61.33,
-          "word": " ौ",
-          "probability": 0.9939778645833334
-        },
-        {
-          "start": 61.33,
-          "end": 61.33,
-          "word": " ौ",
-          "probability": 0.99365234375
-        },
-        {
-          "start": 61.33,
-          "end": 61.33,
-          "word": " ौ",
-          "probability": 0.9938151041666666
-        },
-        {
-          "start": 61.33,
-          "end": 61.33,
-          "word": " ौ",
-          "probability": 0.99365234375
-        },
-        {
-          "start": 61.33,
-          "end": 61.33,
-          "word": " ौ",
-          "probability": 0.9938151041666666
-        },
-        {
-          "start": 61.33,
-          "end": 61.37,
-          "word": " ौ",
-          "probability": 0.9938151041666666
-        },
-        {
-          "start": 61.37,
-          "end": 61.37,
-          "word": " ौ",
-          "probability": 0.9939778645833334
-        },
-        {
-          "start": 61.37,
-          "end": 61.37,
-          "word": " ौ",
-          "probability": 0.9938151041666666
-        },
-        {
-          "start": 61.37,
-          "end": 61.37,
-          "word": " ौ",
-          "probability": 0.9933268229166666
-        },
-        {
-          "start": 61.37,
-          "end": 61.37,
-          "word": " ौ",
-          "probability": 0.9931640625
-        },
-        {
-          "start": 61.37,
-          "end": 61.37,
-          "word": " ौ",
-          "probability": 0.9934895833333334
-        },
-        {
-          "start": 61.37,
-          "end": 61.37,
-          "word": " ौ",
-          "probability": 0.9934895833333334
-        },
-        {
-          "start": 61.37,
-          "end": 61.37,
-          "word": " ौ",
-          "probability": 0.9934895833333334
-        },
-        {
-          "start": 61.37,
-          "end": 61.37,
-          "word": " ौ",
-          "probability": 0.9938151041666666
-        },
-        {
-          "start": 61.37,
-          "end": 61.37,
-          "word": " ौ",
-          "probability": 0.99365234375
-        },
-        {
-          "start": 61.37,
-          "end": 61.37,
-          "word": " ौ",
-          "probability": 0.99365234375
-        },
-        {
-          "start": 61.37,
-          "end": 61.37,
-          "word": " ौ",
-          "probability": 0.9934895833333334
-        },
-        {
-          "start": 61.37,
-          "end": 61.37,
-          "word": " ौ",
-          "probability": 0.99365234375
-        },
-        {
-          "start": 61.37,
-          "end": 61.37,
-          "word": " ौ",
-          "probability": 0.994140625
-        },
-        {
-          "start": 61.37,
-          "end": 61.37,
-          "word": " ौ",
-          "probability": 0.9925130208333334
-        },
-        {
-          "start": 61.37,
-          "end": 61.37,
-          "word": " ौ",
-          "probability": 0.9928385416666666
-        },
-        {
-          "start": 61.37,
-          "end": 61.37,
-          "word": " ौ",
-          "probability": 0.9934895833333334
-        },
-        {
-          "start": 61.37,
-          "end": 61.37,
-          "word": " ौ",
-          "probability": 0.9923502604166666
-        },
-        {
-          "start": 61.37,
-          "end": 61.37,
-          "word": " ौ",
-          "probability": 0.9930013020833334
+          "start": 9.69,
+          "end": 10.57,
+          "word": " हैं?",
+          "probability": 0.8556315104166666
         }
-      ]
+      ],
+      "quality": {
+        "avg_logprob": -0.18375,
+        "no_speech_prob": 0.0718994140625,
+        "compression_ratio": 2.583732057416268,
+        "temperature": 0.6,
+        "seek": 0
+      }
     },
     {
       "index": 2,
-      "start": 61.37,
-      "end": 91.35,
-      "text": "ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ �",
+      "start": 10.87,
+      "end": 20.81,
+      "text": "उत्तर। भग्वान के धर्मोब्देश के लिए जो सभामंडप बनाया जाता है उसे समोषरन कहते है।",
       "words": [
         {
-          "start": 61.37,
-          "end": 61.79,
-          "word": " ौ",
-          "probability": 0.27423095703125
+          "start": 10.87,
+          "end": 11.91,
+          "word": " उत्तर।",
+          "probability": 0.78375244140625
         },
         {
-          "start": 61.79,
-          "end": 62.01,
-          "word": " ौ",
-          "probability": 0.3021494547526042
+          "start": 11.91,
+          "end": 12.67,
+          "word": " भग्वान",
+          "probability": 0.8422037760416666
         },
         {
-          "start": 62.01,
-          "end": 62.69,
-          "word": " ौ",
-          "probability": 0.7594401041666666
+          "start": 12.67,
+          "end": 12.83,
+          "word": " के",
+          "probability": 0.967041015625
         },
         {
-          "start": 62.69,
-          "end": 63.29,
-          "word": " ौ",
-          "probability": 0.9099934895833334
+          "start": 12.83,
+          "end": 13.87,
+          "word": " धर्मोब्देश",
+          "probability": 0.825927734375
         },
         {
-          "start": 63.29,
-          "end": 63.57,
-          "word": " ौ",
-          "probability": 0.9690755208333334
+          "start": 13.87,
+          "end": 14.23,
+          "word": " के",
+          "probability": 0.974609375
         },
         {
-          "start": 63.57,
-          "end": 63.61,
-          "word": " ौ",
-          "probability": 0.9757486979166666
+          "start": 14.23,
+          "end": 14.77,
+          "word": " लिए",
+          "probability": 0.91494140625
         },
         {
-          "start": 63.61,
-          "end": 63.61,
-          "word": " ौ",
-          "probability": 0.9890950520833334
+          "start": 14.77,
+          "end": 15.27,
+          "word": " जो",
+          "probability": 0.9680989583333334
         },
         {
-          "start": 63.61,
-          "end": 63.67,
-          "word": " ौ",
-          "probability": 0.98828125
+          "start": 15.27,
+          "end": 16.19,
+          "word": " सभामंडप",
+          "probability": 0.804248046875
         },
         {
-          "start": 63.67,
-          "end": 64.35,
-          "word": " ौ",
-          "probability": 0.9923502604166666
+          "start": 16.19,
+          "end": 17.17,
+          "word": " बनाया",
+          "probability": 0.919189453125
         },
         {
-          "start": 64.35,
-          "end": 64.91,
-          "word": " ौ",
-          "probability": 0.9923502604166666
+          "start": 17.17,
+          "end": 17.73,
+          "word": " जाता",
+          "probability": 0.98330078125
         },
         {
-          "start": 64.91,
-          "end": 64.91,
-          "word": " ौ",
-          "probability": 0.9931640625
+          "start": 17.73,
+          "end": 17.83,
+          "word": " है",
+          "probability": 0.95556640625
         },
         {
-          "start": 64.91,
-          "end": 65.09,
-          "word": " ौ",
-          "probability": 0.9934895833333334
+          "start": 17.83,
+          "end": 18.37,
+          "word": " उसे",
+          "probability": 0.7548828125
         },
         {
-          "start": 65.09,
-          "end": 65.09,
-          "word": " ौ",
-          "probability": 0.99462890625
+          "start": 18.37,
+          "end": 19.27,
+          "word": " समोषरन",
+          "probability": 0.97802734375
         },
         {
-          "start": 65.09,
-          "end": 65.09,
-          "word": " ौ",
-          "probability": 0.99365234375
+          "start": 19.27,
+          "end": 20.05,
+          "word": " कहते",
+          "probability": 0.978271484375
         },
         {
-          "start": 65.09,
-          "end": 65.09,
-          "word": " ौ",
-          "probability": 0.9944661458333334
-        },
-        {
-          "start": 65.09,
-          "end": 65.09,
-          "word": " ौ",
-          "probability": 0.99462890625
-        },
-        {
-          "start": 65.09,
-          "end": 65.09,
-          "word": " ौ",
-          "probability": 0.994140625
-        },
-        {
-          "start": 65.09,
-          "end": 65.39,
-          "word": " ौ",
-          "probability": 0.9949544270833334
-        },
-        {
-          "start": 65.39,
-          "end": 65.39,
-          "word": " ौ",
-          "probability": 0.9951171875
-        },
-        {
-          "start": 65.39,
-          "end": 65.39,
-          "word": " ौ",
-          "probability": 0.9949544270833334
-        },
-        {
-          "start": 65.39,
-          "end": 65.39,
-          "word": " ौ",
-          "probability": 0.9949544270833334
-        },
-        {
-          "start": 65.39,
-          "end": 65.39,
-          "word": " ौ",
-          "probability": 0.9952799479166666
-        },
-        {
-          "start": 65.39,
-          "end": 65.39,
-          "word": " ौ",
-          "probability": 0.9954427083333334
-        },
-        {
-          "start": 65.39,
-          "end": 65.39,
-          "word": " ौ",
-          "probability": 0.9951171875
-        },
-        {
-          "start": 65.39,
-          "end": 65.39,
-          "word": " ौ",
-          "probability": 0.9957682291666666
-        },
-        {
-          "start": 65.39,
-          "end": 67.91,
-          "word": " ौ",
-          "probability": 0.9949544270833334
-        },
-        {
-          "start": 67.91,
-          "end": 67.97,
-          "word": " ौ",
-          "probability": 0.9951171875
-        },
-        {
-          "start": 67.97,
-          "end": 68.17,
-          "word": " ौ",
-          "probability": 0.9954427083333334
-        },
-        {
-          "start": 68.17,
-          "end": 68.19,
-          "word": " ौ",
-          "probability": 0.9951171875
-        },
-        {
-          "start": 68.19,
-          "end": 68.19,
-          "word": " ौ",
-          "probability": 0.9944661458333334
-        },
-        {
-          "start": 68.19,
-          "end": 68.19,
-          "word": " ौ",
-          "probability": 0.9949544270833334
-        },
-        {
-          "start": 68.19,
-          "end": 68.19,
-          "word": " ौ",
-          "probability": 0.9947916666666666
-        },
-        {
-          "start": 68.19,
-          "end": 68.43,
-          "word": " ौ",
-          "probability": 0.9947916666666666
-        },
-        {
-          "start": 68.43,
-          "end": 68.43,
-          "word": " ौ",
-          "probability": 0.99462890625
-        },
-        {
-          "start": 68.43,
-          "end": 68.43,
-          "word": " ौ",
-          "probability": 0.9949544270833334
-        },
-        {
-          "start": 68.43,
-          "end": 68.87,
-          "word": " ौ",
-          "probability": 0.994140625
-        },
-        {
-          "start": 68.87,
-          "end": 68.87,
-          "word": " ौ",
-          "probability": 0.9949544270833334
-        },
-        {
-          "start": 68.87,
-          "end": 68.87,
-          "word": " ौ",
-          "probability": 0.9939778645833334
-        },
-        {
-          "start": 68.87,
-          "end": 68.87,
-          "word": " ौ",
-          "probability": 0.9943033854166666
-        },
-        {
-          "start": 68.87,
-          "end": 69.01,
-          "word": " ौ",
-          "probability": 0.9938151041666666
-        },
-        {
-          "start": 69.01,
-          "end": 69.01,
-          "word": " ौ",
-          "probability": 0.9938151041666666
-        },
-        {
-          "start": 69.01,
-          "end": 69.01,
-          "word": " ौ",
-          "probability": 0.99365234375
-        },
-        {
-          "start": 69.01,
-          "end": 69.01,
-          "word": " ौ",
-          "probability": 0.9933268229166666
-        },
-        {
-          "start": 69.01,
-          "end": 69.01,
-          "word": " ौ",
-          "probability": 0.9933268229166666
-        },
-        {
-          "start": 69.01,
-          "end": 69.01,
-          "word": " ौ",
-          "probability": 0.9931640625
-        },
-        {
-          "start": 69.01,
-          "end": 69.01,
-          "word": " ौ",
-          "probability": 0.9933268229166666
-        },
-        {
-          "start": 69.01,
-          "end": 69.01,
-          "word": " ौ",
-          "probability": 0.9934895833333334
-        },
-        {
-          "start": 69.01,
-          "end": 69.01,
-          "word": " ौ",
-          "probability": 0.9931640625
-        },
-        {
-          "start": 69.01,
-          "end": 69.01,
-          "word": " ौ",
-          "probability": 0.9923502604166666
-        },
-        {
-          "start": 69.01,
-          "end": 69.01,
-          "word": " ौ",
-          "probability": 0.9915364583333334
-        },
-        {
-          "start": 69.01,
-          "end": 69.01,
-          "word": " ौ",
-          "probability": 0.9921875
-        },
-        {
-          "start": 69.01,
-          "end": 69.87,
-          "word": " ौ",
-          "probability": 0.9921875
-        },
-        {
-          "start": 69.87,
-          "end": 69.87,
-          "word": " ौ",
-          "probability": 0.9920247395833334
-        },
-        {
-          "start": 69.87,
-          "end": 70.29,
-          "word": " ौ",
-          "probability": 0.9915364583333334
-        },
-        {
-          "start": 70.29,
-          "end": 70.97,
-          "word": " ौ",
-          "probability": 0.9930013020833334
-        },
-        {
-          "start": 70.97,
-          "end": 71.51,
-          "word": " ौ",
-          "probability": 0.9923502604166666
-        },
-        {
-          "start": 71.51,
-          "end": 71.93,
-          "word": " ौ",
-          "probability": 0.9921875
-        },
-        {
-          "start": 71.93,
-          "end": 71.95,
-          "word": " ौ",
-          "probability": 0.9930013020833334
-        },
-        {
-          "start": 71.95,
-          "end": 72.07,
-          "word": " ौ",
-          "probability": 0.9918619791666666
-        },
-        {
-          "start": 72.07,
-          "end": 72.07,
-          "word": " ौ",
-          "probability": 0.9923502604166666
-        },
-        {
-          "start": 72.07,
-          "end": 72.07,
-          "word": " ौ",
-          "probability": 0.9930013020833334
-        },
-        {
-          "start": 72.07,
-          "end": 72.07,
-          "word": " ौ",
-          "probability": 0.9933268229166666
-        },
-        {
-          "start": 72.07,
-          "end": 72.07,
-          "word": " ौ",
-          "probability": 0.99365234375
-        },
-        {
-          "start": 72.07,
-          "end": 72.15,
-          "word": " ौ",
-          "probability": 0.9921875
-        },
-        {
-          "start": 72.15,
-          "end": 72.15,
-          "word": " ौ",
-          "probability": 0.9931640625
-        },
-        {
-          "start": 72.15,
-          "end": 72.15,
-          "word": " ौ",
-          "probability": 0.9931640625
-        },
-        {
-          "start": 72.15,
-          "end": 72.15,
-          "word": " ौ",
-          "probability": 0.9930013020833334
-        },
-        {
-          "start": 72.15,
-          "end": 72.27,
-          "word": " ौ",
-          "probability": 0.9930013020833334
-        },
-        {
-          "start": 72.27,
-          "end": 77.93,
-          "word": " ौ",
-          "probability": 0.99267578125
-        },
-        {
-          "start": 77.93,
-          "end": 80.45,
-          "word": " ौ",
-          "probability": 0.9934895833333334
-        },
-        {
-          "start": 80.45,
-          "end": 80.45,
-          "word": " ौ",
-          "probability": 0.9931640625
-        },
-        {
-          "start": 80.45,
-          "end": 80.45,
-          "word": " ौ",
-          "probability": 0.9933268229166666
-        },
-        {
-          "start": 80.45,
-          "end": 81.09,
-          "word": " ौ",
-          "probability": 0.9912109375
-        },
-        {
-          "start": 81.09,
-          "end": 91.35,
-          "word": " �",
-          "probability": 0.988525390625
+          "start": 20.05,
+          "end": 20.81,
+          "word": " है।",
+          "probability": 0.7648773193359375
         }
-      ]
+      ],
+      "quality": {
+        "avg_logprob": -0.18375,
+        "no_speech_prob": 0.0718994140625,
+        "compression_ratio": 2.583732057416268,
+        "temperature": 0.6,
+        "seek": 0
+      }
     },
     {
       "index": 3,
-      "start": 92.8,
-      "end": 121.68,
-      "text": "ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ �",
+      "start": 20.81,
+      "end": 24.41,
+      "text": "अगला प्रश्न समोषरन कोन बनाता है?",
       "words": [
         {
-          "start": 92.8,
-          "end": 93.48,
-          "word": " ौ",
-          "probability": 0.193603515625
+          "start": 20.81,
+          "end": 21.21,
+          "word": " अगला",
+          "probability": 0.8640950520833334
         },
         {
-          "start": 93.48,
-          "end": 94.06,
-          "word": " ौ",
-          "probability": 0.36095937093098956
+          "start": 21.21,
+          "end": 21.87,
+          "word": " प्रश्न",
+          "probability": 0.98870849609375
         },
         {
-          "start": 94.06,
-          "end": 94.28,
-          "word": " ौ",
-          "probability": 0.85400390625
+          "start": 21.87,
+          "end": 22.91,
+          "word": " समोषरन",
+          "probability": 0.9722377232142857
         },
         {
-          "start": 94.28,
-          "end": 94.88,
-          "word": " ौ",
-          "probability": 0.9334309895833334
+          "start": 22.91,
+          "end": 23.23,
+          "word": " कोन",
+          "probability": 0.7781575520833334
         },
         {
-          "start": 94.88,
-          "end": 95.1,
-          "word": " ौ",
-          "probability": 0.96875
+          "start": 23.23,
+          "end": 24.03,
+          "word": " बनाता",
+          "probability": 0.9462076822916666
         },
         {
-          "start": 95.1,
-          "end": 95.1,
-          "word": " ौ",
-          "probability": 0.9705403645833334
-        },
-        {
-          "start": 95.1,
-          "end": 95.1,
-          "word": " ौ",
-          "probability": 0.9873046875
-        },
-        {
-          "start": 95.1,
-          "end": 95.1,
-          "word": " ौ",
-          "probability": 0.98974609375
-        },
-        {
-          "start": 95.1,
-          "end": 95.1,
-          "word": " ौ",
-          "probability": 0.9933268229166666
-        },
-        {
-          "start": 95.1,
-          "end": 95.1,
-          "word": " ौ",
-          "probability": 0.9938151041666666
-        },
-        {
-          "start": 95.1,
-          "end": 95.1,
-          "word": " ौ",
-          "probability": 0.9933268229166666
-        },
-        {
-          "start": 95.1,
-          "end": 95.1,
-          "word": " ौ",
-          "probability": 0.99365234375
-        },
-        {
-          "start": 95.1,
-          "end": 95.1,
-          "word": " ौ",
-          "probability": 0.9939778645833334
-        },
-        {
-          "start": 95.1,
-          "end": 95.1,
-          "word": " ौ",
-          "probability": 0.9943033854166666
-        },
-        {
-          "start": 95.1,
-          "end": 95.26,
-          "word": " ौ",
-          "probability": 0.9947916666666666
-        },
-        {
-          "start": 95.26,
-          "end": 95.26,
-          "word": " ौ",
-          "probability": 0.9939778645833334
-        },
-        {
-          "start": 95.26,
-          "end": 95.26,
-          "word": " ौ",
-          "probability": 0.9947916666666666
-        },
-        {
-          "start": 95.26,
-          "end": 95.26,
-          "word": " ौ",
-          "probability": 0.9947916666666666
-        },
-        {
-          "start": 95.26,
-          "end": 95.26,
-          "word": " ौ",
-          "probability": 0.9952799479166666
-        },
-        {
-          "start": 95.26,
-          "end": 95.32,
-          "word": " ौ",
-          "probability": 0.9952799479166666
-        },
-        {
-          "start": 95.32,
-          "end": 95.32,
-          "word": " ौ",
-          "probability": 0.9949544270833334
-        },
-        {
-          "start": 95.32,
-          "end": 95.32,
-          "word": " ौ",
-          "probability": 0.9951171875
-        },
-        {
-          "start": 95.32,
-          "end": 95.32,
-          "word": " ौ",
-          "probability": 0.9947916666666666
-        },
-        {
-          "start": 95.32,
-          "end": 95.44,
-          "word": " ौ",
-          "probability": 0.9949544270833334
-        },
-        {
-          "start": 95.44,
-          "end": 95.44,
-          "word": " ौ",
-          "probability": 0.9949544270833334
-        },
-        {
-          "start": 95.44,
-          "end": 95.76,
-          "word": " ौ",
-          "probability": 0.99462890625
-        },
-        {
-          "start": 95.76,
-          "end": 95.78,
-          "word": " ौ",
-          "probability": 0.99462890625
-        },
-        {
-          "start": 95.78,
-          "end": 95.78,
-          "word": " ौ",
-          "probability": 0.99462890625
-        },
-        {
-          "start": 95.78,
-          "end": 95.78,
-          "word": " ौ",
-          "probability": 0.9952799479166666
-        },
-        {
-          "start": 95.78,
-          "end": 95.78,
-          "word": " ौ",
-          "probability": 0.9947916666666666
-        },
-        {
-          "start": 95.78,
-          "end": 95.78,
-          "word": " ौ",
-          "probability": 0.9943033854166666
-        },
-        {
-          "start": 95.78,
-          "end": 95.78,
-          "word": " ौ",
-          "probability": 0.9939778645833334
-        },
-        {
-          "start": 95.78,
-          "end": 96.62,
-          "word": " ौ",
-          "probability": 0.994140625
-        },
-        {
-          "start": 96.62,
-          "end": 97.4,
-          "word": " ौ",
-          "probability": 0.9944661458333334
-        },
-        {
-          "start": 97.4,
-          "end": 97.4,
-          "word": " ौ",
-          "probability": 0.9943033854166666
-        },
-        {
-          "start": 97.4,
-          "end": 97.4,
-          "word": " ौ",
-          "probability": 0.9947916666666666
-        },
-        {
-          "start": 97.4,
-          "end": 98.1,
-          "word": " ौ",
-          "probability": 0.9944661458333334
-        },
-        {
-          "start": 98.1,
-          "end": 98.1,
-          "word": " ौ",
-          "probability": 0.9930013020833334
-        },
-        {
-          "start": 98.1,
-          "end": 98.1,
-          "word": " ौ",
-          "probability": 0.9938151041666666
-        },
-        {
-          "start": 98.1,
-          "end": 98.1,
-          "word": " ौ",
-          "probability": 0.9930013020833334
-        },
-        {
-          "start": 98.1,
-          "end": 98.1,
-          "word": " ौ",
-          "probability": 0.9933268229166666
-        },
-        {
-          "start": 98.1,
-          "end": 98.74,
-          "word": " ौ",
-          "probability": 0.9930013020833334
-        },
-        {
-          "start": 98.74,
-          "end": 98.9,
-          "word": " ौ",
-          "probability": 0.9925130208333334
-        },
-        {
-          "start": 98.9,
-          "end": 98.96,
-          "word": " ौ",
-          "probability": 0.99267578125
-        },
-        {
-          "start": 98.96,
-          "end": 98.96,
-          "word": " ौ",
-          "probability": 0.9925130208333334
-        },
-        {
-          "start": 98.96,
-          "end": 98.96,
-          "word": " ौ",
-          "probability": 0.9925130208333334
-        },
-        {
-          "start": 98.96,
-          "end": 98.96,
-          "word": " ौ",
-          "probability": 0.99267578125
-        },
-        {
-          "start": 98.96,
-          "end": 98.96,
-          "word": " ौ",
-          "probability": 0.99267578125
-        },
-        {
-          "start": 98.96,
-          "end": 98.96,
-          "word": " ौ",
-          "probability": 0.9931640625
-        },
-        {
-          "start": 98.96,
-          "end": 98.96,
-          "word": " ौ",
-          "probability": 0.9934895833333334
-        },
-        {
-          "start": 98.96,
-          "end": 98.96,
-          "word": " ौ",
-          "probability": 0.9931640625
-        },
-        {
-          "start": 98.96,
-          "end": 98.96,
-          "word": " ौ",
-          "probability": 0.99267578125
-        },
-        {
-          "start": 98.96,
-          "end": 99.02,
-          "word": " ौ",
-          "probability": 0.99267578125
-        },
-        {
-          "start": 99.02,
-          "end": 99.3,
-          "word": " ौ",
-          "probability": 0.9925130208333334
-        },
-        {
-          "start": 99.3,
-          "end": 99.3,
-          "word": " ौ",
-          "probability": 0.9928385416666666
-        },
-        {
-          "start": 99.3,
-          "end": 99.3,
-          "word": " ौ",
-          "probability": 0.9928385416666666
-        },
-        {
-          "start": 99.3,
-          "end": 99.3,
-          "word": " ौ",
-          "probability": 0.9931640625
-        },
-        {
-          "start": 99.3,
-          "end": 99.3,
-          "word": " ौ",
-          "probability": 0.99267578125
-        },
-        {
-          "start": 99.3,
-          "end": 100.8,
-          "word": " ौ",
-          "probability": 0.9925130208333334
-        },
-        {
-          "start": 100.8,
-          "end": 100.8,
-          "word": " ौ",
-          "probability": 0.9921875
-        },
-        {
-          "start": 100.8,
-          "end": 100.8,
-          "word": " ौ",
-          "probability": 0.9923502604166666
-        },
-        {
-          "start": 100.8,
-          "end": 100.8,
-          "word": " ौ",
-          "probability": 0.9931640625
-        },
-        {
-          "start": 100.8,
-          "end": 103.26,
-          "word": " ौ",
-          "probability": 0.9930013020833334
-        },
-        {
-          "start": 103.26,
-          "end": 103.26,
-          "word": " ौ",
-          "probability": 0.9928385416666666
-        },
-        {
-          "start": 103.26,
-          "end": 103.48,
-          "word": " ौ",
-          "probability": 0.9933268229166666
-        },
-        {
-          "start": 103.48,
-          "end": 103.48,
-          "word": " ौ",
-          "probability": 0.99267578125
-        },
-        {
-          "start": 103.48,
-          "end": 103.48,
-          "word": " ौ",
-          "probability": 0.9943033854166666
-        },
-        {
-          "start": 103.48,
-          "end": 103.48,
-          "word": " ौ",
-          "probability": 0.9930013020833334
-        },
-        {
-          "start": 103.48,
-          "end": 103.82,
-          "word": " ौ",
-          "probability": 0.9933268229166666
-        },
-        {
-          "start": 103.82,
-          "end": 104.0,
-          "word": " ौ",
-          "probability": 0.9931640625
-        },
-        {
-          "start": 104.0,
-          "end": 104.54,
-          "word": " ौ",
-          "probability": 0.9939778645833334
-        },
-        {
-          "start": 104.54,
-          "end": 105.06,
-          "word": " ौ",
-          "probability": 0.9931640625
-        },
-        {
-          "start": 105.06,
-          "end": 106.12,
-          "word": " ौ",
-          "probability": 0.9928385416666666
-        },
-        {
-          "start": 106.12,
-          "end": 121.68,
-          "word": " �",
-          "probability": 0.987548828125
+          "start": 24.03,
+          "end": 24.41,
+          "word": " है?",
+          "probability": 0.978515625
         }
-      ]
+      ],
+      "quality": {
+        "avg_logprob": -0.18375,
+        "no_speech_prob": 0.0718994140625,
+        "compression_ratio": 2.583732057416268,
+        "temperature": 0.6,
+        "seek": 0
+      }
     },
     {
       "index": 4,
-      "start": 131.34,
-      "end": 152.17,
-      "text": "ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ �",
+      "start": 24.41,
+      "end": 30.23,
+      "text": "उत्तर। समोषरण सोधर्म इंद्र की आग्या से कुबेर बनाता है।",
       "words": [
         {
-          "start": 131.34,
-          "end": 131.54,
-          "word": " ौ",
-          "probability": 0.198974609375
+          "start": 24.41,
+          "end": 25.27,
+          "word": " उत्तर।",
+          "probability": 0.6224212646484375
         },
         {
-          "start": 131.54,
-          "end": 131.74,
-          "word": " ौ",
-          "probability": 0.5021565755208334
+          "start": 25.27,
+          "end": 26.03,
+          "word": " समोषरण",
+          "probability": 0.773040771484375
         },
         {
-          "start": 131.74,
-          "end": 131.84,
-          "word": " ौ",
-          "probability": 0.9085286458333334
+          "start": 26.03,
+          "end": 26.79,
+          "word": " सोधर्म",
+          "probability": 0.9017857142857143
         },
         {
-          "start": 131.84,
-          "end": 132.22,
-          "word": " ौ",
-          "probability": 0.951171875
+          "start": 26.79,
+          "end": 27.19,
+          "word": " इंद्र",
+          "probability": 0.9002511160714286
         },
         {
-          "start": 132.22,
-          "end": 132.62,
-          "word": " ौ",
-          "probability": 0.9695638020833334
+          "start": 27.19,
+          "end": 27.45,
+          "word": " की",
+          "probability": 0.8427734375
         },
         {
-          "start": 132.62,
-          "end": 132.72,
-          "word": " ौ",
-          "probability": 0.9778645833333334
+          "start": 27.45,
+          "end": 28.13,
+          "word": " आग्या",
+          "probability": 0.8810337611607143
         },
         {
-          "start": 132.72,
-          "end": 132.72,
-          "word": " ौ",
-          "probability": 0.9842122395833334
+          "start": 28.13,
+          "end": 28.29,
+          "word": " से",
+          "probability": 0.939208984375
         },
         {
-          "start": 132.72,
-          "end": 132.72,
-          "word": " ौ",
-          "probability": 0.9866536458333334
+          "start": 28.29,
+          "end": 28.81,
+          "word": " कुबेर",
+          "probability": 0.8894391741071429
         },
         {
-          "start": 132.72,
-          "end": 133.24,
-          "word": " ौ",
-          "probability": 0.9881184895833334
+          "start": 28.81,
+          "end": 29.65,
+          "word": " बनाता",
+          "probability": 0.9456380208333334
         },
         {
-          "start": 133.24,
-          "end": 133.34,
-          "word": " ौ",
-          "probability": 0.98974609375
-        },
-        {
-          "start": 133.34,
-          "end": 133.34,
-          "word": " ौ",
-          "probability": 0.99072265625
-        },
-        {
-          "start": 133.34,
-          "end": 133.36,
-          "word": " ौ",
-          "probability": 0.9912109375
-        },
-        {
-          "start": 133.36,
-          "end": 133.36,
-          "word": " ौ",
-          "probability": 0.9934895833333334
-        },
-        {
-          "start": 133.36,
-          "end": 133.38,
-          "word": " ौ",
-          "probability": 0.9939778645833334
-        },
-        {
-          "start": 133.38,
-          "end": 133.44,
-          "word": " ौ",
-          "probability": 0.9939778645833334
-        },
-        {
-          "start": 133.44,
-          "end": 133.5,
-          "word": " ौ",
-          "probability": 0.9943033854166666
-        },
-        {
-          "start": 133.5,
-          "end": 133.52,
-          "word": " ौ",
-          "probability": 0.994140625
-        },
-        {
-          "start": 133.52,
-          "end": 133.52,
-          "word": " ौ",
-          "probability": 0.9943033854166666
-        },
-        {
-          "start": 133.52,
-          "end": 133.52,
-          "word": " ौ",
-          "probability": 0.9951171875
-        },
-        {
-          "start": 133.52,
-          "end": 133.52,
-          "word": " ौ",
-          "probability": 0.9951171875
-        },
-        {
-          "start": 133.52,
-          "end": 133.52,
-          "word": " ौ",
-          "probability": 0.9944661458333334
-        },
-        {
-          "start": 133.52,
-          "end": 133.52,
-          "word": " ौ",
-          "probability": 0.9951171875
-        },
-        {
-          "start": 133.52,
-          "end": 133.52,
-          "word": " ौ",
-          "probability": 0.9952799479166666
-        },
-        {
-          "start": 133.52,
-          "end": 133.52,
-          "word": " ौ",
-          "probability": 0.9947916666666666
-        },
-        {
-          "start": 133.52,
-          "end": 133.52,
-          "word": " ौ",
-          "probability": 0.9949544270833334
-        },
-        {
-          "start": 133.52,
-          "end": 133.52,
-          "word": " ौ",
-          "probability": 0.9947916666666666
-        },
-        {
-          "start": 133.52,
-          "end": 133.54,
-          "word": " ौ",
-          "probability": 0.9947916666666666
-        },
-        {
-          "start": 133.54,
-          "end": 133.54,
-          "word": " ौ",
-          "probability": 0.9949544270833334
-        },
-        {
-          "start": 133.54,
-          "end": 133.54,
-          "word": " ौ",
-          "probability": 0.9949544270833334
-        },
-        {
-          "start": 133.54,
-          "end": 133.54,
-          "word": " ौ",
-          "probability": 0.9947916666666666
-        },
-        {
-          "start": 133.54,
-          "end": 133.54,
-          "word": " ौ",
-          "probability": 0.9949544270833334
-        },
-        {
-          "start": 133.54,
-          "end": 133.54,
-          "word": " ौ",
-          "probability": 0.9944661458333334
-        },
-        {
-          "start": 133.54,
-          "end": 133.54,
-          "word": " ौ",
-          "probability": 0.994140625
-        },
-        {
-          "start": 133.54,
-          "end": 133.54,
-          "word": " ौ",
-          "probability": 0.99462890625
-        },
-        {
-          "start": 133.54,
-          "end": 133.54,
-          "word": " ौ",
-          "probability": 0.9943033854166666
-        },
-        {
-          "start": 133.54,
-          "end": 133.54,
-          "word": " ौ",
-          "probability": 0.9944661458333334
-        },
-        {
-          "start": 133.54,
-          "end": 133.54,
-          "word": " ौ",
-          "probability": 0.9944661458333334
-        },
-        {
-          "start": 133.54,
-          "end": 133.54,
-          "word": " ौ",
-          "probability": 0.99365234375
-        },
-        {
-          "start": 133.54,
-          "end": 133.54,
-          "word": " ौ",
-          "probability": 0.9943033854166666
-        },
-        {
-          "start": 133.54,
-          "end": 133.54,
-          "word": " ौ",
-          "probability": 0.99365234375
-        },
-        {
-          "start": 133.54,
-          "end": 133.54,
-          "word": " ौ",
-          "probability": 0.9939778645833334
-        },
-        {
-          "start": 133.54,
-          "end": 133.54,
-          "word": " ौ",
-          "probability": 0.99462890625
-        },
-        {
-          "start": 133.54,
-          "end": 133.54,
-          "word": " ौ",
-          "probability": 0.99462890625
-        },
-        {
-          "start": 133.54,
-          "end": 133.54,
-          "word": " ौ",
-          "probability": 0.9938151041666666
-        },
-        {
-          "start": 133.54,
-          "end": 133.54,
-          "word": " ौ",
-          "probability": 0.9943033854166666
-        },
-        {
-          "start": 133.54,
-          "end": 133.54,
-          "word": " ौ",
-          "probability": 0.9939778645833334
-        },
-        {
-          "start": 133.54,
-          "end": 133.54,
-          "word": " ौ",
-          "probability": 0.99462890625
-        },
-        {
-          "start": 133.54,
-          "end": 133.54,
-          "word": " ौ",
-          "probability": 0.994140625
-        },
-        {
-          "start": 133.54,
-          "end": 133.54,
-          "word": " ौ",
-          "probability": 0.994140625
-        },
-        {
-          "start": 133.54,
-          "end": 133.54,
-          "word": " ौ",
-          "probability": 0.994140625
-        },
-        {
-          "start": 133.54,
-          "end": 133.54,
-          "word": " ौ",
-          "probability": 0.9943033854166666
-        },
-        {
-          "start": 133.54,
-          "end": 133.54,
-          "word": " ौ",
-          "probability": 0.99365234375
-        },
-        {
-          "start": 133.54,
-          "end": 133.54,
-          "word": " ौ",
-          "probability": 0.994140625
-        },
-        {
-          "start": 133.54,
-          "end": 133.54,
-          "word": " ौ",
-          "probability": 0.99365234375
-        },
-        {
-          "start": 133.54,
-          "end": 133.54,
-          "word": " ौ",
-          "probability": 0.9934895833333334
-        },
-        {
-          "start": 133.54,
-          "end": 133.54,
-          "word": " ौ",
-          "probability": 0.994140625
-        },
-        {
-          "start": 133.54,
-          "end": 133.54,
-          "word": " ौ",
-          "probability": 0.9939778645833334
-        },
-        {
-          "start": 133.54,
-          "end": 133.54,
-          "word": " ौ",
-          "probability": 0.9938151041666666
-        },
-        {
-          "start": 133.54,
-          "end": 133.54,
-          "word": " ौ",
-          "probability": 0.9939778645833334
-        },
-        {
-          "start": 133.54,
-          "end": 133.56,
-          "word": " ौ",
-          "probability": 0.9934895833333334
-        },
-        {
-          "start": 133.56,
-          "end": 133.58,
-          "word": " ौ",
-          "probability": 0.9931640625
-        },
-        {
-          "start": 133.58,
-          "end": 133.62,
-          "word": " ौ",
-          "probability": 0.994140625
-        },
-        {
-          "start": 133.62,
-          "end": 134.26,
-          "word": " ौ",
-          "probability": 0.9934895833333334
-        },
-        {
-          "start": 134.26,
-          "end": 134.38,
-          "word": " ौ",
-          "probability": 0.9931640625
-        },
-        {
-          "start": 134.38,
-          "end": 134.76,
-          "word": " ौ",
-          "probability": 0.9938151041666666
-        },
-        {
-          "start": 134.76,
-          "end": 135.04,
-          "word": " ौ",
-          "probability": 0.99365234375
-        },
-        {
-          "start": 135.04,
-          "end": 135.04,
-          "word": " ौ",
-          "probability": 0.9939778645833334
-        },
-        {
-          "start": 135.04,
-          "end": 135.04,
-          "word": " ौ",
-          "probability": 0.9943033854166666
-        },
-        {
-          "start": 135.04,
-          "end": 135.04,
-          "word": " ौ",
-          "probability": 0.9943033854166666
-        },
-        {
-          "start": 135.04,
-          "end": 135.04,
-          "word": " ौ",
-          "probability": 0.9938151041666666
-        },
-        {
-          "start": 135.04,
-          "end": 149.82,
-          "word": " ौ",
-          "probability": 0.9934895833333334
-        },
-        {
-          "start": 150.33,
-          "end": 152.15,
-          "word": " ौ",
-          "probability": 0.99365234375
-        },
-        {
-          "start": 152.15,
-          "end": 152.15,
-          "word": " ौ",
-          "probability": 0.9938151041666666
-        },
-        {
-          "start": 152.15,
-          "end": 152.17,
-          "word": " �",
-          "probability": 0.98974609375
+          "start": 29.65,
+          "end": 30.23,
+          "word": " है।",
+          "probability": 0.802978515625
         }
-      ]
+      ],
+      "quality": {
+        "avg_logprob": -0.15819443808661568,
+        "no_speech_prob": 0.235595703125,
+        "compression_ratio": 2.645320197044335,
+        "temperature": 0.6,
+        "seek": 2396
+      }
     },
     {
       "index": 5,
-      "start": 152.17,
-      "end": 182.15,
-      "text": "ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ �",
+      "start": 30.23,
+      "end": 35.17,
+      "text": "अग्ला प्रश्न। समोषरण की रच्ना कुबेर कहा करता है।",
       "words": [
         {
-          "start": 152.17,
-          "end": 152.65,
-          "word": " ौ",
-          "probability": 0.22652180989583334
+          "start": 30.23,
+          "end": 30.61,
+          "word": " अग्ला",
+          "probability": 0.8171037946428571
         },
         {
-          "start": 152.65,
-          "end": 152.93,
-          "word": " ौ",
-          "probability": 0.52783203125
+          "start": 30.61,
+          "end": 31.45,
+          "word": " प्रश्न।",
+          "probability": 0.82952880859375
         },
         {
-          "start": 152.93,
-          "end": 156.63,
-          "word": " ौ",
-          "probability": 0.8693033854166666
+          "start": 31.45,
+          "end": 32.25,
+          "word": " समोषरण",
+          "probability": 0.96600341796875
         },
         {
-          "start": 156.63,
-          "end": 157.49,
-          "word": " ौ",
-          "probability": 0.8976236979166666
+          "start": 32.25,
+          "end": 32.43,
+          "word": " की",
+          "probability": 0.97607421875
         },
         {
-          "start": 157.49,
-          "end": 157.71,
-          "word": " ौ",
-          "probability": 0.9332682291666666
+          "start": 32.43,
+          "end": 32.95,
+          "word": " रच्ना",
+          "probability": 0.8757672991071429
         },
         {
-          "start": 157.71,
-          "end": 158.11,
-          "word": " ौ",
-          "probability": 0.9378255208333334
+          "start": 32.95,
+          "end": 33.39,
+          "word": " कुबेर",
+          "probability": 0.9833286830357143
         },
         {
-          "start": 158.11,
-          "end": 158.27,
-          "word": " ौ",
-          "probability": 0.9632161458333334
+          "start": 33.39,
+          "end": 33.89,
+          "word": " कहा",
+          "probability": 0.9793294270833334
         },
         {
-          "start": 158.27,
-          "end": 158.41,
-          "word": " ौ",
-          "probability": 0.97119140625
+          "start": 33.89,
+          "end": 34.45,
+          "word": " करता",
+          "probability": 0.775299072265625
         },
         {
-          "start": 158.41,
-          "end": 158.43,
-          "word": " ौ",
-          "probability": 0.9783528645833334
-        },
-        {
-          "start": 158.43,
-          "end": 158.89,
-          "word": " ौ",
-          "probability": 0.9847005208333334
-        },
-        {
-          "start": 158.89,
-          "end": 158.89,
-          "word": " ौ",
-          "probability": 0.9864908854166666
-        },
-        {
-          "start": 158.89,
-          "end": 158.91,
-          "word": " ौ",
-          "probability": 0.9881184895833334
-        },
-        {
-          "start": 158.91,
-          "end": 158.99,
-          "word": " ौ",
-          "probability": 0.9895833333333334
-        },
-        {
-          "start": 158.99,
-          "end": 158.99,
-          "word": " ौ",
-          "probability": 0.9915364583333334
-        },
-        {
-          "start": 158.99,
-          "end": 158.99,
-          "word": " ौ",
-          "probability": 0.99267578125
-        },
-        {
-          "start": 158.99,
-          "end": 158.99,
-          "word": " ौ",
-          "probability": 0.9928385416666666
-        },
-        {
-          "start": 158.99,
-          "end": 158.99,
-          "word": " ौ",
-          "probability": 0.9931640625
-        },
-        {
-          "start": 158.99,
-          "end": 158.99,
-          "word": " ौ",
-          "probability": 0.9939778645833334
-        },
-        {
-          "start": 158.99,
-          "end": 158.99,
-          "word": " ौ",
-          "probability": 0.9943033854166666
-        },
-        {
-          "start": 158.99,
-          "end": 158.99,
-          "word": " ौ",
-          "probability": 0.9931640625
-        },
-        {
-          "start": 158.99,
-          "end": 158.99,
-          "word": " ौ",
-          "probability": 0.99365234375
-        },
-        {
-          "start": 158.99,
-          "end": 159.03,
-          "word": " ौ",
-          "probability": 0.9943033854166666
-        },
-        {
-          "start": 159.03,
-          "end": 159.03,
-          "word": " ौ",
-          "probability": 0.9943033854166666
-        },
-        {
-          "start": 159.03,
-          "end": 159.03,
-          "word": " ौ",
-          "probability": 0.994140625
-        },
-        {
-          "start": 159.03,
-          "end": 159.03,
-          "word": " ौ",
-          "probability": 0.9944661458333334
-        },
-        {
-          "start": 159.03,
-          "end": 159.03,
-          "word": " ौ",
-          "probability": 0.9943033854166666
-        },
-        {
-          "start": 159.03,
-          "end": 159.03,
-          "word": " ौ",
-          "probability": 0.9939778645833334
-        },
-        {
-          "start": 159.03,
-          "end": 159.03,
-          "word": " ौ",
-          "probability": 0.9944661458333334
-        },
-        {
-          "start": 159.03,
-          "end": 159.03,
-          "word": " ौ",
-          "probability": 0.9944661458333334
-        },
-        {
-          "start": 159.03,
-          "end": 159.45,
-          "word": " ौ",
-          "probability": 0.994140625
-        },
-        {
-          "start": 159.45,
-          "end": 159.45,
-          "word": " ौ",
-          "probability": 0.9944661458333334
-        },
-        {
-          "start": 159.45,
-          "end": 159.45,
-          "word": " ौ",
-          "probability": 0.994140625
-        },
-        {
-          "start": 159.45,
-          "end": 159.45,
-          "word": " ौ",
-          "probability": 0.9938151041666666
-        },
-        {
-          "start": 159.45,
-          "end": 159.45,
-          "word": " ौ",
-          "probability": 0.9939778645833334
-        },
-        {
-          "start": 159.45,
-          "end": 159.45,
-          "word": " ौ",
-          "probability": 0.99365234375
-        },
-        {
-          "start": 159.45,
-          "end": 159.45,
-          "word": " ौ",
-          "probability": 0.99365234375
-        },
-        {
-          "start": 159.45,
-          "end": 159.45,
-          "word": " ौ",
-          "probability": 0.9931640625
-        },
-        {
-          "start": 159.45,
-          "end": 159.45,
-          "word": " ौ",
-          "probability": 0.9934895833333334
-        },
-        {
-          "start": 159.45,
-          "end": 159.45,
-          "word": " ौ",
-          "probability": 0.9930013020833334
-        },
-        {
-          "start": 159.45,
-          "end": 159.45,
-          "word": " ौ",
-          "probability": 0.99267578125
-        },
-        {
-          "start": 159.45,
-          "end": 159.45,
-          "word": " ौ",
-          "probability": 0.9931640625
-        },
-        {
-          "start": 159.45,
-          "end": 159.45,
-          "word": " ौ",
-          "probability": 0.9930013020833334
-        },
-        {
-          "start": 159.45,
-          "end": 159.45,
-          "word": " ौ",
-          "probability": 0.9933268229166666
-        },
-        {
-          "start": 159.45,
-          "end": 159.45,
-          "word": " ौ",
-          "probability": 0.9933268229166666
-        },
-        {
-          "start": 159.45,
-          "end": 159.45,
-          "word": " ौ",
-          "probability": 0.9925130208333334
-        },
-        {
-          "start": 159.45,
-          "end": 159.45,
-          "word": " ौ",
-          "probability": 0.9925130208333334
-        },
-        {
-          "start": 159.45,
-          "end": 159.45,
-          "word": " ौ",
-          "probability": 0.9931640625
-        },
-        {
-          "start": 159.45,
-          "end": 159.45,
-          "word": " ौ",
-          "probability": 0.9921875
-        },
-        {
-          "start": 159.45,
-          "end": 159.47,
-          "word": " ौ",
-          "probability": 0.9923502604166666
-        },
-        {
-          "start": 159.47,
-          "end": 159.49,
-          "word": " ौ",
-          "probability": 0.9921875
-        },
-        {
-          "start": 159.49,
-          "end": 167.21,
-          "word": " ौ",
-          "probability": 0.99267578125
-        },
-        {
-          "start": 167.21,
-          "end": 167.21,
-          "word": " ौ",
-          "probability": 0.9923502604166666
-        },
-        {
-          "start": 167.21,
-          "end": 167.21,
-          "word": " ौ",
-          "probability": 0.99267578125
-        },
-        {
-          "start": 167.21,
-          "end": 167.21,
-          "word": " ौ",
-          "probability": 0.99169921875
-        },
-        {
-          "start": 167.21,
-          "end": 167.21,
-          "word": " ौ",
-          "probability": 0.9921875
-        },
-        {
-          "start": 167.21,
-          "end": 167.21,
-          "word": " ौ",
-          "probability": 0.99267578125
-        },
-        {
-          "start": 167.21,
-          "end": 167.21,
-          "word": " ौ",
-          "probability": 0.9915364583333334
-        },
-        {
-          "start": 167.21,
-          "end": 167.29,
-          "word": " ौ",
-          "probability": 0.9921875
-        },
-        {
-          "start": 167.29,
-          "end": 167.49,
-          "word": " ौ",
-          "probability": 0.9923502604166666
-        },
-        {
-          "start": 167.49,
-          "end": 167.49,
-          "word": " ौ",
-          "probability": 0.9915364583333334
-        },
-        {
-          "start": 167.49,
-          "end": 167.49,
-          "word": " ौ",
-          "probability": 0.9918619791666666
-        },
-        {
-          "start": 167.49,
-          "end": 167.49,
-          "word": " ौ",
-          "probability": 0.9918619791666666
-        },
-        {
-          "start": 167.49,
-          "end": 167.49,
-          "word": " ौ",
-          "probability": 0.9930013020833334
-        },
-        {
-          "start": 167.49,
-          "end": 167.49,
-          "word": " ौ",
-          "probability": 0.9920247395833334
-        },
-        {
-          "start": 167.49,
-          "end": 167.49,
-          "word": " ौ",
-          "probability": 0.9920247395833334
-        },
-        {
-          "start": 167.49,
-          "end": 167.49,
-          "word": " ौ",
-          "probability": 0.9921875
-        },
-        {
-          "start": 167.49,
-          "end": 169.41,
-          "word": " ौ",
-          "probability": 0.99267578125
-        },
-        {
-          "start": 169.41,
-          "end": 169.41,
-          "word": " ौ",
-          "probability": 0.9923502604166666
-        },
-        {
-          "start": 169.41,
-          "end": 169.41,
-          "word": " ौ",
-          "probability": 0.9928385416666666
-        },
-        {
-          "start": 169.41,
-          "end": 169.41,
-          "word": " ौ",
-          "probability": 0.9920247395833334
-        },
-        {
-          "start": 169.41,
-          "end": 169.43,
-          "word": " ौ",
-          "probability": 0.9925130208333334
-        },
-        {
-          "start": 169.43,
-          "end": 172.05,
-          "word": " ौ",
-          "probability": 0.99169921875
-        },
-        {
-          "start": 172.05,
-          "end": 172.33,
-          "word": " ौ",
-          "probability": 0.99169921875
-        },
-        {
-          "start": 172.33,
-          "end": 182.15,
-          "word": " �",
-          "probability": 0.98583984375
+          "start": 34.45,
+          "end": 35.17,
+          "word": " है।",
+          "probability": 0.956787109375
         }
-      ]
+      ],
+      "quality": {
+        "avg_logprob": -0.15819443808661568,
+        "no_speech_prob": 0.235595703125,
+        "compression_ratio": 2.645320197044335,
+        "temperature": 0.6,
+        "seek": 2396
+      }
     },
     {
       "index": 6,
-      "start": 186.13,
-      "end": 212.13,
-      "text": "ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ �",
+      "start": 35.17,
+      "end": 44.54,
+      "text": "उत्तर। जहाँ भगवान विहार करते हुए रुकते हैं, वहाँ ही आकाश में कुबेर समोषरण की रच्ना करता है।",
       "words": [
         {
-          "start": 186.13,
-          "end": 187.01,
-          "word": " ौ",
-          "probability": 0.2257080078125
+          "start": 35.17,
+          "end": 36.23,
+          "word": " उत्तर।",
+          "probability": 0.95819091796875
         },
         {
-          "start": 187.01,
-          "end": 187.11,
-          "word": " ौ",
-          "probability": 0.480224609375
+          "start": 36.3,
+          "end": 36.76,
+          "word": " जहाँ",
+          "probability": 0.8669026692708334
         },
         {
-          "start": 187.11,
-          "end": 190.11,
-          "word": " ौ",
-          "probability": 0.9025065104166666
+          "start": 36.76,
+          "end": 37.32,
+          "word": " भगवान",
+          "probability": 0.84466552734375
         },
         {
-          "start": 190.11,
-          "end": 190.91,
-          "word": " ौ",
-          "probability": 0.9482421875
+          "start": 37.32,
+          "end": 37.82,
+          "word": " विहार",
+          "probability": 0.94384765625
         },
         {
-          "start": 190.91,
-          "end": 191.41,
-          "word": " ौ",
-          "probability": 0.9737955729166666
+          "start": 37.82,
+          "end": 38.34,
+          "word": " करते",
+          "probability": 0.9638671875
         },
         {
-          "start": 191.41,
-          "end": 191.85,
-          "word": " ौ",
-          "probability": 0.9749348958333334
+          "start": 38.34,
+          "end": 38.64,
+          "word": " हुए",
+          "probability": 0.87958984375
         },
         {
-          "start": 191.85,
-          "end": 192.01,
-          "word": " ौ",
-          "probability": 0.9837239583333334
+          "start": 38.64,
+          "end": 39.2,
+          "word": " रुकते",
+          "probability": 0.9042271205357143
         },
         {
-          "start": 192.01,
-          "end": 192.01,
-          "word": " ौ",
-          "probability": 0.9864908854166666
+          "start": 39.2,
+          "end": 39.82,
+          "word": " हैं,",
+          "probability": 0.9366861979166666
         },
         {
-          "start": 192.01,
-          "end": 202.99,
-          "word": " ौ",
-          "probability": 0.9912109375
+          "start": 39.82,
+          "end": 40.34,
+          "word": " वहाँ",
+          "probability": 0.917724609375
         },
         {
-          "start": 202.99,
-          "end": 206.65,
-          "word": " ौ",
-          "probability": 0.990234375
+          "start": 40.34,
+          "end": 40.46,
+          "word": " ही",
+          "probability": 0.885498046875
         },
         {
-          "start": 206.65,
-          "end": 207.01,
-          "word": " ौ",
-          "probability": 0.9913736979166666
+          "start": 40.46,
+          "end": 41.12,
+          "word": " आकाश",
+          "probability": 0.953125
         },
         {
-          "start": 207.01,
-          "end": 207.01,
-          "word": " ौ",
-          "probability": 0.9925130208333334
+          "start": 41.12,
+          "end": 41.26,
+          "word": " में",
+          "probability": 0.9539388020833334
         },
         {
-          "start": 207.01,
-          "end": 207.01,
-          "word": " ौ",
-          "probability": 0.9930013020833334
+          "start": 41.26,
+          "end": 41.74,
+          "word": " कुबेर",
+          "probability": 0.95849609375
         },
         {
-          "start": 207.01,
-          "end": 207.01,
-          "word": " ौ",
-          "probability": 0.9933268229166666
+          "start": 41.74,
+          "end": 42.42,
+          "word": " समोषरण",
+          "probability": 0.968017578125
         },
         {
-          "start": 207.01,
-          "end": 207.01,
-          "word": " ौ",
-          "probability": 0.9931640625
-        },
-        {
-          "start": 207.01,
-          "end": 207.01,
-          "word": " ौ",
-          "probability": 0.9933268229166666
-        },
-        {
-          "start": 207.01,
-          "end": 207.01,
-          "word": " ौ",
+          "start": 42.42,
+          "end": 42.62,
+          "word": " की",
           "probability": 0.99365234375
         },
         {
-          "start": 207.01,
-          "end": 207.35,
-          "word": " ौ",
-          "probability": 0.9939778645833334
+          "start": 42.62,
+          "end": 43.22,
+          "word": " रच्ना",
+          "probability": 0.9636579241071429
         },
         {
-          "start": 207.35,
-          "end": 207.35,
-          "word": " ौ",
-          "probability": 0.9943033854166666
+          "start": 43.22,
+          "end": 43.84,
+          "word": " करता",
+          "probability": 0.971435546875
         },
         {
-          "start": 207.35,
-          "end": 207.35,
-          "word": " ौ",
-          "probability": 0.994140625
-        },
-        {
-          "start": 207.35,
-          "end": 207.35,
-          "word": " ौ",
-          "probability": 0.9944661458333334
-        },
-        {
-          "start": 207.35,
-          "end": 207.35,
-          "word": " ौ",
-          "probability": 0.994140625
-        },
-        {
-          "start": 207.35,
-          "end": 207.35,
-          "word": " ौ",
-          "probability": 0.99365234375
-        },
-        {
-          "start": 207.35,
-          "end": 207.35,
-          "word": " ौ",
-          "probability": 0.9944661458333334
-        },
-        {
-          "start": 207.35,
-          "end": 207.69,
-          "word": " ौ",
-          "probability": 0.99462890625
-        },
-        {
-          "start": 207.69,
-          "end": 207.75,
-          "word": " ौ",
-          "probability": 0.9931640625
-        },
-        {
-          "start": 207.75,
-          "end": 207.75,
-          "word": " ौ",
-          "probability": 0.9934895833333334
-        },
-        {
-          "start": 207.75,
-          "end": 207.75,
-          "word": " ौ",
-          "probability": 0.9943033854166666
-        },
-        {
-          "start": 207.75,
-          "end": 207.75,
-          "word": " ौ",
-          "probability": 0.9944661458333334
-        },
-        {
-          "start": 207.75,
-          "end": 207.75,
-          "word": " ौ",
-          "probability": 0.994140625
-        },
-        {
-          "start": 207.75,
-          "end": 208.31,
-          "word": " ौ",
-          "probability": 0.9939778645833334
-        },
-        {
-          "start": 208.31,
-          "end": 208.31,
-          "word": " ौ",
-          "probability": 0.9938151041666666
-        },
-        {
-          "start": 208.31,
-          "end": 208.31,
-          "word": " ौ",
-          "probability": 0.9939778645833334
-        },
-        {
-          "start": 208.31,
-          "end": 208.31,
-          "word": " ौ",
-          "probability": 0.9944661458333334
-        },
-        {
-          "start": 208.31,
-          "end": 208.31,
-          "word": " ौ",
-          "probability": 0.994140625
-        },
-        {
-          "start": 208.31,
-          "end": 208.31,
-          "word": " ौ",
-          "probability": 0.9939778645833334
-        },
-        {
-          "start": 208.31,
-          "end": 208.31,
-          "word": " ौ",
-          "probability": 0.9939778645833334
-        },
-        {
-          "start": 208.31,
-          "end": 208.31,
-          "word": " ौ",
-          "probability": 0.9938151041666666
-        },
-        {
-          "start": 208.31,
-          "end": 208.31,
-          "word": " ौ",
-          "probability": 0.9944661458333334
-        },
-        {
-          "start": 208.31,
-          "end": 208.31,
-          "word": " ौ",
-          "probability": 0.9933268229166666
-        },
-        {
-          "start": 208.31,
-          "end": 208.31,
-          "word": " ौ",
-          "probability": 0.9939778645833334
-        },
-        {
-          "start": 208.31,
-          "end": 208.31,
-          "word": " ौ",
-          "probability": 0.9939778645833334
-        },
-        {
-          "start": 208.31,
-          "end": 208.31,
-          "word": " ौ",
-          "probability": 0.9931640625
-        },
-        {
-          "start": 208.31,
-          "end": 208.31,
-          "word": " ौ",
-          "probability": 0.9930013020833334
-        },
-        {
-          "start": 208.31,
-          "end": 208.31,
-          "word": " ौ",
-          "probability": 0.9928385416666666
-        },
-        {
-          "start": 208.31,
-          "end": 208.31,
-          "word": " ौ",
-          "probability": 0.9933268229166666
-        },
-        {
-          "start": 208.31,
-          "end": 208.31,
-          "word": " ौ",
-          "probability": 0.9931640625
-        },
-        {
-          "start": 208.31,
-          "end": 208.31,
-          "word": " ौ",
-          "probability": 0.99267578125
-        },
-        {
-          "start": 208.31,
-          "end": 208.31,
-          "word": " ौ",
-          "probability": 0.99365234375
-        },
-        {
-          "start": 208.31,
-          "end": 208.31,
-          "word": " ौ",
-          "probability": 0.9933268229166666
-        },
-        {
-          "start": 208.31,
-          "end": 208.31,
-          "word": " ौ",
-          "probability": 0.99267578125
-        },
-        {
-          "start": 208.31,
-          "end": 208.31,
-          "word": " ौ",
-          "probability": 0.99267578125
-        },
-        {
-          "start": 208.31,
-          "end": 208.33,
-          "word": " ौ",
-          "probability": 0.9925130208333334
-        },
-        {
-          "start": 208.33,
-          "end": 208.33,
-          "word": " ौ",
-          "probability": 0.9918619791666666
-        },
-        {
-          "start": 208.33,
-          "end": 208.33,
-          "word": " ौ",
-          "probability": 0.99169921875
-        },
-        {
-          "start": 208.33,
-          "end": 208.33,
-          "word": " ौ",
-          "probability": 0.99267578125
-        },
-        {
-          "start": 208.33,
-          "end": 208.33,
-          "word": " ौ",
-          "probability": 0.99267578125
-        },
-        {
-          "start": 208.33,
-          "end": 208.33,
-          "word": " ौ",
-          "probability": 0.9923502604166666
-        },
-        {
-          "start": 208.33,
-          "end": 208.33,
-          "word": " ौ",
-          "probability": 0.9923502604166666
-        },
-        {
-          "start": 208.33,
-          "end": 208.33,
-          "word": " ौ",
-          "probability": 0.9920247395833334
-        },
-        {
-          "start": 208.33,
-          "end": 208.33,
-          "word": " ौ",
-          "probability": 0.9913736979166666
-        },
-        {
-          "start": 208.33,
-          "end": 208.37,
-          "word": " ौ",
-          "probability": 0.9923502604166666
-        },
-        {
-          "start": 208.37,
-          "end": 208.37,
-          "word": " ौ",
-          "probability": 0.9925130208333334
-        },
-        {
-          "start": 208.37,
-          "end": 209.05,
-          "word": " ौ",
-          "probability": 0.9918619791666666
-        },
-        {
-          "start": 209.05,
-          "end": 209.19,
-          "word": " ौ",
-          "probability": 0.9928385416666666
-        },
-        {
-          "start": 209.19,
-          "end": 209.19,
-          "word": " ौ",
-          "probability": 0.99267578125
-        },
-        {
-          "start": 209.19,
-          "end": 209.25,
-          "word": " ौ",
-          "probability": 0.9933268229166666
-        },
-        {
-          "start": 209.25,
-          "end": 210.61,
-          "word": " ौ",
-          "probability": 0.9920247395833334
-        },
-        {
-          "start": 210.61,
-          "end": 211.09,
-          "word": " ौ",
-          "probability": 0.9933268229166666
-        },
-        {
-          "start": 211.09,
-          "end": 211.39,
-          "word": " ौ",
-          "probability": 0.9931640625
-        },
-        {
-          "start": 211.39,
-          "end": 211.39,
-          "word": " ौ",
-          "probability": 0.9920247395833334
-        },
-        {
-          "start": 211.39,
-          "end": 211.39,
-          "word": " ौ",
-          "probability": 0.9931640625
-        },
-        {
-          "start": 211.39,
-          "end": 211.39,
-          "word": " ौ",
-          "probability": 0.9920247395833334
-        },
-        {
-          "start": 211.39,
-          "end": 212.13,
-          "word": " �",
-          "probability": 0.986083984375
+          "start": 43.84,
+          "end": 44.54,
+          "word": " है।",
+          "probability": 0.9658203125
         }
-      ]
+      ],
+      "quality": {
+        "avg_logprob": -0.15819443808661568,
+        "no_speech_prob": 0.235595703125,
+        "compression_ratio": 2.645320197044335,
+        "temperature": 0.6,
+        "seek": 2396
+      }
     },
     {
       "index": 7,
-      "start": 218.83,
-      "end": 236.83,
-      "text": "ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ ौ �",
+      "start": 45.55,
+      "end": 49.35,
+      "text": "समोशरण में कितनी सबाएं होती हैं?",
       "words": [
         {
-          "start": 218.83,
-          "end": 219.91,
-          "word": " ौ",
-          "probability": 0.2100830078125
+          "start": 45.55,
+          "end": 46.37,
+          "word": " समोशरण",
+          "probability": 0.66387939453125
         },
         {
-          "start": 219.91,
-          "end": 220.55,
-          "word": " ौ",
-          "probability": 0.6146647135416666
+          "start": 46.37,
+          "end": 46.69,
+          "word": " में",
+          "probability": 0.9345703125
         },
         {
-          "start": 220.55,
-          "end": 222.03,
-          "word": " ौ",
-          "probability": 0.9305013020833334
+          "start": 46.69,
+          "end": 47.19,
+          "word": " कितनी",
+          "probability": 0.859765625
         },
         {
-          "start": 222.03,
-          "end": 226.27,
-          "word": " ौ",
-          "probability": 0.9615885416666666
+          "start": 47.19,
+          "end": 47.85,
+          "word": " सबाएं",
+          "probability": 0.7946428571428571
         },
         {
-          "start": 226.27,
-          "end": 229.49,
-          "word": " ौ",
-          "probability": 0.97998046875
+          "start": 47.85,
+          "end": 48.45,
+          "word": " होती",
+          "probability": 0.9244384765625
         },
         {
-          "start": 229.49,
-          "end": 231.27,
-          "word": " ौ",
-          "probability": 0.98046875
-        },
-        {
-          "start": 231.27,
-          "end": 231.81,
-          "word": " ौ",
-          "probability": 0.9851888020833334
-        },
-        {
-          "start": 231.81,
-          "end": 232.53,
-          "word": " ौ",
-          "probability": 0.98828125
-        },
-        {
-          "start": 232.53,
-          "end": 232.69,
-          "word": " ौ",
-          "probability": 0.9918619791666666
-        },
-        {
-          "start": 232.69,
-          "end": 235.05,
-          "word": " ौ",
-          "probability": 0.9920247395833334
-        },
-        {
-          "start": 235.05,
-          "end": 235.21,
-          "word": " ौ",
-          "probability": 0.9925130208333334
-        },
-        {
-          "start": 235.21,
-          "end": 235.87,
-          "word": " ौ",
-          "probability": 0.9915364583333334
-        },
-        {
-          "start": 235.87,
-          "end": 236.29,
-          "word": " ौ",
-          "probability": 0.9934895833333334
-        },
-        {
-          "start": 236.29,
-          "end": 236.29,
-          "word": " ौ",
-          "probability": 0.9939778645833334
-        },
-        {
-          "start": 236.29,
-          "end": 236.29,
-          "word": " ौ",
-          "probability": 0.994140625
-        },
-        {
-          "start": 236.29,
-          "end": 236.29,
-          "word": " ौ",
-          "probability": 0.994140625
-        },
-        {
-          "start": 236.29,
-          "end": 236.29,
-          "word": " ौ",
-          "probability": 0.9938151041666666
-        },
-        {
-          "start": 236.29,
-          "end": 236.29,
-          "word": " ौ",
-          "probability": 0.9939778645833334
-        },
-        {
-          "start": 236.29,
-          "end": 236.29,
-          "word": " ौ",
-          "probability": 0.9947916666666666
-        },
-        {
-          "start": 236.29,
-          "end": 236.29,
-          "word": " ौ",
-          "probability": 0.994140625
-        },
-        {
-          "start": 236.29,
-          "end": 236.29,
-          "word": " ौ",
-          "probability": 0.9944661458333334
-        },
-        {
-          "start": 236.29,
-          "end": 236.31,
-          "word": " ौ",
-          "probability": 0.9943033854166666
-        },
-        {
-          "start": 236.31,
-          "end": 236.57,
-          "word": " ौ",
-          "probability": 0.99462890625
-        },
-        {
-          "start": 236.57,
-          "end": 236.57,
-          "word": " ौ",
-          "probability": 0.99365234375
-        },
-        {
-          "start": 236.57,
-          "end": 236.59,
-          "word": " ौ",
-          "probability": 0.9939778645833334
-        },
-        {
-          "start": 236.59,
-          "end": 236.59,
-          "word": " ौ",
-          "probability": 0.9938151041666666
-        },
-        {
-          "start": 236.59,
-          "end": 236.59,
-          "word": " ौ",
-          "probability": 0.9944661458333334
-        },
-        {
-          "start": 236.59,
-          "end": 236.59,
-          "word": " ौ",
-          "probability": 0.9938151041666666
-        },
-        {
-          "start": 236.59,
-          "end": 236.59,
-          "word": " ौ",
-          "probability": 0.9939778645833334
-        },
-        {
-          "start": 236.59,
-          "end": 236.59,
-          "word": " ौ",
-          "probability": 0.994140625
-        },
-        {
-          "start": 236.59,
-          "end": 236.59,
-          "word": " ौ",
-          "probability": 0.99462890625
-        },
-        {
-          "start": 236.59,
-          "end": 236.69,
-          "word": " ौ",
-          "probability": 0.9943033854166666
-        },
-        {
-          "start": 236.69,
-          "end": 236.69,
-          "word": " ौ",
-          "probability": 0.994140625
-        },
-        {
-          "start": 236.69,
-          "end": 236.69,
-          "word": " ौ",
-          "probability": 0.9938151041666666
-        },
-        {
-          "start": 236.69,
-          "end": 236.69,
-          "word": " ौ",
-          "probability": 0.9939778645833334
-        },
-        {
-          "start": 236.69,
-          "end": 236.69,
-          "word": " ौ",
-          "probability": 0.99365234375
-        },
-        {
-          "start": 236.69,
-          "end": 236.69,
-          "word": " ौ",
-          "probability": 0.9943033854166666
-        },
-        {
-          "start": 236.69,
-          "end": 236.69,
-          "word": " ौ",
-          "probability": 0.99365234375
-        },
-        {
-          "start": 236.69,
-          "end": 236.69,
-          "word": " ौ",
-          "probability": 0.9934895833333334
-        },
-        {
-          "start": 236.69,
-          "end": 236.69,
-          "word": " ौ",
-          "probability": 0.9938151041666666
-        },
-        {
-          "start": 236.69,
-          "end": 236.69,
-          "word": " ौ",
-          "probability": 0.9934895833333334
-        },
-        {
-          "start": 236.69,
-          "end": 236.69,
-          "word": " ौ",
-          "probability": 0.9933268229166666
-        },
-        {
-          "start": 236.69,
-          "end": 236.69,
-          "word": " ौ",
-          "probability": 0.9938151041666666
-        },
-        {
-          "start": 236.69,
-          "end": 236.69,
-          "word": " ौ",
-          "probability": 0.9934895833333334
-        },
-        {
-          "start": 236.69,
-          "end": 236.69,
-          "word": " ौ",
-          "probability": 0.9928385416666666
-        },
-        {
-          "start": 236.69,
-          "end": 236.69,
-          "word": " ौ",
-          "probability": 0.9938151041666666
-        },
-        {
-          "start": 236.69,
-          "end": 236.69,
-          "word": " ौ",
-          "probability": 0.9934895833333334
-        },
-        {
-          "start": 236.69,
-          "end": 236.69,
-          "word": " ौ",
-          "probability": 0.99365234375
-        },
-        {
-          "start": 236.69,
-          "end": 236.69,
-          "word": " ौ",
-          "probability": 0.9934895833333334
-        },
-        {
-          "start": 236.69,
-          "end": 236.69,
-          "word": " ौ",
-          "probability": 0.9928385416666666
-        },
-        {
-          "start": 236.69,
-          "end": 236.69,
-          "word": " ौ",
-          "probability": 0.9930013020833334
-        },
-        {
-          "start": 236.69,
-          "end": 236.69,
-          "word": " ौ",
-          "probability": 0.9918619791666666
-        },
-        {
-          "start": 236.69,
-          "end": 236.69,
-          "word": " ौ",
-          "probability": 0.9931640625
-        },
-        {
-          "start": 236.69,
-          "end": 236.69,
-          "word": " ौ",
-          "probability": 0.9923502604166666
-        },
-        {
-          "start": 236.69,
-          "end": 236.69,
-          "word": " ौ",
-          "probability": 0.9928385416666666
-        },
-        {
-          "start": 236.69,
-          "end": 236.69,
-          "word": " ौ",
-          "probability": 0.9931640625
-        },
-        {
-          "start": 236.69,
-          "end": 236.69,
-          "word": " ौ",
-          "probability": 0.9934895833333334
-        },
-        {
-          "start": 236.69,
-          "end": 236.69,
-          "word": " ौ",
-          "probability": 0.9923502604166666
-        },
-        {
-          "start": 236.69,
-          "end": 236.69,
-          "word": " ौ",
-          "probability": 0.9934895833333334
-        },
-        {
-          "start": 236.69,
-          "end": 236.69,
-          "word": " ौ",
-          "probability": 0.9938151041666666
-        },
-        {
-          "start": 236.69,
-          "end": 236.69,
-          "word": " ौ",
-          "probability": 0.9938151041666666
-        },
-        {
-          "start": 236.69,
-          "end": 236.69,
-          "word": " ौ",
-          "probability": 0.9928385416666666
-        },
-        {
-          "start": 236.69,
-          "end": 236.69,
-          "word": " ौ",
-          "probability": 0.994140625
-        },
-        {
-          "start": 236.69,
-          "end": 236.69,
-          "word": " ौ",
-          "probability": 0.9934895833333334
-        },
-        {
-          "start": 236.69,
-          "end": 236.69,
-          "word": " ौ",
-          "probability": 0.9931640625
-        },
-        {
-          "start": 236.69,
-          "end": 236.69,
-          "word": " ौ",
-          "probability": 0.9930013020833334
-        },
-        {
-          "start": 236.69,
-          "end": 236.69,
-          "word": " ौ",
-          "probability": 0.99267578125
-        },
-        {
-          "start": 236.69,
-          "end": 236.69,
-          "word": " ौ",
-          "probability": 0.9930013020833334
-        },
-        {
-          "start": 236.69,
-          "end": 236.69,
-          "word": " ौ",
-          "probability": 0.9921875
-        },
-        {
-          "start": 236.69,
-          "end": 236.69,
-          "word": " ौ",
-          "probability": 0.9931640625
-        },
-        {
-          "start": 236.69,
-          "end": 236.69,
-          "word": " ौ",
-          "probability": 0.9928385416666666
-        },
-        {
-          "start": 236.69,
-          "end": 236.81,
-          "word": " ौ",
-          "probability": 0.99365234375
-        },
-        {
-          "start": 236.81,
-          "end": 236.81,
-          "word": " ौ",
-          "probability": 0.99267578125
-        },
-        {
-          "start": 236.81,
-          "end": 236.83,
-          "word": " �",
-          "probability": 0.987060546875
+          "start": 48.45,
+          "end": 49.35,
+          "word": " हैं?",
+          "probability": 0.8440755208333334
         }
-      ]
+      ],
+      "quality": {
+        "avg_logprob": -0.2073611174689399,
+        "no_speech_prob": 0.283203125,
+        "compression_ratio": 2.8229166666666665,
+        "temperature": 0.6,
+        "seek": 4402
+      }
+    },
+    {
+      "index": 8,
+      "start": 49.67,
+      "end": 53.49,
+      "text": "समोशरण में बार सबाएं होती हैं?",
+      "words": [
+        {
+          "start": 49.67,
+          "end": 50.63,
+          "word": " समोशरण",
+          "probability": 0.90203857421875
+        },
+        {
+          "start": 50.63,
+          "end": 50.93,
+          "word": " में",
+          "probability": 0.9453125
+        },
+        {
+          "start": 50.93,
+          "end": 51.39,
+          "word": " बार",
+          "probability": 0.9356689453125
+        },
+        {
+          "start": 51.39,
+          "end": 52.07,
+          "word": " सबाएं",
+          "probability": 0.9429408482142857
+        },
+        {
+          "start": 52.07,
+          "end": 52.67,
+          "word": " होती",
+          "probability": 0.9818115234375
+        },
+        {
+          "start": 52.67,
+          "end": 53.49,
+          "word": " हैं?",
+          "probability": 0.97021484375
+        }
+      ],
+      "quality": {
+        "avg_logprob": -0.2073611174689399,
+        "no_speech_prob": 0.283203125,
+        "compression_ratio": 2.8229166666666665,
+        "temperature": 0.6,
+        "seek": 4402
+      }
+    },
+    {
+      "index": 9,
+      "start": 55.65,
+      "end": 61.55,
+      "text": "समोशरण की बार सबाओं में कोन की स्क्रम में बेटता हैं?",
+      "words": [
+        {
+          "start": 55.65,
+          "end": 56.55,
+          "word": " समोशरण",
+          "probability": 0.95068359375
+        },
+        {
+          "start": 56.55,
+          "end": 56.85,
+          "word": " की",
+          "probability": 0.931884765625
+        },
+        {
+          "start": 56.85,
+          "end": 57.37,
+          "word": " बार",
+          "probability": 0.9578857421875
+        },
+        {
+          "start": 57.37,
+          "end": 58.11,
+          "word": " सबाओं",
+          "probability": 0.9079241071428571
+        },
+        {
+          "start": 58.11,
+          "end": 58.77,
+          "word": " में",
+          "probability": 0.94873046875
+        },
+        {
+          "start": 58.77,
+          "end": 59.27,
+          "word": " कोन",
+          "probability": 0.7947591145833334
+        },
+        {
+          "start": 59.27,
+          "end": 59.49,
+          "word": " की",
+          "probability": 0.8916015625
+        },
+        {
+          "start": 59.49,
+          "end": 59.91,
+          "word": " स्क्रम",
+          "probability": 0.75830078125
+        },
+        {
+          "start": 59.91,
+          "end": 60.23,
+          "word": " में",
+          "probability": 0.8424479166666666
+        },
+        {
+          "start": 60.23,
+          "end": 60.91,
+          "word": " बेटता",
+          "probability": 0.8504464285714286
+        },
+        {
+          "start": 60.91,
+          "end": 61.55,
+          "word": " हैं?",
+          "probability": 0.8883463541666666
+        }
+      ],
+      "quality": {
+        "avg_logprob": -0.2073611174689399,
+        "no_speech_prob": 0.283203125,
+        "compression_ratio": 2.8229166666666665,
+        "temperature": 0.6,
+        "seek": 4402
+      }
+    },
+    {
+      "index": 10,
+      "start": 62.62,
+      "end": 65.86,
+      "text": "समोशरण की बार सबाओं में",
+      "words": [
+        {
+          "start": 62.62,
+          "end": 63.7,
+          "word": " समोशरण",
+          "probability": 0.98223876953125
+        },
+        {
+          "start": 63.7,
+          "end": 64.0,
+          "word": " की",
+          "probability": 0.982666015625
+        },
+        {
+          "start": 64.0,
+          "end": 64.42,
+          "word": " बार",
+          "probability": 0.9775390625
+        },
+        {
+          "start": 64.42,
+          "end": 65.06,
+          "word": " सबाओं",
+          "probability": 0.9935128348214286
+        },
+        {
+          "start": 65.06,
+          "end": 65.86,
+          "word": " में",
+          "probability": 0.9835611979166666
+        }
+      ],
+      "quality": {
+        "avg_logprob": -0.2073611174689399,
+        "no_speech_prob": 0.283203125,
+        "compression_ratio": 2.8229166666666665,
+        "temperature": 0.6,
+        "seek": 4402
+      }
+    },
+    {
+      "index": 11,
+      "start": 65.86,
+      "end": 69.96,
+      "text": "सबसे पहले मुनिगण, कल्पवासी देविया,",
+      "words": [
+        {
+          "start": 65.86,
+          "end": 66.38,
+          "word": " सबसे",
+          "probability": 0.757421875
+        },
+        {
+          "start": 66.38,
+          "end": 67.08,
+          "word": " पहले",
+          "probability": 0.97451171875
+        },
+        {
+          "start": 67.08,
+          "end": 68.0,
+          "word": " मुनिगण,",
+          "probability": 0.8027072482638888
+        },
+        {
+          "start": 68.22,
+          "end": 69.16,
+          "word": " कल्पवासी",
+          "probability": 0.907861328125
+        },
+        {
+          "start": 69.16,
+          "end": 69.96,
+          "word": " देविया,",
+          "probability": 0.91644287109375
+        }
+      ],
+      "quality": {
+        "avg_logprob": -0.2073611174689399,
+        "no_speech_prob": 0.283203125,
+        "compression_ratio": 2.8229166666666665,
+        "temperature": 0.6,
+        "seek": 4402
+      }
+    },
+    {
+      "index": 12,
+      "start": 70.14,
+      "end": 73.0,
+      "text": "आरिकाएं, जोतिषी देविया,",
+      "words": [
+        {
+          "start": 70.14,
+          "end": 71.46,
+          "word": " आरिकाएं,",
+          "probability": 0.8169487847222222
+        },
+        {
+          "start": 71.5,
+          "end": 72.22,
+          "word": " जोतिषी",
+          "probability": 0.87078857421875
+        },
+        {
+          "start": 72.22,
+          "end": 73.0,
+          "word": " देविया,",
+          "probability": 0.9898681640625
+        }
+      ],
+      "quality": {
+        "avg_logprob": -0.2073611174689399,
+        "no_speech_prob": 0.283203125,
+        "compression_ratio": 2.8229166666666665,
+        "temperature": 0.6,
+        "seek": 4402
+      }
+    },
+    {
+      "index": 13,
+      "start": 73.0,
+      "end": 78.32,
+      "text": "व्यंतर्देवियां भवन्व्यासी देवियां भवन्वासी देव",
+      "words": [
+        {
+          "start": 73.0,
+          "end": 74.78,
+          "word": " व्यंतर्देवियां",
+          "probability": 0.8126579733455882
+        },
+        {
+          "start": 74.78,
+          "end": 75.76,
+          "word": " भवन्व्यासी",
+          "probability": 0.8483323317307693
+        },
+        {
+          "start": 75.76,
+          "end": 76.62,
+          "word": " देवियां",
+          "probability": 0.9284396701388888
+        },
+        {
+          "start": 76.62,
+          "end": 77.6,
+          "word": " भवन्वासी",
+          "probability": 0.9729225852272727
+        },
+        {
+          "start": 77.6,
+          "end": 78.32,
+          "word": " देव",
+          "probability": 0.91025390625
+        }
+      ],
+      "quality": {
+        "avg_logprob": -0.17202090793185765,
+        "no_speech_prob": 0.50341796875,
+        "compression_ratio": 2.6435643564356437,
+        "temperature": 0.6,
+        "seek": 7030
+      }
+    },
+    {
+      "index": 14,
+      "start": 78.32,
+      "end": 83.08,
+      "text": "व्यंतर्देव जोतिशी देव कल्पवासी देव",
+      "words": [
+        {
+          "start": 78.32,
+          "end": 79.7,
+          "word": " व्यंतर्देव",
+          "probability": 0.9295935997596154
+        },
+        {
+          "start": 79.7,
+          "end": 80.6,
+          "word": " जोतिशी",
+          "probability": 0.8594970703125
+        },
+        {
+          "start": 80.6,
+          "end": 81.16,
+          "word": " देव",
+          "probability": 0.973828125
+        },
+        {
+          "start": 81.16,
+          "end": 82.2,
+          "word": " कल्पवासी",
+          "probability": 0.946533203125
+        },
+        {
+          "start": 82.2,
+          "end": 83.08,
+          "word": " देव",
+          "probability": 0.9833984375
+        }
+      ],
+      "quality": {
+        "avg_logprob": -0.17202090793185765,
+        "no_speech_prob": 0.50341796875,
+        "compression_ratio": 2.6435643564356437,
+        "temperature": 0.6,
+        "seek": 7030
+      }
+    },
+    {
+      "index": 15,
+      "start": 83.13,
+      "end": 88.21,
+      "text": "मनुष्गण और त्रियंच इस क्रम में बेट्ते हैं",
+      "words": [
+        {
+          "start": 83.13,
+          "end": 84.19,
+          "word": " मनुष्गण",
+          "probability": 0.6871365633877841
+        },
+        {
+          "start": 84.19,
+          "end": 84.67,
+          "word": " और",
+          "probability": 0.9479166666666666
+        },
+        {
+          "start": 84.67,
+          "end": 85.49,
+          "word": " त्रियंच",
+          "probability": 0.8457573784722222
+        },
+        {
+          "start": 85.49,
+          "end": 85.91,
+          "word": " इस",
+          "probability": 0.8644205729166666
+        },
+        {
+          "start": 85.91,
+          "end": 86.23,
+          "word": " क्रम",
+          "probability": 0.73785400390625
+        },
+        {
+          "start": 86.23,
+          "end": 86.53,
+          "word": " में",
+          "probability": 0.9344075520833334
+        },
+        {
+          "start": 86.53,
+          "end": 87.27,
+          "word": " बेट्ते",
+          "probability": 0.80517578125
+        },
+        {
+          "start": 87.27,
+          "end": 88.21,
+          "word": " हैं",
+          "probability": 0.9152018229166666
+        }
+      ],
+      "quality": {
+        "avg_logprob": -0.17202090793185765,
+        "no_speech_prob": 0.50341796875,
+        "compression_ratio": 2.6435643564356437,
+        "temperature": 0.6,
+        "seek": 7030
+      }
+    },
+    {
+      "index": 16,
+      "start": 88.86,
+      "end": 93.58,
+      "text": "अगला प्रश्न समोषरन की रच्ना किस्प्रकार होती हैं",
+      "words": [
+        {
+          "start": 88.86,
+          "end": 89.22,
+          "word": " अगला",
+          "probability": 0.8392740885416666
+        },
+        {
+          "start": 89.22,
+          "end": 89.7,
+          "word": " प्रश्न",
+          "probability": 0.8900146484375
+        },
+        {
+          "start": 89.7,
+          "end": 90.62,
+          "word": " समोषरन",
+          "probability": 0.744384765625
+        },
+        {
+          "start": 90.62,
+          "end": 90.78,
+          "word": " की",
+          "probability": 0.93701171875
+        },
+        {
+          "start": 90.78,
+          "end": 91.4,
+          "word": " रच्ना",
+          "probability": 0.8713030133928571
+        },
+        {
+          "start": 91.4,
+          "end": 92.18,
+          "word": " किस्प्रकार",
+          "probability": 0.9046075994318182
+        },
+        {
+          "start": 92.18,
+          "end": 92.8,
+          "word": " होती",
+          "probability": 0.90966796875
+        },
+        {
+          "start": 92.8,
+          "end": 93.58,
+          "word": " हैं",
+          "probability": 0.8885091145833334
+        }
+      ],
+      "quality": {
+        "avg_logprob": -0.17202090793185765,
+        "no_speech_prob": 0.50341796875,
+        "compression_ratio": 2.6435643564356437,
+        "temperature": 0.6,
+        "seek": 7030
+      }
+    },
+    {
+      "index": 17,
+      "start": 93.69,
+      "end": 98.09,
+      "text": "समोषरन की रच्णा निम्ण प्रकार से होती है",
+      "words": [
+        {
+          "start": 93.69,
+          "end": 95.15,
+          "word": " समोषरन",
+          "probability": 0.6843436104910714
+        },
+        {
+          "start": 95.15,
+          "end": 95.33,
+          "word": " की",
+          "probability": 0.847412109375
+        },
+        {
+          "start": 95.33,
+          "end": 95.87,
+          "word": " रच्णा",
+          "probability": 0.816558837890625
+        },
+        {
+          "start": 95.87,
+          "end": 96.27,
+          "word": " निम्ण",
+          "probability": 0.8375418526785714
+        },
+        {
+          "start": 96.27,
+          "end": 96.79,
+          "word": " प्रकार",
+          "probability": 0.8701869419642857
+        },
+        {
+          "start": 96.79,
+          "end": 97.01,
+          "word": " से",
+          "probability": 0.918701171875
+        },
+        {
+          "start": 97.01,
+          "end": 97.53,
+          "word": " होती",
+          "probability": 0.8802490234375
+        },
+        {
+          "start": 97.53,
+          "end": 98.09,
+          "word": " है",
+          "probability": 0.96630859375
+        }
+      ],
+      "quality": {
+        "avg_logprob": -0.12048611323038737,
+        "no_speech_prob": 0.7705078125,
+        "compression_ratio": 2.9014778325123154,
+        "temperature": 0.6,
+        "seek": 9018
+      }
+    },
+    {
+      "index": 18,
+      "start": 98.09,
+      "end": 101.41,
+      "text": "समोषरन की रच्णा कम्लाकार होती है",
+      "words": [
+        {
+          "start": 98.09,
+          "end": 99.03,
+          "word": " समोषरन",
+          "probability": 0.8773367745535714
+        },
+        {
+          "start": 99.03,
+          "end": 99.15,
+          "word": " की",
+          "probability": 0.988037109375
+        },
+        {
+          "start": 99.15,
+          "end": 99.63,
+          "word": " रच्णा",
+          "probability": 0.9857177734375
+        },
+        {
+          "start": 99.63,
+          "end": 100.37,
+          "word": " कम्लाकार",
+          "probability": 0.93634033203125
+        },
+        {
+          "start": 100.37,
+          "end": 100.83,
+          "word": " होती",
+          "probability": 0.9705810546875
+        },
+        {
+          "start": 100.83,
+          "end": 101.41,
+          "word": " है",
+          "probability": 0.989013671875
+        }
+      ],
+      "quality": {
+        "avg_logprob": -0.12048611323038737,
+        "no_speech_prob": 0.7705078125,
+        "compression_ratio": 2.9014778325123154,
+        "temperature": 0.6,
+        "seek": 9018
+      }
+    },
+    {
+      "index": 19,
+      "start": 101.41,
+      "end": 106.41,
+      "text": "समोषरन इस्तित गंदकृति का आकार कमल की कली के समान",
+      "words": [
+        {
+          "start": 101.41,
+          "end": 102.45,
+          "word": " समोषरन",
+          "probability": 0.9680524553571429
+        },
+        {
+          "start": 102.45,
+          "end": 103.05,
+          "word": " इस्तित",
+          "probability": 0.8326590401785714
+        },
+        {
+          "start": 103.05,
+          "end": 103.85,
+          "word": " गंदकृति",
+          "probability": 0.7009033203125
+        },
+        {
+          "start": 103.85,
+          "end": 104.01,
+          "word": " का",
+          "probability": 0.95703125
+        },
+        {
+          "start": 104.01,
+          "end": 104.55,
+          "word": " आकार",
+          "probability": 0.9384765625
+        },
+        {
+          "start": 104.55,
+          "end": 105.07,
+          "word": " कमल",
+          "probability": 0.9462890625
+        },
+        {
+          "start": 105.07,
+          "end": 105.25,
+          "word": " की",
+          "probability": 0.9375
+        },
+        {
+          "start": 105.25,
+          "end": 105.67,
+          "word": " कली",
+          "probability": 0.9306640625
+        },
+        {
+          "start": 105.67,
+          "end": 105.89,
+          "word": " के",
+          "probability": 0.982421875
+        },
+        {
+          "start": 105.89,
+          "end": 106.41,
+          "word": " समान",
+          "probability": 0.9549560546875
+        }
+      ],
+      "quality": {
+        "avg_logprob": -0.12048611323038737,
+        "no_speech_prob": 0.7705078125,
+        "compression_ratio": 2.9014778325123154,
+        "temperature": 0.6,
+        "seek": 9018
+      }
+    },
+    {
+      "index": 20,
+      "start": 106.41,
+      "end": 110.65,
+      "text": "और बाहर की रच्णा कमल पत्र के समान होती है",
+      "words": [
+        {
+          "start": 106.41,
+          "end": 106.75,
+          "word": " और",
+          "probability": 0.9513346354166666
+        },
+        {
+          "start": 106.75,
+          "end": 107.27,
+          "word": " बाहर",
+          "probability": 0.88017578125
+        },
+        {
+          "start": 107.27,
+          "end": 107.41,
+          "word": " की",
+          "probability": 0.979248046875
+        },
+        {
+          "start": 107.41,
+          "end": 107.91,
+          "word": " रच्णा",
+          "probability": 0.96282958984375
+        },
+        {
+          "start": 107.91,
+          "end": 108.39,
+          "word": " कमल",
+          "probability": 0.9697265625
+        },
+        {
+          "start": 108.39,
+          "end": 108.73,
+          "word": " पत्र",
+          "probability": 0.94580078125
+        },
+        {
+          "start": 108.73,
+          "end": 108.91,
+          "word": " के",
+          "probability": 0.93994140625
+        },
+        {
+          "start": 108.91,
+          "end": 109.45,
+          "word": " समान",
+          "probability": 0.9908447265625
+        },
+        {
+          "start": 109.45,
+          "end": 109.99,
+          "word": " होती",
+          "probability": 0.9755859375
+        },
+        {
+          "start": 109.99,
+          "end": 110.65,
+          "word": " है",
+          "probability": 0.98876953125
+        }
+      ],
+      "quality": {
+        "avg_logprob": -0.12048611323038737,
+        "no_speech_prob": 0.7705078125,
+        "compression_ratio": 2.9014778325123154,
+        "temperature": 0.6,
+        "seek": 9018
+      }
+    },
+    {
+      "index": 21,
+      "start": 110.95,
+      "end": 116.05,
+      "text": "समोषरन की भूमी का रंग नील मनी के समान होता है",
+      "words": [
+        {
+          "start": 110.95,
+          "end": 111.87,
+          "word": " समोषरन",
+          "probability": 0.9791434151785714
+        },
+        {
+          "start": 111.87,
+          "end": 111.97,
+          "word": " की",
+          "probability": 0.984130859375
+        },
+        {
+          "start": 111.97,
+          "end": 112.41,
+          "word": " भूमी",
+          "probability": 0.8047281901041666
+        },
+        {
+          "start": 112.41,
+          "end": 112.63,
+          "word": " का",
+          "probability": 0.986572265625
+        },
+        {
+          "start": 112.63,
+          "end": 113.37,
+          "word": " रंग",
+          "probability": 0.93525390625
+        },
+        {
+          "start": 113.37,
+          "end": 113.85,
+          "word": " नील",
+          "probability": 0.860595703125
+        },
+        {
+          "start": 113.85,
+          "end": 114.11,
+          "word": " मनी",
+          "probability": 0.7263997395833334
+        },
+        {
+          "start": 114.11,
+          "end": 114.35,
+          "word": " के",
+          "probability": 0.97705078125
+        },
+        {
+          "start": 114.35,
+          "end": 114.85,
+          "word": " समान",
+          "probability": 0.9912109375
+        },
+        {
+          "start": 114.85,
+          "end": 115.45,
+          "word": " होता",
+          "probability": 0.979736328125
+        },
+        {
+          "start": 115.45,
+          "end": 116.05,
+          "word": " है",
+          "probability": 0.984130859375
+        }
+      ],
+      "quality": {
+        "avg_logprob": -0.12048611323038737,
+        "no_speech_prob": 0.7705078125,
+        "compression_ratio": 2.9014778325123154,
+        "temperature": 0.6,
+        "seek": 9018
+      }
+    },
+    {
+      "index": 22,
+      "start": 116.05,
+      "end": 120.23,
+      "text": "इस भुमी को मनांगण भी कहते हैं।",
+      "words": [
+        {
+          "start": 116.05,
+          "end": 116.41,
+          "word": " इस",
+          "probability": 0.7137044270833334
+        },
+        {
+          "start": 116.41,
+          "end": 116.99,
+          "word": " भुमी",
+          "probability": 0.7970784505208334
+        },
+        {
+          "start": 116.99,
+          "end": 117.59,
+          "word": " को",
+          "probability": 0.939453125
+        },
+        {
+          "start": 117.59,
+          "end": 118.39,
+          "word": " मनांगण",
+          "probability": 0.824493408203125
+        },
+        {
+          "start": 118.39,
+          "end": 118.65,
+          "word": " भी",
+          "probability": 0.9248046875
+        },
+        {
+          "start": 118.65,
+          "end": 119.39,
+          "word": " कहते",
+          "probability": 0.9525146484375
+        },
+        {
+          "start": 119.39,
+          "end": 120.23,
+          "word": " हैं।",
+          "probability": 0.8240234375
+        }
+      ],
+      "quality": {
+        "avg_logprob": -0.18263889312744142,
+        "no_speech_prob": 0.59716796875,
+        "compression_ratio": 2.7551020408163267,
+        "temperature": 0.6,
+        "seek": 11224
+      }
+    },
+    {
+      "index": 23,
+      "start": 120.3,
+      "end": 124.98,
+      "text": "मनांगण की चारो दिशाओं में चार विथी होती हैं।",
+      "words": [
+        {
+          "start": 120.3,
+          "end": 120.98,
+          "word": " मनांगण",
+          "probability": 0.9521484375
+        },
+        {
+          "start": 120.98,
+          "end": 121.22,
+          "word": " की",
+          "probability": 0.920654296875
+        },
+        {
+          "start": 121.22,
+          "end": 121.7,
+          "word": " चारो",
+          "probability": 0.96181640625
+        },
+        {
+          "start": 121.7,
+          "end": 122.4,
+          "word": " दिशाओं",
+          "probability": 0.7977701822916666
+        },
+        {
+          "start": 122.4,
+          "end": 122.58,
+          "word": " में",
+          "probability": 0.93896484375
+        },
+        {
+          "start": 122.58,
+          "end": 123.06,
+          "word": " चार",
+          "probability": 0.975830078125
+        },
+        {
+          "start": 123.06,
+          "end": 123.56,
+          "word": " विथी",
+          "probability": 0.7765706380208334
+        },
+        {
+          "start": 123.56,
+          "end": 124.18,
+          "word": " होती",
+          "probability": 0.8929443359375
+        },
+        {
+          "start": 124.18,
+          "end": 124.98,
+          "word": " हैं।",
+          "probability": 0.932421875
+        }
+      ],
+      "quality": {
+        "avg_logprob": -0.18263889312744142,
+        "no_speech_prob": 0.59716796875,
+        "compression_ratio": 2.7551020408163267,
+        "temperature": 0.6,
+        "seek": 11224
+      }
+    },
+    {
+      "index": 24,
+      "start": 124.98,
+      "end": 128.66,
+      "text": "विथियों के मध्यमें मान इस्तंब होता हैं।",
+      "words": [
+        {
+          "start": 124.98,
+          "end": 125.66,
+          "word": " विथियों",
+          "probability": 0.8680555555555556
+        },
+        {
+          "start": 125.66,
+          "end": 125.8,
+          "word": " के",
+          "probability": 0.977294921875
+        },
+        {
+          "start": 125.8,
+          "end": 126.62,
+          "word": " मध्यमें",
+          "probability": 0.786468505859375
+        },
+        {
+          "start": 126.62,
+          "end": 127.04,
+          "word": " मान",
+          "probability": 0.9270833333333334
+        },
+        {
+          "start": 127.04,
+          "end": 127.34,
+          "word": " इस्तंब",
+          "probability": 0.769805908203125
+        },
+        {
+          "start": 127.34,
+          "end": 128.06,
+          "word": " होता",
+          "probability": 0.9501953125
+        },
+        {
+          "start": 128.06,
+          "end": 128.66,
+          "word": " हैं।",
+          "probability": 0.92705078125
+        }
+      ],
+      "quality": {
+        "avg_logprob": -0.18263889312744142,
+        "no_speech_prob": 0.59716796875,
+        "compression_ratio": 2.7551020408163267,
+        "temperature": 0.6,
+        "seek": 11224
+      }
+    },
+    {
+      "index": 25,
+      "start": 128.66,
+      "end": 131.58,
+      "text": "मान इस्तंब पर प्रतिमाए होती हैं।",
+      "words": [
+        {
+          "start": 128.66,
+          "end": 129.16,
+          "word": " मान",
+          "probability": 0.9562174479166666
+        },
+        {
+          "start": 129.16,
+          "end": 129.5,
+          "word": " इस्तंब",
+          "probability": 0.9613037109375
+        },
+        {
+          "start": 129.5,
+          "end": 129.8,
+          "word": " पर",
+          "probability": 0.9632161458333334
+        },
+        {
+          "start": 129.8,
+          "end": 130.5,
+          "word": " प्रतिमाए",
+          "probability": 0.8888427734375
+        },
+        {
+          "start": 130.5,
+          "end": 131.06,
+          "word": " होती",
+          "probability": 0.8443603515625
+        },
+        {
+          "start": 131.06,
+          "end": 131.58,
+          "word": " हैं।",
+          "probability": 0.96611328125
+        }
+      ],
+      "quality": {
+        "avg_logprob": -0.18263889312744142,
+        "no_speech_prob": 0.59716796875,
+        "compression_ratio": 2.7551020408163267,
+        "temperature": 0.6,
+        "seek": 11224
+      }
+    },
+    {
+      "index": 26,
+      "start": 131.58,
+      "end": 133.88,
+      "text": "महां सब पूजन करते हैं।",
+      "words": [
+        {
+          "start": 131.58,
+          "end": 131.98,
+          "word": " महां",
+          "probability": 0.72760009765625
+        },
+        {
+          "start": 131.98,
+          "end": 132.24,
+          "word": " सब",
+          "probability": 0.95068359375
+        },
+        {
+          "start": 132.24,
+          "end": 132.72,
+          "word": " पूजन",
+          "probability": 0.8873465401785714
+        },
+        {
+          "start": 132.72,
+          "end": 133.26,
+          "word": " करते",
+          "probability": 0.9603271484375
+        },
+        {
+          "start": 133.26,
+          "end": 133.88,
+          "word": " हैं।",
+          "probability": 0.97431640625
+        }
+      ],
+      "quality": {
+        "avg_logprob": -0.18263889312744142,
+        "no_speech_prob": 0.59716796875,
+        "compression_ratio": 2.7551020408163267,
+        "temperature": 0.6,
+        "seek": 11224
+      }
+    },
+    {
+      "index": 27,
+      "start": 133.88,
+      "end": 136.06,
+      "text": "जहाँ पर पूजन करते हैं।",
+      "words": [
+        {
+          "start": 133.88,
+          "end": 134.32,
+          "word": " जहाँ",
+          "probability": 0.8881022135416666
+        },
+        {
+          "start": 134.32,
+          "end": 134.48,
+          "word": " पर",
+          "probability": 0.9111328125
+        },
+        {
+          "start": 134.48,
+          "end": 134.94,
+          "word": " पूजन",
+          "probability": 0.9886300223214286
+        },
+        {
+          "start": 134.94,
+          "end": 135.54,
+          "word": " करते",
+          "probability": 0.9833984375
+        },
+        {
+          "start": 135.54,
+          "end": 136.06,
+          "word": " हैं।",
+          "probability": 0.8771484375
+        }
+      ],
+      "quality": {
+        "avg_logprob": -0.18263889312744142,
+        "no_speech_prob": 0.59716796875,
+        "compression_ratio": 2.7551020408163267,
+        "temperature": 0.6,
+        "seek": 11224
+      }
+    },
+    {
+      "index": 28,
+      "start": 136.06,
+      "end": 139.96,
+      "text": "बूमे को आस्थांगनन कहते हैं",
+      "words": [
+        {
+          "start": 136.06,
+          "end": 136.74,
+          "word": " बूमे",
+          "probability": 0.6172078450520834
+        },
+        {
+          "start": 136.74,
+          "end": 137.26,
+          "word": " को",
+          "probability": 0.9111328125
+        },
+        {
+          "start": 137.26,
+          "end": 138.48,
+          "word": " आस्थांगनन",
+          "probability": 0.7528889973958334
+        },
+        {
+          "start": 138.48,
+          "end": 139.32,
+          "word": " कहते",
+          "probability": 0.8992919921875
+        },
+        {
+          "start": 139.32,
+          "end": 139.96,
+          "word": " हैं",
+          "probability": 0.8902994791666666
+        }
+      ],
+      "quality": {
+        "avg_logprob": -0.14458332697550455,
+        "no_speech_prob": 0.92724609375,
+        "compression_ratio": 2.943298969072165,
+        "temperature": 0.6,
+        "seek": 13218
+      }
+    },
+    {
+      "index": 29,
+      "start": 139.96,
+      "end": 145.46,
+      "text": "मानिस्तंब के आगे चारो दिशाओ में सरोवर होता है",
+      "words": [
+        {
+          "start": 139.96,
+          "end": 140.74,
+          "word": " मानिस्तंब",
+          "probability": 0.7626953125
+        },
+        {
+          "start": 140.74,
+          "end": 141.36,
+          "word": " के",
+          "probability": 0.9580078125
+        },
+        {
+          "start": 141.36,
+          "end": 142.12,
+          "word": " आगे",
+          "probability": 0.98330078125
+        },
+        {
+          "start": 142.12,
+          "end": 142.66,
+          "word": " चारो",
+          "probability": 0.9669921875
+        },
+        {
+          "start": 142.66,
+          "end": 143.3,
+          "word": " दिशाओ",
+          "probability": 0.86846923828125
+        },
+        {
+          "start": 143.3,
+          "end": 143.56,
+          "word": " में",
+          "probability": 0.8649088541666666
+        },
+        {
+          "start": 143.56,
+          "end": 144.22,
+          "word": " सरोवर",
+          "probability": 0.93994140625
+        },
+        {
+          "start": 144.22,
+          "end": 144.84,
+          "word": " होता",
+          "probability": 0.933837890625
+        },
+        {
+          "start": 144.84,
+          "end": 145.46,
+          "word": " है",
+          "probability": 0.974853515625
+        }
+      ],
+      "quality": {
+        "avg_logprob": -0.14458332697550455,
+        "no_speech_prob": 0.92724609375,
+        "compression_ratio": 2.943298969072165,
+        "temperature": 0.6,
+        "seek": 13218
+      }
+    },
+    {
+      "index": 30,
+      "start": 145.46,
+      "end": 150.52,
+      "text": "सरोवर के आगे चांधी के समान पहला कोट होता है",
+      "words": [
+        {
+          "start": 145.46,
+          "end": 146.24,
+          "word": " सरोवर",
+          "probability": 0.92236328125
+        },
+        {
+          "start": 146.24,
+          "end": 146.4,
+          "word": " के",
+          "probability": 0.983642578125
+        },
+        {
+          "start": 146.4,
+          "end": 147.12,
+          "word": " आगे",
+          "probability": 0.99306640625
+        },
+        {
+          "start": 147.12,
+          "end": 147.7,
+          "word": " चांधी",
+          "probability": 0.76123046875
+        },
+        {
+          "start": 147.7,
+          "end": 147.92,
+          "word": " के",
+          "probability": 0.979248046875
+        },
+        {
+          "start": 147.92,
+          "end": 148.34,
+          "word": " समान",
+          "probability": 0.9305419921875
+        },
+        {
+          "start": 148.34,
+          "end": 148.94,
+          "word": " पहला",
+          "probability": 0.9685546875
+        },
+        {
+          "start": 148.94,
+          "end": 149.22,
+          "word": " कोट",
+          "probability": 0.822509765625
+        },
+        {
+          "start": 149.22,
+          "end": 150.02,
+          "word": " होता",
+          "probability": 0.969970703125
+        },
+        {
+          "start": 150.02,
+          "end": 150.52,
+          "word": " है",
+          "probability": 0.98486328125
+        }
+      ],
+      "quality": {
+        "avg_logprob": -0.14458332697550455,
+        "no_speech_prob": 0.92724609375,
+        "compression_ratio": 2.943298969072165,
+        "temperature": 0.6,
+        "seek": 13218
+      }
+    },
+    {
+      "index": 31,
+      "start": 151.33,
+      "end": 155.95,
+      "text": "पहले कोट के चारो और खातिका खाई होती है",
+      "words": [
+        {
+          "start": 151.33,
+          "end": 151.85,
+          "word": " पहले",
+          "probability": 0.962109375
+        },
+        {
+          "start": 151.85,
+          "end": 152.23,
+          "word": " कोट",
+          "probability": 0.9300537109375
+        },
+        {
+          "start": 152.23,
+          "end": 152.55,
+          "word": " के",
+          "probability": 0.96923828125
+        },
+        {
+          "start": 152.55,
+          "end": 153.09,
+          "word": " चारो",
+          "probability": 0.9857421875
+        },
+        {
+          "start": 153.09,
+          "end": 153.25,
+          "word": " और",
+          "probability": 0.8284505208333334
+        },
+        {
+          "start": 153.25,
+          "end": 154.35,
+          "word": " खातिका",
+          "probability": 0.9245256696428571
+        },
+        {
+          "start": 154.35,
+          "end": 154.91,
+          "word": " खाई",
+          "probability": 0.84384765625
+        },
+        {
+          "start": 154.91,
+          "end": 155.45,
+          "word": " होती",
+          "probability": 0.90625
+        },
+        {
+          "start": 155.45,
+          "end": 155.95,
+          "word": " है",
+          "probability": 0.986083984375
+        }
+      ],
+      "quality": {
+        "avg_logprob": -0.14458332697550455,
+        "no_speech_prob": 0.92724609375,
+        "compression_ratio": 2.943298969072165,
+        "temperature": 0.6,
+        "seek": 13218
+      }
+    },
+    {
+      "index": 32,
+      "start": 155.95,
+      "end": 159.57,
+      "text": "खातिका के चारो और वन होता है",
+      "words": [
+        {
+          "start": 155.95,
+          "end": 156.75,
+          "word": " खातिका",
+          "probability": 0.910888671875
+        },
+        {
+          "start": 156.75,
+          "end": 156.99,
+          "word": " के",
+          "probability": 0.98779296875
+        },
+        {
+          "start": 156.99,
+          "end": 157.49,
+          "word": " चारो",
+          "probability": 0.9841796875
+        },
+        {
+          "start": 157.49,
+          "end": 157.95,
+          "word": " और",
+          "probability": 0.9879557291666666
+        },
+        {
+          "start": 157.95,
+          "end": 158.39,
+          "word": " वन",
+          "probability": 0.8885091145833334
+        },
+        {
+          "start": 158.39,
+          "end": 159.11,
+          "word": " होता",
+          "probability": 0.9757080078125
+        },
+        {
+          "start": 159.11,
+          "end": 159.57,
+          "word": " है",
+          "probability": 0.989990234375
+        }
+      ],
+      "quality": {
+        "avg_logprob": -0.14458332697550455,
+        "no_speech_prob": 0.92724609375,
+        "compression_ratio": 2.943298969072165,
+        "temperature": 0.6,
+        "seek": 13218
+      }
+    },
+    {
+      "index": 33,
+      "start": 159.57,
+      "end": 165.77,
+      "text": "पहले कोट की चारो दिशाँ में व्रह्तांकार चार द्वार होते हैं।",
+      "words": [
+        {
+          "start": 159.57,
+          "end": 160.07,
+          "word": " पहले",
+          "probability": 0.719091796875
+        },
+        {
+          "start": 160.07,
+          "end": 160.41,
+          "word": " कोट",
+          "probability": 0.7987060546875
+        },
+        {
+          "start": 160.41,
+          "end": 160.63,
+          "word": " की",
+          "probability": 0.8603515625
+        },
+        {
+          "start": 160.63,
+          "end": 161.09,
+          "word": " चारो",
+          "probability": 0.9630859375
+        },
+        {
+          "start": 161.09,
+          "end": 161.71,
+          "word": " दिशाँ",
+          "probability": 0.83258056640625
+        },
+        {
+          "start": 161.71,
+          "end": 162.15,
+          "word": " में",
+          "probability": 0.9285481770833334
+        },
+        {
+          "start": 162.15,
+          "end": 163.61,
+          "word": " व्रह्तांकार",
+          "probability": 0.8134765625
+        },
+        {
+          "start": 163.61,
+          "end": 164.11,
+          "word": " चार",
+          "probability": 0.967041015625
+        },
+        {
+          "start": 164.11,
+          "end": 164.49,
+          "word": " द्वार",
+          "probability": 0.8485630580357143
+        },
+        {
+          "start": 164.49,
+          "end": 165.09,
+          "word": " होते",
+          "probability": 0.941162109375
+        },
+        {
+          "start": 165.09,
+          "end": 165.77,
+          "word": " हैं।",
+          "probability": 0.8041259765625
+        }
+      ],
+      "quality": {
+        "avg_logprob": -0.19111110899183487,
+        "no_speech_prob": 0.273681640625,
+        "compression_ratio": 2.6372549019607843,
+        "temperature": 0.6,
+        "seek": 15488
+      }
+    },
+    {
+      "index": 34,
+      "start": 165.77,
+      "end": 172.23,
+      "text": "द्वारो पर वेन्तर जाती के देव द्वार्पाल की तरह शच्ट्र लिये खड़े रहते हैं।",
+      "words": [
+        {
+          "start": 165.77,
+          "end": 166.29,
+          "word": " द्वारो",
+          "probability": 0.94390869140625
+        },
+        {
+          "start": 166.29,
+          "end": 166.69,
+          "word": " पर",
+          "probability": 0.8564453125
+        },
+        {
+          "start": 166.69,
+          "end": 167.37,
+          "word": " वेन्तर",
+          "probability": 0.7843889508928571
+        },
+        {
+          "start": 167.37,
+          "end": 167.77,
+          "word": " जाती",
+          "probability": 0.87529296875
+        },
+        {
+          "start": 167.77,
+          "end": 168.01,
+          "word": " के",
+          "probability": 0.978515625
+        },
+        {
+          "start": 168.01,
+          "end": 168.33,
+          "word": " देव",
+          "probability": 0.88125
+        },
+        {
+          "start": 168.33,
+          "end": 169.09,
+          "word": " द्वार्पाल",
+          "probability": 0.9158935546875
+        },
+        {
+          "start": 169.09,
+          "end": 169.27,
+          "word": " की",
+          "probability": 0.96826171875
+        },
+        {
+          "start": 169.27,
+          "end": 169.71,
+          "word": " तरह",
+          "probability": 0.77117919921875
+        },
+        {
+          "start": 169.71,
+          "end": 170.25,
+          "word": " शच्ट्र",
+          "probability": 0.7455647786458334
+        },
+        {
+          "start": 170.25,
+          "end": 170.71,
+          "word": " लिये",
+          "probability": 0.87080078125
+        },
+        {
+          "start": 170.71,
+          "end": 170.89,
+          "word": " खड़े",
+          "probability": 0.8496791294642857
+        },
+        {
+          "start": 170.89,
+          "end": 171.45,
+          "word": " रहते",
+          "probability": 0.946484375
+        },
+        {
+          "start": 171.45,
+          "end": 172.23,
+          "word": " हैं।",
+          "probability": 0.97587890625
+        }
+      ],
+      "quality": {
+        "avg_logprob": -0.19111110899183487,
+        "no_speech_prob": 0.273681640625,
+        "compression_ratio": 2.6372549019607843,
+        "temperature": 0.6,
+        "seek": 15488
+      }
+    },
+    {
+      "index": 35,
+      "start": 172.34,
+      "end": 176.3,
+      "text": "द्वारो के भीतर जाकर ध्वजा पीट होती हैं।",
+      "words": [
+        {
+          "start": 172.34,
+          "end": 172.98,
+          "word": " द्वारो",
+          "probability": 0.9754638671875
+        },
+        {
+          "start": 172.98,
+          "end": 173.16,
+          "word": " के",
+          "probability": 0.785888671875
+        },
+        {
+          "start": 173.16,
+          "end": 173.94,
+          "word": " भीतर",
+          "probability": 0.8671875
+        },
+        {
+          "start": 173.94,
+          "end": 174.42,
+          "word": " जाकर",
+          "probability": 0.9501953125
+        },
+        {
+          "start": 174.42,
+          "end": 175.02,
+          "word": " ध्वजा",
+          "probability": 0.820526123046875
+        },
+        {
+          "start": 175.02,
+          "end": 175.22,
+          "word": " पीट",
+          "probability": 0.82587890625
+        },
+        {
+          "start": 175.22,
+          "end": 175.72,
+          "word": " होती",
+          "probability": 0.918212890625
+        },
+        {
+          "start": 175.72,
+          "end": 176.3,
+          "word": " हैं।",
+          "probability": 0.94765625
+        }
+      ],
+      "quality": {
+        "avg_logprob": -0.19111110899183487,
+        "no_speech_prob": 0.273681640625,
+        "compression_ratio": 2.6372549019607843,
+        "temperature": 0.6,
+        "seek": 15488
+      }
+    },
+    {
+      "index": 36,
+      "start": 176.3,
+      "end": 185.75,
+      "text": "भीतर चारो दिशाओं में चार करोड अढ़सट लाक चत्तिस हजार कुछ अधिक ध्वजाएं होती हैं",
+      "words": [
+        {
+          "start": 176.3,
+          "end": 176.82,
+          "word": " भीतर",
+          "probability": 0.747314453125
+        },
+        {
+          "start": 176.82,
+          "end": 177.2,
+          "word": " चारो",
+          "probability": 0.9638671875
+        },
+        {
+          "start": 177.2,
+          "end": 177.86,
+          "word": " दिशाओं",
+          "probability": 0.8288031684027778
+        },
+        {
+          "start": 177.86,
+          "end": 178.26,
+          "word": " में",
+          "probability": 0.9462890625
+        },
+        {
+          "start": 178.26,
+          "end": 178.76,
+          "word": " चार",
+          "probability": 0.81488037109375
+        },
+        {
+          "start": 178.76,
+          "end": 179.26,
+          "word": " करोड",
+          "probability": 0.90498046875
+        },
+        {
+          "start": 179.26,
+          "end": 179.86,
+          "word": " अढ़सट",
+          "probability": 0.6844889322916666
+        },
+        {
+          "start": 179.86,
+          "end": 180.32,
+          "word": " लाक",
+          "probability": 0.75225830078125
+        },
+        {
+          "start": 180.32,
+          "end": 181.34,
+          "word": " चत्तिस",
+          "probability": 0.7663225446428571
+        },
+        {
+          "start": 181.34,
+          "end": 182.0,
+          "word": " हजार",
+          "probability": 0.7953125
+        },
+        {
+          "start": 182.0,
+          "end": 182.72,
+          "word": " कुछ",
+          "probability": 0.94130859375
+        },
+        {
+          "start": 182.93,
+          "end": 183.65,
+          "word": " अधिक",
+          "probability": 0.902587890625
+        },
+        {
+          "start": 183.65,
+          "end": 184.39,
+          "word": " ध्वजाएं",
+          "probability": 0.7538618607954546
+        },
+        {
+          "start": 184.39,
+          "end": 184.87,
+          "word": " होती",
+          "probability": 0.84423828125
+        },
+        {
+          "start": 184.87,
+          "end": 185.75,
+          "word": " हैं",
+          "probability": 0.8478190104166666
+        }
+      ],
+      "quality": {
+        "avg_logprob": -0.22402777989705402,
+        "no_speech_prob": 0.2447509765625,
+        "compression_ratio": 2.288793103448276,
+        "temperature": 0.0,
+        "seek": 17150
+      }
+    },
+    {
+      "index": 37,
+      "start": 186.05,
+      "end": 189.49,
+      "text": "इसके आगे सुवनमही दूसरा कोट होता हैं",
+      "words": [
+        {
+          "start": 186.05,
+          "end": 186.45,
+          "word": " इसके",
+          "probability": 0.829150390625
+        },
+        {
+          "start": 186.45,
+          "end": 186.83,
+          "word": " आगे",
+          "probability": 0.962890625
+        },
+        {
+          "start": 186.83,
+          "end": 187.51,
+          "word": " सुवनमही",
+          "probability": 0.6321885850694444
+        },
+        {
+          "start": 187.51,
+          "end": 188.07,
+          "word": " दूसरा",
+          "probability": 0.9052036830357143
+        },
+        {
+          "start": 188.07,
+          "end": 188.27,
+          "word": " कोट",
+          "probability": 0.839111328125
+        },
+        {
+          "start": 188.27,
+          "end": 188.77,
+          "word": " होता",
+          "probability": 0.9302978515625
+        },
+        {
+          "start": 188.77,
+          "end": 189.49,
+          "word": " हैं",
+          "probability": 0.9156901041666666
+        }
+      ],
+      "quality": {
+        "avg_logprob": -0.22402777989705402,
+        "no_speech_prob": 0.2447509765625,
+        "compression_ratio": 2.288793103448276,
+        "temperature": 0.0,
+        "seek": 17150
+      }
+    },
+    {
+      "index": 38,
+      "start": 189.56,
+      "end": 196.58,
+      "text": "इसके द्वारों पर हात में वेत लिये भवनवासी देव खड़े रहते हैं",
+      "words": [
+        {
+          "start": 189.56,
+          "end": 191.18,
+          "word": " इसके",
+          "probability": 0.943359375
+        },
+        {
+          "start": 191.18,
+          "end": 191.8,
+          "word": " द्वारों",
+          "probability": 0.8680013020833334
+        },
+        {
+          "start": 191.8,
+          "end": 192.18,
+          "word": " पर",
+          "probability": 0.9459635416666666
+        },
+        {
+          "start": 192.18,
+          "end": 192.68,
+          "word": " हात",
+          "probability": 0.7034505208333334
+        },
+        {
+          "start": 192.68,
+          "end": 192.86,
+          "word": " में",
+          "probability": 0.9202473958333334
+        },
+        {
+          "start": 192.86,
+          "end": 193.26,
+          "word": " वेत",
+          "probability": 0.8599853515625
+        },
+        {
+          "start": 193.26,
+          "end": 193.72,
+          "word": " लिये",
+          "probability": 0.841796875
+        },
+        {
+          "start": 193.72,
+          "end": 194.5,
+          "word": " भवनवासी",
+          "probability": 0.8392578125
+        },
+        {
+          "start": 194.5,
+          "end": 194.76,
+          "word": " देव",
+          "probability": 0.92099609375
+        },
+        {
+          "start": 194.76,
+          "end": 195.18,
+          "word": " खड़े",
+          "probability": 0.8051409040178571
+        },
+        {
+          "start": 195.18,
+          "end": 195.74,
+          "word": " रहते",
+          "probability": 0.9779296875
+        },
+        {
+          "start": 195.74,
+          "end": 196.58,
+          "word": " हैं",
+          "probability": 0.9794921875
+        }
+      ],
+      "quality": {
+        "avg_logprob": -0.22402777989705402,
+        "no_speech_prob": 0.2447509765625,
+        "compression_ratio": 2.288793103448276,
+        "temperature": 0.0,
+        "seek": 17150
+      }
+    },
+    {
+      "index": 39,
+      "start": 196.72,
+      "end": 199.72,
+      "text": "इसके आगे कल्पवरक्षों के वन हैं",
+      "words": [
+        {
+          "start": 196.72,
+          "end": 197.4,
+          "word": " इसके",
+          "probability": 0.965234375
+        },
+        {
+          "start": 197.4,
+          "end": 197.86,
+          "word": " आगे",
+          "probability": 0.9884765625
+        },
+        {
+          "start": 197.86,
+          "end": 198.86,
+          "word": " कल्पवरक्षों",
+          "probability": 0.8827776227678571
+        },
+        {
+          "start": 198.86,
+          "end": 198.88,
+          "word": " के",
+          "probability": 0.981201171875
+        },
+        {
+          "start": 198.88,
+          "end": 199.14,
+          "word": " वन",
+          "probability": 0.9033203125
+        },
+        {
+          "start": 199.14,
+          "end": 199.72,
+          "word": " हैं",
+          "probability": 0.94970703125
+        }
+      ],
+      "quality": {
+        "avg_logprob": -0.22402777989705402,
+        "no_speech_prob": 0.2447509765625,
+        "compression_ratio": 2.288793103448276,
+        "temperature": 0.0,
+        "seek": 17150
+      }
+    },
+    {
+      "index": 40,
+      "start": 235.42,
+      "end": 236.82,
+      "text": "यावाद्यावाद्यावाद्यावाद्यावाद्यावाद्यावाद्यावाद्यावाद्यावाद्यावाद्यावाद्यावाद्यावाद्यावाद्यावाद्यावाद्यावाद्यावाद्यावाद्यावाद्यावाद्यावाद्यावाद्यावाद्यावाद्यावाद्यावा�",
+      "words": [
+        {
+          "start": 235.42,
+          "end": 236.82,
+          "word": " यावाद्यावाद्यावाद्यावाद्यावाद्यावाद्यावाद्यावाद्यावाद्यावाद्यावाद्यावाद्यावाद्यावाद्यावाद्यावाद्यावाद्यावाद्यावाद्यावाद्यावाद्यावाद्यावाद्यावाद्यावाद्यावाद्यावाद्यावा�",
+          "probability": 0.912962772386491
+        }
+      ],
+      "quality": {
+        "avg_logprob": -0.1326153924730089,
+        "no_speech_prob": 0.91796875,
+        "compression_ratio": 15.181818181818182,
+        "temperature": 0.6,
+        "seek": 20150
+      }
     }
   ]
 }

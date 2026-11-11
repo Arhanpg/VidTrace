@@ -1,20 +1,29 @@
 {
+  "pipeline_version": "2.0.0",
   "playlist_title": "Jain Videos : समवशरण देशना (Samosharan Deshna)  : Complete (जिन समवशरण ) Samavsharan Description",
   "playlist_id": "ucxVsyh1T8o",
   "source_url": "https://youtu.be/ucxVsyh1T8o",
   "requested_language": "auto",
-  "whisper_model": "small",
-  "completed": 1,
+  "requested_whisper_model": "medium",
+  "effective_whisper_model": "medium",
+  "processed": 1,
+  "completed": 0,
+  "review_required": 1,
   "skipped": 0,
   "failed": 0,
   "records": [
     {
       "playlist_index": 1,
       "title": "Jain Videos : समवशरण देशना (Samosharan Deshna)  : Complete (जिन समवशरण ) Samavsharan Description",
-      "status": "completed",
+      "status": "review_required",
+      "quality_score": 70,
+      "quality_flags": [
+        "low_vocabulary_diversity"
+      ],
       "language_name": "Hindi",
+      "transcription_source": "faster_whisper",
       "transcript_link": "videos/001_jain-videos-samosharan-deshna-complete-samavsharan-desc_ucxvsyh1t8o/transcript.hi.md"
     }
   ],
-  "updated_at_utc": "2026-11-05T12:46:10.261575+00:00"
+  "updated_at_utc": "2026-11-06T14:24:57.316087+00:00"
 }
