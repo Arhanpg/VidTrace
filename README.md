@@ -393,3 +393,11 @@ Good contribution areas include new extractors, OCR/code improvements, output fo
 ## License
 
 Apache 2.0 — See [LICENSE](LICENSE).
+
+## Research-grade temporal multimodal architecture
+
+The target is a PTS-aligned temporal evidence graph built from adaptive audio/visual extraction. Five approaches are compared: transcript-only, uniform frame/OCR, adaptive multimodal lanes, unified VLM and temporal evidence graph. The provisional design keeps the existing extraction lanes, creates a unified event timeline, and uses VLM reasoning or graph retrieval only when same-input tests justify the cost.
+
+Preserve the current recorded three-lecture RTX 3050 run as one machine-specific case study, not a universal performance claim. Apply source-specific authorization before video/transcript acquisition and retain rights/provenance with every derivative.
+
+See [Temporal multimodal pipeline and retrieval architecture](docs/TEMPORAL_MULTIMODAL_PIPELINE_AND_RETRIEVAL_ARCHITECTURE_2026-12-30.md).
