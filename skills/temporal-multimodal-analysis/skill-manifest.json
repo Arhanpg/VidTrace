@@ -1,0 +1,111 @@
+{
+  "schema_version": "1.0.0",
+  "skill_id": "temporal-multimodal-analysis",
+  "skill_version": "0.1.0",
+  "display_name": "Temporal Multimodal Analysis",
+  "description": "First-party instruction skill owned by VidTrace.",
+  "owner_repository": "Arhanpg/VidTrace",
+  "kind": "INSTRUCTION_ONLY",
+  "lifecycle_status": "DRAFT",
+  "implementation_status": "DOCUMENTED",
+  "evaluation_status": "PLANNED",
+  "entrypoint": {
+    "format": "AGENT_SKILL_MD",
+    "path": "skills/temporal-multimodal-analysis/SKILL.md",
+    "uri": null
+  },
+  "activation": {
+    "triggers": [
+      "Extract and retrieve timestamped multimodal evidence from video"
+    ],
+    "non_triggers": [
+      "Process unlicensed media or claim universal hardware benchmark performance"
+    ]
+  },
+  "dependencies": [
+    {
+      "skill_id": "data-ai.ml-experimentation",
+      "version_range": "*",
+      "required": true
+    },
+    {
+      "skill_id": "data-ai.rag-engineering",
+      "version_range": "*",
+      "required": true
+    },
+    {
+      "skill_id": "testing.performance-testing",
+      "version_range": "*",
+      "required": false
+    }
+  ],
+  "capability_refs": [],
+  "input_schema_uris": [],
+  "output_schema_uris": [],
+  "effect_policy": {
+    "risk_class": "HIGH",
+    "side_effects": [
+      "READ_ONLY",
+      "LOCAL_MUTATION"
+    ],
+    "auth_scopes": [],
+    "approval_required": true
+  },
+  "data_policy": {
+    "data_classes": [
+      "INTERNAL",
+      "CONFIDENTIAL",
+      "RESTRICTED"
+    ],
+    "rights_requirements": [
+      "Rights must permit every extraction, storage and retrieval operation"
+    ],
+    "retention_class": null,
+    "untrusted_inputs": true
+  },
+  "resource_requirements": {
+    "classes": [
+      "CPU",
+      "GPU",
+      "MEDIA"
+    ],
+    "max_concurrency": 1,
+    "estimated_memory_mb": null,
+    "estimated_vram_mb": null
+  },
+  "execution": {
+    "timeout_seconds": 1800,
+    "max_attempts": 1,
+    "idempotent": false,
+    "cancellation": "COOPERATIVE",
+    "budget_ref": null
+  },
+  "compatibility": {
+    "agent_runtimes": [
+      "Codex",
+      "Antigravity"
+    ],
+    "platforms": [
+      "Windows",
+      "Linux",
+      "macOS"
+    ],
+    "toolchain_constraints": []
+  },
+  "validation": {
+    "suite_path": null,
+    "evaluation_run_refs": [],
+    "release_thresholds": {},
+    "last_evaluated_at": null
+  },
+  "provenance": {
+    "source_kind": "FIRST_PARTY",
+    "source_repository": "Arhanpg/VidTrace",
+    "source_commit": "863dc4640fb3553bc2242b145f9aaf29b966fb52",
+    "upstream_uri": null,
+    "upstream_revision": null,
+    "license_spdx": null,
+    "license_status": "UNKNOWN",
+    "content_sha256": null
+  }
+}
