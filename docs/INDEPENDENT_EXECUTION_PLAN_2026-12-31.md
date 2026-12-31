@@ -78,3 +78,23 @@ Keep this as a reusable library/CLI/worker unless a genuine cross-agent runtime 
 ## First task
 
 Reproduce the current three-video baseline from a clean checkout and turn it into a golden fixture with exact PTS, artifacts, raw logs and hardware profile.
+
+
+### Phase 8 — Timeline SkillManifest and modality SkillPacks
+
+**Status:** PLANNED after the existing local baseline has a reproducible clean-checkout run.
+
+- Publish SkillManifest for decode/probe, timeline extraction, ASR, OCR, scene/motion and temporal retrieval.
+- Compose modality packs with clear dependencies and PTS/timebase compatibility.
+- Declare one canonical decode/ASR/OCR owner; consumers such as ShortsLM must reuse results rather than duplicate compute.
+- Bind every media operation to RightsEnvelope and ArtifactRef.
+
+**Exit:** packs resolve exact extractor versions and rights; missing dependency/timebase mismatch blocks.
+
+### Phase 9 — Multimodal skill evaluation and federated reuse
+
+- Evaluate PTS fidelity, ASR/OCR/scene accuracy, event recall vs frames/minute, retrieval quality, hallucinated citations and actual hardware resource use.
+- Include no-audio, VFR, corrupted input, cancellation, rights revocation, duplicate extraction and cache invalidation cases.
+- Publish TimelineEvent/FeatureBundle version and EvaluationRun references for ShortsLM/BharatASR consumers.
+
+**Exit:** consumer contract tests pass with no duplicated extraction; existing three-run RTX 3050 results remain scoped to their exact fixtures.
