@@ -413,3 +413,11 @@ See the [Independent execution plan](docs/INDEPENDENT_EXECUTION_PLAN_2026-12-31.
 - [skills/temporal-multimodal-analysis/SKILL.md](skills/temporal-multimodal-analysis/SKILL.md) — Temporal multimodal analysis skill.
 - [SkillManifest](skills/temporal-multimodal-analysis/skill-manifest.json) — draft metadata; implementation/evaluation remains documented/planned until tested.
 - Generic skill dependencies and cross-repository routing: [ecosystem skill matrix](https://github.com/Arhanpg/Skills.md-/blob/main/docs/ECOSYSTEM_SKILL_ROUTING_MATRIX_2026-12-31.md).
+
+
+## Skills and future phase architecture
+
+- [Repository phase SkillPack](skill-packs/phase-skill-pack.v1.json)
+- [Proposed append-only post-roadmap phases](docs/POST_ROADMAP_ARCHITECTURE_EXTENSIONS_2027.md)
+
+The SkillPack is a selection proposal, not proof of runtime installation or capability readiness. Preserve this repository's current architecture and phase numbering.
