@@ -401,3 +401,8 @@ The target is a PTS-aligned temporal evidence graph built from adaptive audio/vi
 Preserve the current recorded three-lecture RTX 3050 run as one machine-specific case study, not a universal performance claim. Apply source-specific authorization before video/transcript acquisition and retain rights/provenance with every derivative.
 
 See [Temporal multimodal pipeline and retrieval architecture](docs/TEMPORAL_MULTIMODAL_PIPELINE_AND_RETRIEVAL_ARCHITECTURE_2026-12-30.md).
+
+
+## Ecosystem capability plan
+
+See the [Independent execution plan](docs/INDEPENDENT_EXECUTION_PLAN_2026-12-31.md) for standalone phases, evaluation evidence and optional integration boundaries.
