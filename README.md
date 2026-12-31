@@ -406,3 +406,10 @@ See [Temporal multimodal pipeline and retrieval architecture](docs/TEMPORAL_MULT
 ## Ecosystem capability plan
 
 See the [Independent execution plan](docs/INDEPENDENT_EXECUTION_PLAN_2026-12-31.md) for standalone phases, evaluation evidence and optional integration boundaries.
+
+
+## Project-owned skill
+
+- [skills/temporal-multimodal-analysis/SKILL.md](skills/temporal-multimodal-analysis/SKILL.md) — Temporal multimodal analysis skill.
+- [SkillManifest](skills/temporal-multimodal-analysis/skill-manifest.json) — draft metadata; implementation/evaluation remains documented/planned until tested.
+- Generic skill dependencies and cross-repository routing: [ecosystem skill matrix](https://github.com/Arhanpg/Skills.md-/blob/main/docs/ECOSYSTEM_SKILL_ROUTING_MATRIX_2026-12-31.md).
