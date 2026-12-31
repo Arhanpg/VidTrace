@@ -98,3 +98,12 @@ Reproduce the current three-video baseline from a clean checkout and turn it int
 - Publish TimelineEvent/FeatureBundle version and EvaluationRun references for ShortsLM/BharatASR consumers.
 
 **Exit:** consumer contract tests pass with no duplicated extraction; existing three-run RTX 3050 results remain scoped to their exact fixtures.
+
+
+## SkillPack and future architecture references
+
+- [Repository phase SkillPack](../skill-packs/phase-skill-pack.v1.json)
+- [Append-only post-roadmap architecture extensions](POST_ROADMAP_ARCHITECTURE_EXTENSIONS_2027.md)
+- [Central skill adoption and governance programme](https://github.com/Arhanpg/Skills.md-/blob/main/docs/SKILL_ADOPTION_AND_PHASE_EXTENSION_2026-12-31.md)
+
+The SkillPack is a phase-selection overlay, not proof of runtime skill loading or callable capability readiness. Preserve the canonical phase numbering above.
