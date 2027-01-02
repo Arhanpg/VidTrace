@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "pack_id": "vidtrace.phase-skills",
-  "pack_version": "1.0.0",
+  "pack_version": "1.1.0",
   "display_name": "VidTrace Phase Skill Pack",
   "owner_repository": "Arhanpg/VidTrace",
   "activation": {
@@ -118,6 +118,27 @@
       "requirement": "OPTIONAL",
       "precedence": 60,
       "reason": "Optional pinned ECC source guidance for speech/model/video analysis. Confirm the library and benchmark assumptions match the repository's implementation before adapting; reference grants no tools or permissions."
+    },
+    {
+      "skill_id": "data-ai.local-speech-pipeline-orchestration",
+      "version_range": "^0.1.0",
+      "requirement": "RECOMMENDED",
+      "precedence": 80,
+      "reason": "Use for streaming VAD/ASR stage events and cancellation while preserving VidTrace's original PTS/timebase mapping."
+    },
+    {
+      "skill_id": "data-ai.local-model-capacity-planning",
+      "version_range": "^0.1.0",
+      "requirement": "RECOMMENDED",
+      "precedence": 80,
+      "reason": "Use for local ASR/OCR/vision/embedding resource fit; benchmark measurements remain separately recorded."
+    },
+    {
+      "skill_id": "market-research.permissioned-web-intelligence",
+      "version_range": "^0.1.0",
+      "requirement": "OPTIONAL",
+      "precedence": 60,
+      "reason": "Use when source acquisition is part of the task; VidTrace does not own broad social-source discovery or grant media rights."
     }
   ],
   "conflict_policy": "BLOCK_AND_ESCALATE",

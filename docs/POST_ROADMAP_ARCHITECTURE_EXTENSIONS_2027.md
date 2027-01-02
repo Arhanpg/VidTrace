@@ -64,3 +64,26 @@ MoneyPrinterTurbo's render artifacts and script/task records support source-to-o
 - **Phase 18:** Build queryable lineage from social signal → creative brief → selected asset → render-project revision → final artifact.
 - **Phase 19:** Validate missing lineage, inconsistent timestamps, stale signed URLs, content hash changes and retention/deletion events.
 
+
+
+## VidTrace phases 20–22 — streaming speech, local resource budgets and evidence controls
+
+### Phase 20 — Streaming audio-stage adapters and transcript reconciliation
+
+Formalize the VAD/ASR stage as a replaceable streaming adapter. Preserve source PTS/timebase across audio extraction, resampling, chunking and transcript events. Track partial/final states, chunk offsets, word/segment timing, language/script, source hash, model/runtime version and confidence where available. Final timeline events must be reconciled against the original source timebase; never concatenate chunks by wall-clock estimate alone.
+
+**Reference:** central `data-ai.local-speech-pipeline-orchestration`, constrained to capture/VAD/STT/streaming/cancellation. Keep the current shared decode and PTS-preserving timeline architecture. Exit evidence: VFR, non-zero PTS, resample offset, overlapping chunk, duplicate event, cancellation and late-final-result fixtures.
+
+### Phase 21 — Resource-aware local multimodal execution
+
+Add per-extractor profiles for ASR, OCR, scene, vision and embedding models: model/revision, quantization/precision, runtime/backend, device availability, peak RAM/VRAM, concurrency, frames/minute, cold start, latency and energy/cost where measured. Use capacity estimates only for preflight; actual benchmark data remains tied to a frozen fixture set and environment. Enforce GPU serialization or bounded queues on constrained devices.
+
+**Reference:** central `data-ai.local-model-capacity-planning`. Exit evidence: GPU unavailable, memory pressure, CPU fallback, queue saturation, model eviction and reproducible benchmark tests.
+
+### Phase 22 — Source authorization and retention policy evidence
+
+Normalize operation-specific permissions separately for discovery, metadata reading, downloading, analysis, embedding/indexing, training, export and publication. Preserve source URL/ID, publisher, publish/observed timestamps, permission basis, content hash, retention expiry and deletion state. A public URL does not confer training, storage or redistribution rights. Revoke-derived artifacts and caches when the applicable rights/retention policy requires it.
+
+**Reference:** central `market-research.permissioned-web-intelligence` for read-only source intake; VidTrace remains owner of media/timeline rights lineage. Exit: permission missing/revoked, retention expiry, stale signed URL, cache invalidation and export-denial fixtures.
+
+The new phases are PLANNED. They must not duplicate BharatASR's language-specific benchmark corpus or ShortsLM's source-acquisition logic. VidTrace remains canonical for temporal multimodal decoding, PTS preservation and timeline evidence.
